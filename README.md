@@ -47,7 +47,7 @@ Thêm phần tử vào mảng JSON của môn tương ứng. Mỗi câu phải c
 "correctAnswer": [0, 1, 2]
 ```
 
-Câu nhiều đáp án chỉ được tính đúng khi chọn đủ và không chọn thừa. Giữ nguyên ID câu hỏi đã dùng để tiến độ cũ vẫn khớp. Ứng dụng có MDS301 (`src/data/questions/mds_questions.json`) và DHV301 (`src/data/questions/dhv_questions.json`), mỗi môn 500 câu. ID môn lần lượt là `mds` và `dhv`; tiến độ và bộ ôn tập được lưu riêng theo môn.
+Câu nhiều đáp án chỉ được tính đúng khi chọn đủ và không chọn thừa. Giữ nguyên ID câu hỏi đã dùng để tiến độ cũ vẫn khớp. Ứng dụng có MDS301 (`src/data/questions/mds_questions.json`, 500 câu), DHV301 (`src/data/questions/dhv_questions.json`, 500 câu) và SWD392 (`src/data/questions/swd392_questions.json`, 346 câu). ID môn lần lượt là `mds`, `dhv` và `swd`; tiến độ và bộ ôn tập được lưu riêng theo môn.
 
 ## Cách học và lưu tiến độ
 
