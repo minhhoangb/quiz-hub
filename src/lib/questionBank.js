@@ -1,4 +1,34 @@
 export const EDITED_BANKS_KEY = 'quiz_edited_banks_v1';
+export const MIN_OPTIONS = 2;
+export const MAX_OPTIONS = 10;
+
+export function optionLetter(index) {
+  return String.fromCharCode(65 + index);
+}
+
+// correctAnswer là một số (một đáp án đúng) hoặc mảng số (nhiều đáp án đúng, ví dụ [0, 2] = A và C).
+export function correctAnswers(question) {
+  const value = question?.correctAnswer;
+  return [...new Set(Array.isArray(value) ? value : [value])].filter(Number.isInteger).sort((a, b) => a - b);
+}
+
+export function isMultiAnswer(question) {
+  return correctAnswers(question).length > 1;
+}
+
+// chosen: null (không biết), một chỉ số, hoặc mảng chỉ số. Đúng khi tập đã chọn trùng khớp tập đáp án đúng.
+export function isCorrectChoice(question, chosen) {
+  if (chosen === null || chosen === undefined) return false;
+  const picked = [...new Set(Array.isArray(chosen) ? chosen : [chosen])].sort((a, b) => a - b);
+  const correct = correctAnswers(question);
+  return picked.length === correct.length && picked.every((value, index) => value === correct[index]);
+}
+
+// Lưu dạng số khi chỉ có một đáp án đúng để giữ nguyên schema cũ.
+export function normalizeCorrectAnswer(indexes) {
+  const sorted = [...new Set(indexes)].sort((a, b) => a - b);
+  return sorted.length === 1 ? sorted[0] : sorted;
+}
 
 export function questionsForDifficulty(questions, difficulty) {
   return questions.filter(question => question.difficulty === difficulty);
@@ -13,8 +43,10 @@ export function validateQuestions(questions) {
     ids.add(question.id);
     if (['topic', 'question', 'explanation'].some(key => typeof question[key] !== 'string' || !question[key].trim())) return `${label}: hãy nhập chủ đề, câu hỏi và giải thích.`;
     if (!['Easy', 'Medium', 'Hard'].includes(question.difficulty)) return `${label}: mức độ không hợp lệ.`;
-    if (!Array.isArray(question.options) || question.options.length !== 4 || question.options.some(option => typeof option !== 'string' || !option.trim())) return `${label}: cần đủ 4 đáp án.`;
-    if (!Number.isInteger(question.correctAnswer) || question.correctAnswer < 0 || question.correctAnswer > 3) return `${label}: hãy chọn đáp án đúng.`;
+    if (!Array.isArray(question.options) || question.options.length < MIN_OPTIONS || question.options.length > MAX_OPTIONS || question.options.some(option => typeof option !== 'string' || !option.trim())) return `${label}: cần từ ${MIN_OPTIONS} đến ${MAX_OPTIONS} đáp án và không để trống.`;
+    const answer = question.correctAnswer;
+    const answers = Array.isArray(answer) ? answer : [answer];
+    if (!answers.length || new Set(answers).size !== answers.length || answers.some(index => !Number.isInteger(index) || index < 0 || index >= question.options.length)) return `${label}: hãy chọn ít nhất một đáp án đúng hợp lệ.`;
   }
   return '';
 }

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import subjects from '../src/data/subjects.js';
+import { validateQuestions } from '../src/lib/questionBank.js';
 import { createSession, finishSession, recordAnswer, resumeSession, shuffle } from '../src/lib/session.js';
 import { addWrong, getWrongCount, getWrongIds, hasActiveSession, initialState, readAll, removeWrong, writeAll } from '../src/lib/storage.js';
 
@@ -32,11 +33,19 @@ test('all mode includes every ID regardless of previously answered questions', (
 test('answer recording guards against repeated, invalid and out-of-order answers', () => {
   const session = createSession('ml', 'count', 1, [7]);
   assert.equal(recordAnswer(session, 8, 0, true), session);
-  assert.equal(recordAnswer(session, 7, 4, true), session);
+  for (const invalid of [10, -1, 1.5, '1', [], [1, 1], [0, 10]]) assert.equal(recordAnswer(session, 7, invalid, true), session);
   const answered = recordAnswer(session, 7, 2, false);
   assert.equal(answered.currentIndex, 0);
   assert.deepEqual(answered.answers, [{ questionId: 7, chosen: 2, correct: false }]);
   assert.equal(recordAnswer(answered, 7, 1, true), answered);
+});
+
+test('multi-answer choices are stored sorted and count once', () => {
+  const session = createSession('ml', 'count', 1, [7]);
+  const answered = recordAnswer(session, 7, [5, 0, 2], true);
+  assert.deepEqual(answered.answers, [{ questionId: 7, chosen: [0, 2, 5], correct: true }]);
+  assert.equal(recordAnswer(answered, 7, [0], false), answered);
+  assert.deepEqual(finishSession(answered).stats.ml, { totalAnswered: 1, totalCorrect: 1, sessionsDone: 1 });
 });
 
 test('resume and finalization preserve state and count completed sessions once', () => {
@@ -51,6 +60,24 @@ test('resume and finalization preserve state and count completed sessions once',
   assert.equal(first.session.status, 'done');
   assert.deepEqual(first.stats.ml, { totalAnswered: 1, totalCorrect: 1, sessionsDone: 1 });
   assert.deepEqual(finishSession(first.session, first.stats), first);
+});
+
+test('unknown answers count as wrong, survive reload, and cannot be answered twice', () => {
+  const session = createSession('ml', 'count', 1, [7]);
+  const answered = recordAnswer(session, 7, null, true);
+  assert.deepEqual(answered.answers, [{ questionId: 7, chosen: null, correct: false }]);
+  assert.equal(recordAnswer(answered, 7, 0, true), answered);
+  const saved = new Map();
+  globalThis.window = { localStorage: { getItem: key => saved.get(key) ?? null, setItem: (key, value) => saved.set(key, value) } };
+  try {
+    const state = addWrong('ml', 7, { ...structuredClone(initialState), session: answered });
+    assert.equal(writeAll(state), true);
+    const restored = readAll();
+    assert.deepEqual(resumeSession('ml', restored).answers, [{ questionId: 7, chosen: null, correct: false }]);
+    assert.deepEqual(getWrongIds('ml', restored), [7]);
+    assert.equal(getWrongCount('ml', 7, restored), 1);
+    assert.deepEqual(finishSession(restored.session).stats.ml, { totalAnswered: 1, totalCorrect: 0, sessionsDone: 1 });
+  } finally { delete globalThis.window; }
 });
 
 test('wrong pools are deduplicated, isolated by subject and removable', () => {
@@ -127,11 +154,7 @@ test('every registered subject has a valid question bank with unique IDs and all
     assert.equal(new Set(questions.map(q => q.difficulty)).size, 3);
     for (const q of questions) {
       assert.equal(typeof q.id, 'number');
-      assert.equal(q.options.length, 4);
-      assert.ok(q.options.every(option => typeof option === 'string' && option.trim()));
-      assert.ok(['Easy', 'Medium', 'Hard'].includes(q.difficulty));
-      assert.ok(Number.isInteger(q.correctAnswer) && q.correctAnswer >= 0 && q.correctAnswer < 4);
-      assert.ok(q.topic && q.question && q.explanation);
     }
+    assert.equal(validateQuestions(questions), '');
   }
 });

@@ -26,7 +26,7 @@ Vite tự tìm file JSON, không cần thêm import. `id` môn phải duy nhất
 
 ## Thêm câu hỏi
 
-Thêm phần tử vào mảng JSON của môn tương ứng. Mỗi câu phải có `id` số duy nhất trong môn, đúng 4 lựa chọn, và `difficulty` là `Easy`, `Medium` hoặc `Hard`.
+Thêm phần tử vào mảng JSON của môn tương ứng. Mỗi câu phải có `id` số duy nhất trong môn, từ 2 đến 10 lựa chọn (A–J), và `difficulty` là `Easy`, `Medium` hoặc `Hard`.
 
 ```json
 {
@@ -40,12 +40,19 @@ Thêm phần tử vào mảng JSON của môn tương ứng. Mỗi câu phải c
 }
 ```
 
-`correctAnswer` bắt đầu từ **0**: A = 0, B = 1, C = 2, D = 3. Giữ nguyên ID câu hỏi đã dùng để tiến độ cũ vẫn khớp. Ứng dụng có MDS301 (`src/data/questions/mds_questions.json`) và DHV301 (`src/data/questions/dhv_questions.json`), mỗi môn 500 câu. ID môn lần lượt là `mds` và `dhv`; tiến độ và bộ ôn tập được lưu riêng theo môn.
+`correctAnswer` bắt đầu từ **0**: A = 0, B = 1, C = 2, D = 3, E = 4, F = 5… Câu có **nhiều đáp án đúng** dùng mảng, ví dụ đáp án A, B, C trong 6 lựa chọn:
+
+```json
+"options": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D", "Đáp án E", "Đáp án F"],
+"correctAnswer": [0, 1, 2]
+```
+
+Câu nhiều đáp án chỉ được tính đúng khi chọn đủ và không chọn thừa. Giữ nguyên ID câu hỏi đã dùng để tiến độ cũ vẫn khớp. Ứng dụng có MDS301 (`src/data/questions/mds_questions.json`) và DHV301 (`src/data/questions/dhv_questions.json`), mỗi môn 500 câu. ID môn lần lượt là `mds` và `dhv`; tiến độ và bộ ôn tập được lưu riêng theo môn.
 
 ## Cách học và lưu tiến độ
 
 - Chọn **Học theo số câu** để mở bộ chọn Cơ bản, Trung bình, Nâng cao bên dưới; số câu và tiến độ cập nhật theo mức đã chọn. Khi đổi mức, số câu được giảm về giới hạn hợp lệ nếu cần. **Học tất cả** ẩn bộ chọn mức và lấy toàn bộ câu hỏi ở cả ba mức. Câu chưa học được ưu tiên; nếu thiếu, bổ sung câu đã học, không trùng câu trong phiên.
-- Phím **1–4** chọn đáp án; **Enter** chuyển câu sau khi trả lời. Có thể tạm dừng hoặc quay lại mà không mất phiên.
+- Phím **1–9** chọn đáp án; **Enter** chuyển câu sau khi trả lời. Với câu nhiều đáp án, phím số hoặc bấm vào đáp án để chọn/bỏ chọn, rồi nhấn **Kiểm tra** (hoặc **Enter**) để chấm. Có thể tạm dừng hoặc quay lại mà không mất phiên.
 - Câu sai tạo thẻ ôn tập riêng cho mỗi môn. Nhấn thẻ hoặc **Space** để lật; **← / →** đổi thẻ. “Mình đã nhớ!” gỡ câu khỏi bộ thẻ; “Ôn lại sau” giữ câu để học tiếp.
 - Mỗi lần trả lời sai tăng bộ đếm riêng của câu hỏi trong môn đó. Số lần sai chỉ hiển thị trong **Ôn tập câu sai**, lưu trong localStorage và vẫn giữ sau khi gỡ hoặc ẩn thẻ. Câu sai từ dữ liệu cũ bắt đầu ở 1 lần vì trước đây chưa lưu lịch sử đếm.
 - Chỉ có một phiên đang học tại một thời điểm. Khi thay thế phiên dở, ứng dụng yêu cầu xác nhận; câu đã khám phá và bộ thẻ vẫn được giữ.

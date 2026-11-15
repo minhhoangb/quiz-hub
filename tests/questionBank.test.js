@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { editedFilename, getEditedBank, questionsForDifficulty, validateQuestions } from '../src/lib/questionBank.js';
+import { correctAnswers, editedFilename, getEditedBank, isCorrectChoice, isMultiAnswer, normalizeCorrectAnswer, questionsForDifficulty, validateQuestions } from '../src/lib/questionBank.js';
 import { createSession } from '../src/lib/session.js';
 
 const original = JSON.parse(fs.readFileSync(new URL('../src/data/questions/mds_questions.json', import.meta.url)));
@@ -59,8 +59,27 @@ test('only valid saved edits expose the edited source, including an intentionall
 });
 
 test('rejects duplicate IDs, missing content, invalid answers and malformed options', () => {
-  for (const change of [{ id: -1 }, { id: 1.5 }, { question: ' ' }, { explanation: '' }, { difficulty: 'Unknown' }, { options: ['A'] }, { options: ['', 'B', 'C', 'D'] }, { correctAnswer: -1 }, { correctAnswer: 4 }, { correctAnswer: '1' }]) {
+  for (const change of [{ id: -1 }, { id: 1.5 }, { question: ' ' }, { explanation: '' }, { difficulty: 'Unknown' }, { options: ['A'] }, { options: ['', 'B', 'C', 'D'] }, { correctAnswer: -1 }, { correctAnswer: 4 }, { correctAnswer: '1' }, { correctAnswer: [] }, { correctAnswer: [0, 0] }, { correctAnswer: [1, 4] }, { options: Array(11).fill('X') }]) {
     assert.ok(validateQuestions([{ ...original[0], ...change }]));
   }
   assert.ok(validateQuestions([original[0], original[0]]));
+});
+
+test('questions may have 2 to 10 options and several correct answers', () => {
+  const multi = { ...original[0], options: ['A', 'B', 'C', 'D', 'E', 'F'], correctAnswer: [0, 1, 2] };
+  assert.equal(validateQuestions([multi]), '');
+  assert.equal(validateQuestions([{ ...original[0], options: ['Đúng', 'Sai'], correctAnswer: 0 }]), '');
+  assert.deepEqual(correctAnswers(multi), [0, 1, 2]);
+  assert.deepEqual(correctAnswers(original[0]), [original[0].correctAnswer]);
+  assert.equal(isMultiAnswer(multi), true);
+  assert.equal(isMultiAnswer(original[0]), false);
+  assert.equal(isMultiAnswer({ ...original[0], correctAnswer: [3] }), false);
+  assert.equal(isCorrectChoice(multi, [2, 0, 1]), true);
+  assert.equal(isCorrectChoice(multi, [0, 1]), false);
+  assert.equal(isCorrectChoice(multi, [0, 1, 2, 3]), false);
+  assert.equal(isCorrectChoice(multi, null), false);
+  assert.equal(isCorrectChoice(original[0], original[0].correctAnswer), true);
+  assert.equal(isCorrectChoice(original[0], [original[0].correctAnswer]), true);
+  assert.equal(normalizeCorrectAnswer([2]), 2);
+  assert.deepEqual(normalizeCorrectAnswer([3, 1]), [1, 3]);
 });

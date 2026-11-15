@@ -1,4 +1,5 @@
 import { readAll } from './storage.js';
+import { MAX_OPTIONS } from './questionBank.js';
 
 export function shuffle(items, random = Math.random) {
   const result = [...items];
@@ -31,10 +32,19 @@ export function resumeSession(subjectId, state = readAll()) {
   return state.session?.status === 'active' && state.session.subjectId === subjectId ? state.session : null;
 }
 
+const validIndex = value => Number.isInteger(value) && value >= 0 && value < MAX_OPTIONS;
+
+// chosen: null (Không biết), một chỉ số, hoặc mảng chỉ số không trùng (câu nhiều đáp án).
+function validChoice(chosen) {
+  if (chosen === null) return true;
+  if (Array.isArray(chosen)) return chosen.length > 0 && new Set(chosen).size === chosen.length && chosen.every(validIndex);
+  return validIndex(chosen);
+}
+
 export function recordAnswer(session, questionId, chosen, correct) {
-  if (session.status !== 'active' || session.questionIds[session.currentIndex] !== questionId || session.answers.some(answer => answer.questionId === questionId) || !Number.isInteger(chosen) || chosen < 0 || chosen > 3) return session;
+  if (session.status !== 'active' || session.questionIds[session.currentIndex] !== questionId || session.answers.some(answer => answer.questionId === questionId) || !validChoice(chosen)) return session;
   // App lưu session trả về cùng wrong/answeredIds trong một lần ghi nguyên tử.
-  return { ...session, answers: [...session.answers, { questionId, chosen, correct }] };
+  return { ...session, answers: [...session.answers, { questionId, chosen: Array.isArray(chosen) ? chosen.toSorted((a, b) => a - b) : chosen, correct: chosen !== null && correct }] };
 }
 
 export function finishSession(session, stats = {}) {

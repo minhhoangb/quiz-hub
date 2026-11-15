@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, BookOpen, ChartNoAxesCombined, Check, GraduationCap, Layers, Leaf, ShieldCheck, Target } from 'lucide-react';
 import allSubjects from './data/subjects.js';
 import { CARD_VISIBILITY_KEY } from './data/cardVisibility.js';
-import { downloadQuestions, EDITED_BANKS_KEY, getEditedBank, questionsForDifficulty, validateQuestions } from './lib/questionBank.js';
+import { downloadQuestions, EDITED_BANKS_KEY, getEditedBank, isCorrectChoice, questionsForDifficulty, validateQuestions } from './lib/questionBank.js';
 import usePersistedState from './hooks/usePersistedState.js';
 import { addWrong, initialState, removeWrong, STORAGE_KEY } from './lib/storage.js';
 import { createSession, finishSession, recordAnswer, resumeSession } from './lib/session.js';
@@ -89,10 +89,11 @@ export default function App() {
   }
   function answer(question, chosen) {
     setState(previous => {
-      const session = recordAnswer(previous.session, question.id, chosen, chosen === question.correctAnswer);
+      const correct = isCorrectChoice(question, chosen);
+      const session = recordAnswer(previous.session, question.id, chosen, correct);
       if (session === previous.session) return previous;
       let next = { ...previous, session, answeredIds: { ...previous.answeredIds, [subjectId]: [...new Set([...(previous.answeredIds[subjectId] ?? []), question.id])] } };
-      if (chosen !== question.correctAnswer) next = addWrong(subjectId, question.id, next);
+      if (!correct) next = addWrong(subjectId, question.id, next);
       return next;
     });
   }
