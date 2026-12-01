@@ -1,0 +1,5106 @@
+[
+ {
+  "id": 1,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "In the lecture, a KPI is defined as any measurable number.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sai. Slide phân biệt: Metric là bất kỳ con số đo được nào; KPI là metric then chốt gắn trực tiếp với mục tiêu và quyết định. (Deck 1, slide 15)"
+ },
+ {
+  "id": 2,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Which of the following are given as examples of KPIs (not just metrics) in the lecture? (Choose 3)",
+  "options": [
+   "Page views",
+   "Churn rate",
+   "Number of customers",
+   "On-time delivery rate",
+   "Conversion rate"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Ví dụ KPI trên slide: conversion rate, churn rate, profit margin, on-time delivery rate. Page views và number of customers là ví dụ của metric. (Deck 1, slide 15)"
+ },
+ {
+  "id": 3,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Which of the following are examples of data problems rather than business problems? (Choose 2)",
+  "options": [
+   "Customer support is slow.",
+   "Which customer segment has the highest churn rate?",
+   "What is the average response time by channel and shift?",
+   "Sales are down."
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Data problem phải cụ thể, đo được và trả lời được bằng dữ liệu. 'Sales are down' và 'Customer support is slow' là business problem (rộng, mang tính quản lý). (Deck 1, slide 13)"
+ },
+ {
+  "id": 4,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Which items are listed as typical contents of a data dictionary? (Choose 4)",
+  "options": [
+   "Business meaning",
+   "Dashboard page layout",
+   "Data type",
+   "Valid range or categories",
+   "Field name",
+   "Chart type for each field"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Nội dung điển hình của data dictionary: field name, business meaning, data type, example value, valid range or categories, quality note. Loại biểu đồ và bố cục dashboard không thuộc danh sách này. (Deck 1, slide 21)"
+ },
+ {
+  "id": 5,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "According to the lecture, which qualities should a good analysis objective have? (Choose 3)",
+  "options": [
+   "Measurable enough to support KPI selection",
+   "Specific enough to lead to a focused deliverable",
+   "Relevant to an actual business decision",
+   "Defined only after charts are built",
+   "As broad as possible, such as \"Find insights\""
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Mục tiêu phân tích tốt cần rõ ràng, đo được để chọn KPI, gắn với quyết định thực tế, khả thi và đủ cụ thể. 'Find insights' được slide nêu là quá rộng. (Deck 1, slide 12)"
+ },
+ {
+  "id": 6,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common early mistakes in data projects? (Choose 2)",
+  "options": [
+   "Coding immediately before understanding what each column means",
+   "Identifying who will use the results",
+   "Writing a problem statement before coding",
+   "Using every available metric instead of choosing meaningful KPIs"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Slide liệt kê các lỗi đầu dự án như code ngay khi chưa hiểu cột, dùng mọi metric thay vì chọn KPI có ý nghĩa. Viết problem statement và xác định người dùng là việc nên làm. (Deck 1, slide 6)"
+ },
+ {
+  "id": 7,
+  "topic": "Problem Framing",
+  "difficulty": "Medium",
+  "question": "According to the working definition, what does a schema tell us? (Choose 3)",
+  "options": [
+   "The final KPI target values",
+   "The colour scheme of the final dashboard",
+   "Which fields act as identifiers or links",
+   "How the tables relate to each other",
+   "What tables or entities exist"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Schema là mô tả logic cấu trúc dữ liệu: có những bảng/thực thể nào, chúng liên hệ ra sao, và trường nào là định danh hoặc khóa liên kết. (Deck 1, slide 19)"
+ },
+ {
+  "id": 8,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Without dataset understanding, which mistakes can happen according to the lecture? (Choose 2)",
+  "options": [
+   "Joining the wrong tables",
+   "Identifying the right stakeholders",
+   "Building a clear data dictionary",
+   "Treating dates as plain strings"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Thiếu hiểu biết về dữ liệu có thể dẫn tới join sai bảng, đọc sai cột, tính sai KPI, coi ID là số lượng, coi ngày là chuỗi thường, làm sạch sai trường. (Deck 1, slide 18)"
+ },
+ {
+  "id": 9,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Which examples of data-type risk does the lecture give? (Choose 3)",
+  "options": [
+   "The dataset has too few rows to chart",
+   "order_date is stored as plain text",
+   "The dashboard uses too many colours",
+   "customer_id looks numeric but is an identifier",
+   "revenue contains commas or currency symbols"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Ví dụ rủi ro kiểu dữ liệu: customer_id trông như số nhưng là định danh, order_date lưu dạng text, revenue chứa dấu phẩy/ký hiệu tiền tệ, status có nhãn không nhất quán. (Deck 1, slide 24)"
+ },
+ {
+  "id": 10,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Which questions belong to the first-pass checklist for reading a dataset before coding? (Choose 4)",
+  "options": [
+   "Are the data types plausible?",
+   "Will joins be required?",
+   "How many rows and columns are there?",
+   "Which machine learning model is best?",
+   "Which chart colours fit the company brand?",
+   "Is there a key field?"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "explanation": "Checklist đọc dữ liệu lần đầu gồm: số dòng/cột, số file/bảng, có trường khóa không, null/trùng lặp, cột khó hiểu, kiểu dữ liệu hợp lý không, trường nào phục vụ KPI, có cần join không. (Deck 1, slide 25)"
+ },
+ {
+  "id": 11,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "According to the lecture, stakeholders influence which of the following? (Choose 3)",
+  "options": [
+   "The required KPI",
+   "The format of communication",
+   "The number of rows in the raw file",
+   "The data type stored in each column",
+   "The business question"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "Stakeholder ảnh hưởng tới câu hỏi kinh doanh, KPI cần thiết, mức chi tiết đầu ra, hình thức truyền đạt và sự đánh đổi giữa độ chính xác, tốc độ, khả năng dùng. (Deck 1, slide 10)"
+ },
+ {
+  "id": 12,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "In the example sales schema, which table is described as the event table?",
+  "options": [
+   "Customers",
+   "Orders",
+   "Products",
+   "OrderItems"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Slide diễn giải: Orders là bảng sự kiện; Customers và Products cung cấp ngữ cảnh; OrderItems cho chi tiết giao dịch ở mức mặt hàng. (Deck 1, slide 20)"
+ },
+ {
+  "id": 13,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "According to the lesson recap, what should a good data project start with?",
+  "options": [
+   "Writing code to load the file",
+   "Building the most attractive chart",
+   "A business context",
+   "Collecting every available metric"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Recap: dự án dữ liệu tốt bắt đầu từ bối cảnh kinh doanh, không phải từ code. (Deck 1, slide 32)"
+ },
+ {
+  "id": 14,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "Why does the lecture call \"Analyze this dataset\" and \"Build a dashboard\" weak questions?",
+  "options": [
+   "They are too specific to answer",
+   "They contain too many KPIs",
+   "They name the wrong stakeholder",
+   "They are tasks, not data questions"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Slide ghi rõ các câu như 'Analyze this dataset', 'Find some insights', 'Build a dashboard' là nhiệm vụ, không phải câu hỏi dữ liệu. (Deck 1, slide 14)"
+ },
+ {
+  "id": 15,
+  "topic": "Problem Framing",
+  "difficulty": "Easy",
+  "question": "In the minimal data dictionary template, how should customer_id be treated?",
+  "options": [
+   "As an ID, not a numeric feature",
+   "As a measure to sum in reports",
+   "As a date that needs parsing",
+   "As a free-text comment field"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Mẫu data dictionary ghi chú customer_id: coi là ID, không phải biến số để tính toán. (Deck 1, slide 22)"
+ },
+ {
+  "id": 16,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as things that can go wrong with CSV files? (Choose 3)",
+  "options": [
+   "Pagination and rate limits",
+   "Merged cells and subtotals inside the table",
+   "Null values represented as blanks, NA, N/A, or -",
+   "Encoding issues such as UTF-8 vs cp1252",
+   "Wrong delimiter or decimal separator"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Rủi ro của CSV: sai delimiter/dấu thập phân, lỗi encoding, text có dấu ngoặc và dấu phẩy, giá trị null biểu diễn nhiều kiểu. Merged cells là rủi ro của Excel; pagination/rate limits là rủi ro của API. (Deck 2, slides 10–11)"
+ },
+ {
+  "id": 17,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which of the following are Excel-specific risks according to the lecture? (Choose 2)",
+  "options": [
+   "Authentication and rate limits",
+   "Nested arrays and dictionaries",
+   "Merged cells, subtotals, and notes inside the table",
+   "Hidden rows/columns or formulas interpreted as values"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Rủi ro riêng của Excel: nhiều sheet cấu trúc không đồng nhất, merged cells/subtotal/ghi chú trong bảng, lỗi định dạng ngày, hàng/cột ẩn hoặc công thức bị hiểu là giá trị. Auth là của API, nested arrays là của JSON. (Deck 2, slides 13, 15, 17)"
+ },
+ {
+  "id": 18,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "When acquiring data from an API, which items must be documented according to the lecture? (Choose 4)",
+  "options": [
+   "Authentication method if any",
+   "Merged cells found in each sheet",
+   "The chart type planned for the dashboard",
+   "Endpoint and method",
+   "Request parameters and headers",
+   "Response timestamp, pagination, and selected fields"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Với API cần ghi lại: endpoint và method, tham số và header của request, phương thức xác thực, timestamp phản hồi, phân trang và các trường đã chọn. (Deck 2, slide 15)"
+ },
+ {
+  "id": 19,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which of the following are common JSON challenges mentioned in the lecture? (Choose 3)",
+  "options": [
+   "Nested arrays and dictionaries",
+   "Hidden rows in worksheets",
+   "Wrong worksheet name",
+   "Mixed types inside the same key",
+   "Fields missing in some records"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4
+  ],
+  "explanation": "Thách thức của JSON: mảng và dictionary lồng nhau, trường thiếu ở một số bản ghi, kiểu dữ liệu lẫn lộn trong cùng một key, cần flatten trước khi phân tích. Hàng ẩn và tên sheet là vấn đề của Excel. (Deck 2, slides 14, 17)"
+ },
+ {
+  "id": 20,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which items appear on the first-pass validation checklist before cleaning? (Choose 3)",
+  "options": [
+   "The regression model has high accuracy",
+   "Identifiers are not treated as measures",
+   "The charts look attractive",
+   "Date/time columns parsed correctly",
+   "Row count looks plausible"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Checklist xác thực lần đầu: số dòng hợp lý, đủ cột, tên cột chuẩn hóa, kiểu dữ liệu hợp lý, dòng mẫu có nghĩa, thấy được missing/duplicate, cột ngày giờ parse đúng, ID không bị coi là số đo. (Deck 2, slide 19)"
+ },
+ {
+  "id": 21,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which of the following are typical mistakes when acquiring data? (Choose 2)",
+  "options": [
+   "Flattening JSON without understanding structure",
+   "Checking the file's freshness before using it",
+   "Documenting API request parameters and timestamps",
+   "Trusting column types guessed by software"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Lỗi thường gặp: dùng file đầu tiên mà không kiểm tra độ mới, bỏ qua sheet/hàng ẩn/công thức/encoding, tin kiểu cột phần mềm đoán, flatten JSON khi chưa hiểu cấu trúc, gọi API mà không ghi tham số/timestamp. (Deck 2, slide 7)"
+ },
+ {
+  "id": 22,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "According to the lecture, the \"best\" source format depends on which factors? (Choose 4)",
+  "options": [
+   "Risk",
+   "Ownership",
+   "The analyst's favourite tool",
+   "The length of the file name",
+   "Update frequency",
+   "Structure"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "explanation": "Slide nêu: định dạng 'tốt nhất' phụ thuộc vào tần suất cập nhật, cấu trúc, quyền sở hữu và rủi ro. (Deck 2, slide 9)"
+ },
+ {
+  "id": 23,
+  "topic": "Data Acquisition",
+  "difficulty": "Medium",
+  "question": "According to the lecture, when is an API an appropriate source? (Choose 2)",
+  "options": [
+   "You are building a one-off historical archive",
+   "The data owner exposes a service rather than files",
+   "Business teams already maintain the data in a workbook",
+   "You need fresher or parameterized data"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "API phù hợp khi cần dữ liệu mới hơn hoặc có tham số, khi chủ dữ liệu cung cấp service thay vì file, khi muốn ghi lại request có thể lặp lại. Kho lưu trữ lịch sử một lần dùng bulk file import; workbook do business duy trì thì dùng Excel. (Deck 2, slides 9, 15, 21)"
+ },
+ {
+  "id": 24,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which steps are part of the practical import validation sequence used before cleaning? (Choose 3)",
+  "options": [
+   "Train a regression model",
+   "Print shape and inspect column names",
+   "Count missing values and duplicates",
+   "Review dtypes and convert obvious mistakes",
+   "Build the final dashboard"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "Trình tự xác thực: load với tùy chọn tường minh, in shape và tên cột, xem dtypes và sửa lỗi rõ ràng, xem head()/tail(), đếm missing và duplicate, lưu notebook/script và giả định. (Deck 2, slide 20)"
+ },
+ {
+  "id": 25,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "In the retail mini case, which source is preferred for a reliable management report?",
+  "options": [
+   "The API endpoint returning current orders",
+   "A JSON log of website events for the quarter",
+   "A CSV export or validated warehouse-style extract",
+   "Hand-typed notes from the last management meeting"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Cho báo cáo quản lý nên ưu tiên CSV export hoặc bản trích kiểu warehouse đã xác thực: snapshot ổn định, dễ tái lập, cấu trúc bảng gọn hơn. (Deck 2, slide 24)"
+ },
+ {
+  "id": 26,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "In the retail mini case, which source is preferred for near-real-time operational action?",
+  "options": [
+   "An API for fresh status data",
+   "An Excel workbook maintained by operations",
+   "A one-off historical CSV archive",
+   "A printed quarterly report"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cho hành động vận hành nên dùng API để có dữ liệu trạng thái mới, vì hàng đợi hiện tại quan trọng hơn sự đầy đủ của lịch sử. (Deck 2, slide 24)"
+ },
+ {
+  "id": 27,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which source does the lecture match with app event behavior?",
+  "options": [
+   "Excel workbook plus validation",
+   "CSV export from the order system",
+   "Printed board report",
+   "JSON/event logs"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Trong ví dụ, hành vi sự kiện ứng dụng dùng JSON/event logs vì bản ghi bán cấu trúc rất tự nhiên với dạng này. (Deck 2, slide 21)"
+ },
+ {
+  "id": 28,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "Which pandas function does the lecture use to turn nested JSON into a flat table?",
+  "options": [
+   "read_excel",
+   "json_normalize",
+   "raise_for_status",
+   "read_csv"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Slide dùng json_normalize(payload['results']) để chuyển JSON lồng nhau thành bảng phẳng. (Deck 2, slide 18)"
+ },
+ {
+  "id": 29,
+  "topic": "Data Acquisition",
+  "difficulty": "Easy",
+  "question": "According to the lecture's safe pattern for nested JSON, what should you inspect first?",
+  "options": [
+   "The decimal separator",
+   "The workbook's sheet names",
+   "Top-level keys",
+   "The dashboard layout"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Mẫu an toàn: kiểm tra top-level keys trước, xác định đơn vị quan sát, chỉ flatten các trường cần cho câu hỏi kinh doanh, ghi lại trường bị bỏ. (Deck 2, slide 18)"
+ },
+ {
+  "id": 30,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "According to the lecture, outliers are always data errors and should be removed.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sai. Slide nhấn mạnh outlier không phải lúc nào cũng là lỗi (ví dụ đơn hàng cao cấp thật). Trước khi loại cần hỏi giá trị là bất khả thi, khó xảy ra hay chỉ là cực trị, và ghi lại quy tắc. (Deck 3, slide 23)"
+ },
+ {
+  "id": 31,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which of the following are among the six practical data quality dimensions in the lecture? (Choose 4)",
+  "options": [
+   "Validity",
+   "Completeness",
+   "Uniqueness",
+   "Accuracy",
+   "Visual appeal",
+   "Popularity"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "Sáu chiều chất lượng dữ liệu: accuracy, completeness, consistency, validity, uniqueness, timeliness. Popularity và visual appeal không thuộc danh sách. (Deck 3, slide 7)"
+ },
+ {
+  "id": 32,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which of the following are examples of hidden missingness given in the lecture? (Choose 3)",
+  "options": [
+   "A correctly recorded revenue value",
+   "A region label written in the standard form",
+   "Placeholder values such as 999, 0, N/A, unknown, -1",
+   "Dates such as 1900-01-01 used as a default",
+   "Empty strings or whitespace-only text"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Missing không chỉ là NaN/ô trống: còn có giá trị giữ chỗ (999, 0, N/A, unknown, -1), chuỗi rỗng/chỉ khoảng trắng, ngày mặc định như 1900-01-01. (Deck 3, slide 10)"
+ },
+ {
+  "id": 33,
+  "topic": "Data Quality",
+  "difficulty": "Medium",
+  "question": "Which statements about missing-data mechanisms match the lecture? (Choose 2)",
+  "options": [
+   "MAR: missingness is always caused by a random technical glitch",
+   "MCAR is the most common case in practice",
+   "MNAR: missingness relates to the value itself",
+   "MCAR: the absence is unrelated to other variables or to the missing value itself"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "MCAR: việc thiếu không liên quan tới biến khác hay chính giá trị bị thiếu, và hiếm gặp trong thực tế. MAR: thiếu liên quan tới biến quan sát được. MNAR: thiếu liên quan tới chính giá trị đó. Lỗi kỹ thuật ngẫu nhiên là ví dụ của MCAR. (Deck 3, slide 11)"
+ },
+ {
+  "id": 34,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which of the following are typical treatment options for missing values listed in the lecture? (Choose 4)",
+  "options": [
+   "Impute simple values such as median, mode, or \"Unknown\"",
+   "Drop every row with any null value in a wide dataset",
+   "Delete rows when the fraction is small and the record is not critical",
+   "Always replace every missing value with zero",
+   "Keep missingness explicit with a missing-flag column",
+   "Delete columns when a field is mostly empty and adds little value"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Các lựa chọn: xóa dòng, xóa cột, điền giá trị đơn giản, điền theo quy tắc, giữ missing tường minh bằng cột cờ. Slide nói không có phương pháp 'tốt nhất' nếu thiếu bối cảnh, và xếp việc xóa mọi dòng có null trong dữ liệu rộng vào nhóm 'Use caution'. (Deck 3, slides 14–15)"
+ },
+ {
+  "id": 35,
+  "topic": "Data Quality",
+  "difficulty": "Medium",
+  "question": "Which practices does the lecture place under \"Use caution\" when treating missing values? (Choose 3)",
+  "options": [
+   "Using \"Unknown\" for a few blanks in a categorical field when meaningful",
+   "Dropping every row with any null value in a wide dataset",
+   "Replacing missing categories with the most frequent label in a highly imbalanced dataset",
+   "Deleting a row that is missing the primary key",
+   "Imputing revenue or profit without understanding the business process"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Nhóm 'Use caution': điền revenue/profit khi chưa hiểu quy trình, thay category thiếu bằng nhãn phổ biến nhất khi dữ liệu mất cân bằng, xóa mọi dòng có null trong dữ liệu rộng. Dùng 'Unknown' và xóa dòng thiếu khóa chính thuộc nhóm 'Usually acceptable'. (Deck 3, slide 15)"
+ },
+ {
+  "id": 36,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which profiling questions does the lecture recommend asking before any treatment of missing data? (Choose 3)",
+  "options": [
+   "How much is missing?",
+   "Would removal bias the sample?",
+   "Which chart colour looks best?",
+   "Where is it missing?",
+   "How fast will the dashboard load?"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Câu hỏi profiling trước khi xử lý: thiếu bao nhiêu, thiếu ở đâu, cột có quan trọng không, có khôi phục được không, xóa có làm lệch mẫu không. (Deck 3, slide 13)"
+ },
+ {
+  "id": 37,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which of the following are artifacts that should be documented after cleaning? (Choose 2)",
+  "options": [
+   "Cleaning log",
+   "A marketing brochure",
+   "Assumption note",
+   "A new dashboard colour theme"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Sau khi làm sạch cần có: cleaning log, data dictionary cập nhật, script/notebook tái lập, assumption note. (Deck 3, slide 24)"
+ },
+ {
+  "id": 38,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which simple remedies for inconsistent category labels are mentioned in the lecture? (Choose 2)",
+  "options": [
+   "Deleting the whole category column",
+   "Replacing labels with random codes",
+   "Trimming spaces",
+   "Mapping synonyms"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Cách khắc phục đơn giản: cắt khoảng trắng, đồng nhất chữ hoa/thường, ánh xạ từ đồng nghĩa, giữ một codebook chuẩn. (Deck 3, slide 21)"
+ },
+ {
+  "id": 39,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which of the following are validity checks the lecture says students can automate quickly? (Choose 3)",
+  "options": [
+   "The dashboard loads in under one second",
+   "Chart titles are short",
+   "Primary key uniqueness",
+   "Required fields present",
+   "Allowed category values only"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Kiểm tra validity tự động: trường bắt buộc có mặt, chỉ giá trị category cho phép, định dạng ngày parse được, giá trị số trong khoảng hợp lý, khóa chính duy nhất. (Deck 3, slide 22)"
+ },
+ {
+  "id": 40,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which type of duplicate is a valid repeated event that only looks like a duplicate?",
+  "options": [
+   "Exact duplicate",
+   "Entity duplicate",
+   "Process duplicate",
+   "Schema duplicate"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Process duplicates: một sự kiện lặp lại hợp lệ trông giống bản trùng nhưng thực ra không phải. Vì vậy cần hỏi định nghĩa nghiệp vụ của 'một bản ghi'. (Deck 3, slide 20)"
+ },
+ {
+  "id": 41,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which data quality dimension means \"the same concept is recorded the same way\", with \"M\", \"Male\", \"male\" as a warning sign?",
+  "options": [
+   "Accuracy",
+   "Consistency",
+   "Timeliness",
+   "Uniqueness"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Consistency: cùng một khái niệm được ghi theo cùng một cách; dấu hiệu cảnh báo là 'M', 'Male', 'male'. (Deck 3, slide 7)"
+ },
+ {
+  "id": 42,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "Which data quality dimension asks whether data are current enough for the decision?",
+  "options": [
+   "Validity",
+   "Completeness",
+   "Accuracy",
+   "Timeliness"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Timeliness: dữ liệu đủ mới cho quyết định; dấu hiệu cảnh báo là snapshot lỗi thời hoặc làm mới chậm. (Deck 3, slide 7)"
+ },
+ {
+  "id": 43,
+  "topic": "Data Quality",
+  "difficulty": "Easy",
+  "question": "In the student performance mini case, what might a blank GraduationDate simply mean?",
+  "options": [
+   "The student has not yet graduated",
+   "The GPA value is invalid",
+   "The StudentID is duplicated",
+   "The Program label is inconsistent"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cần xử lý GraduationDate trống cẩn thận vì nó có thể chỉ có nghĩa là sinh viên chưa tốt nghiệp. (Deck 3, slide 30)"
+ },
+ {
+  "id": 44,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "Which of the following does the lecture list under cleaning rather than transformation/feature preparation? (Choose 4)",
+  "options": [
+   "Reshape tables",
+   "Handle missing values",
+   "Standardize invalid entries",
+   "Bin, encode, scale, normalize",
+   "Fix wrong types",
+   "Remove duplicates"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Cleaning: sửa kiểu sai, xử lý missing, xóa trùng, chuẩn hóa giá trị không hợp lệ. Reshape bảng và bin/encode/scale/normalize thuộc transformation/feature preparation. (Deck 4, slide 7)"
+ },
+ {
+  "id": 45,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "Which of the following are common derived date parts in datetime decomposition? (Choose 3)",
+  "options": [
+   "Email domain",
+   "Weekday",
+   "Quarter",
+   "Year",
+   "Product family"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "Các phần ngày thường tách ra: year, quarter, month, weekday, hour/time band, lag since previous event. Email domain và product family là ví dụ trích từ text. (Deck 4, slides 13, 19)"
+ },
+ {
+  "id": 46,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Medium",
+  "question": "Which of the following are examples of data leakage given in the lecture? (Choose 2)",
+  "options": [
+   "Scaling using the full dataset before the split",
+   "Using final status to build an early-warning feature",
+   "Trimming spaces in region names",
+   "Splitting order_date into year and month"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Leakage xảy ra khi thông tin tương lai hoặc kết quả mục tiêu lọt vào bước chuẩn bị quá sớm, ví dụ dùng final status để tạo đặc trưng cảnh báo sớm, scale trên toàn bộ dữ liệu trước khi chia. Cắt khoảng trắng và tách ngày là biến đổi bình thường. (Deck 4, slides 21, 19, 25)"
+ },
+ {
+  "id": 47,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common risks when transformation becomes dangerous? (Choose 3)",
+  "options": [
+   "Binning without justification",
+   "Over-transforming until variables lose meaning",
+   "Combining categories that should stay separate",
+   "Documenting each decision",
+   "Keeping original columns when possible"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Rủi ro: biến đổi quá mức đến mất ý nghĩa, bin không có lý do, gộp các category nên tách riêng, tạo đặc trưng với giả định nghiệp vụ ẩn. Giữ cột gốc và ghi lại quyết định là cách phòng tránh. (Deck 4, slide 20)"
+ },
+ {
+  "id": 48,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "At minimum, which items should be recorded for every important transformation? (Choose 4)",
+  "options": [
+   "The dashboard page it appears on",
+   "Rule or formula",
+   "Reason",
+   "Source column(s)",
+   "New column name",
+   "The chart colour used"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Tối thiểu cần ghi: cột nguồn, tên cột mới, quy tắc hoặc công thức, lý do, và các lưu ý có thể có. (Deck 4, slide 26)"
+ },
+ {
+  "id": 49,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "Which statements about reshaping data match the lecture? (Choose 2)",
+  "options": [
+   "Pivot and melt affect what can be plotted, grouped, or modeled",
+   "Long → wide is never useful for reporting",
+   "Pivot and melt are purely cosmetic operations",
+   "Wide → long is useful for comparison across repeated measures"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Wide → long hữu ích để so sánh các phép đo lặp lại; long → wide hữu ích cho một số định dạng báo cáo. Pivot và melt không phải thao tác thẩm mỹ: chúng ảnh hưởng tới những gì có thể vẽ, nhóm hoặc mô hình hóa. (Deck 4, slide 14)"
+ },
+ {
+  "id": 50,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "Which statements about merging and combining datasets match the lecture? (Choose 2)",
+  "options": [
+   "A technically valid merge can never create analytical errors",
+   "Merge datasets when variables needed for one question live in different tables",
+   "Concatenate when datasets share the same structure",
+   "Join keys do not need checking if the merge runs without errors"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Merge khi biến cần cho một câu hỏi nằm ở các bảng khác nhau; concatenate khi dữ liệu cùng cấu trúc. Luôn kiểm tra khóa join, độ chi tiết (grain) và hiệu ứng nhân bản; merge hợp lệ về kỹ thuật vẫn có thể gây sai phân tích. (Deck 4, slide 15)"
+ },
+ {
+  "id": 51,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Medium",
+  "question": "Which statements about scaling and normalization match the lecture? (Choose 3)",
+  "options": [
+   "For descriptive dashboards, scaling is often unnecessary",
+   "Scaling changes magnitude for comparability across variables",
+   "For some models or distance-based analyses, scaling matters more",
+   "Scaling is mainly used to fix spelling in category labels",
+   "Scaling should always be applied to every variable"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Scaling thay đổi độ lớn để so sánh giữa các biến; với dashboard mô tả thường không cần; với một số mô hình hoặc phân tích dựa trên khoảng cách thì quan trọng hơn. Slide dặn không bao giờ scale một cách máy móc. (Deck 4, slide 18)"
+ },
+ {
+  "id": 52,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "Which warnings about encoding categorical variables are given in the lecture? (Choose 2)",
+  "options": [
+   "One-hot encoding is not always needed for simple reporting",
+   "One-hot encoding is always required, even for simple reports",
+   "Do not encode IDs as meaningful numeric features",
+   "IDs should be encoded as numeric features for modeling"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Cảnh báo: không mã hóa ID thành đặc trưng số có ý nghĩa; one-hot không phải lúc nào cũng cần cho báo cáo đơn giản; cách mã hóa phụ thuộc vào tác vụ phía sau. (Deck 4, slide 17)"
+ },
+ {
+  "id": 53,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "Unifying \"Completed, complete, done\" into \"Completed\" is an example of which transformation pattern?",
+  "options": [
+   "Binning and grouping",
+   "Recoding categories",
+   "Datetime decomposition",
+   "Reshaping data"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Pattern 1 – recoding categories: hợp nhất giá trị status, chuẩn hóa tên vùng, ánh xạ nhãn dài sang nhãn gọn. (Deck 4, slide 10)"
+ },
+ {
+  "id": 54,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "In the student performance mini case, which field should not be used to create early-warning predictors?",
+  "options": [
+   "student_id",
+   "date_of_birth",
+   "course_name",
+   "final_result"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Cảnh báo leakage: final_result không được dùng để tạo biến dự báo cảnh báo sớm; completion_status cũng có thể rò rỉ nếu dự báo trước khi hoàn thành. (Deck 4, slide 30)"
+ },
+ {
+  "id": 55,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "\"Revenue = quantity × unit price\" is given as an example of which transformation pattern?",
+  "options": [
+   "Derived features",
+   "Data leakage",
+   "Scaling and normalization",
+   "Concatenation"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Pattern 3 – derived features: tạo biến mới từ trường có sẵn khi mang nghĩa rõ hơn, ví dụ revenue = quantity × unit price, profit margin, order month. Cần ghi công thức và ý nghĩa nghiệp vụ. (Deck 4, slide 12)"
+ },
+ {
+  "id": 56,
+  "topic": "Transformation and Feature Preparation",
+  "difficulty": "Easy",
+  "question": "In the workflow shown in the lecture, which step comes immediately before transformation/feature preparation?",
+  "options": [
+   "Data sourcing",
+   "EDA/modeling",
+   "Cleaning",
+   "Dashboarding"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Quy trình: business question → data sourcing → profiling → cleaning → transformation/feature preparation → EDA/modeling/dashboarding. (Deck 4, slide 6)"
+ },
+ {
+  "id": 57,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "A right-skewed distribution has a long tail on the high-value side.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Đúng. Phân phối lệch phải có đuôi dài về phía giá trị cao; lệch trái có đuôi dài về phía giá trị thấp. Với dữ liệu lệch, mean thường bị kéo về phía đuôi. (Deck 5, slide 17)"
+ },
+ {
+  "id": 58,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Which of the following are part of the five-number summary? (Choose 4)",
+  "options": [
+   "Minimum",
+   "Standard deviation",
+   "Q1",
+   "Mean",
+   "Median",
+   "Maximum"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Five-number summary gồm: minimum, Q1 (phân vị 25), median (phân vị 50), Q3 (phân vị 75), maximum. Mean và standard deviation không thuộc tóm tắt này. (Deck 5, slide 13)"
+ },
+ {
+  "id": 59,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Which summaries does the lecture suggest for a categorical variable? (Choose 3)",
+  "options": [
+   "Mode",
+   "Standard deviation",
+   "Proportion",
+   "Frequency",
+   "Quantiles"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Biến categorical: frequency, proportion, mode. Mean, median, std, quantiles dùng cho biến numerical. (Deck 5, slide 10)"
+ },
+ {
+  "id": 60,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "According to the rule of thumb, when should you use the median? (Choose 2)",
+  "options": [
+   "When the distribution is roughly symmetric with limited outliers",
+   "When the data are noisy or contain extreme values",
+   "When the distribution is skewed",
+   "When summarizing categories or repeated operational statuses"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Median bền vững hơn khi dữ liệu lệch hoặc có giá trị cực trị; dùng mean khi phân phối gần đối xứng; dùng mode cho category hoặc trạng thái lặp lại. (Deck 5, slide 11)"
+ },
+ {
+  "id": 61,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Which statements about spread match the lecture? (Choose 2)",
+  "options": [
+   "Two groups can have the same average but very different consistency",
+   "Standard deviation focuses only on the middle 50% of values",
+   "The interquartile range (IQR) focuses on the middle 50% and is robust to outliers",
+   "Variance tells us which category occurs most often"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "IQR tập trung vào 50% ở giữa và bền với outlier; variance/standard deviation tóm tắt mức phân tán quanh mean; hai nhóm có thể cùng trung bình nhưng độ ổn định rất khác. (Deck 5, slide 12)"
+ },
+ {
+  "id": 62,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common visual tools for looking at a distribution? (Choose 3)",
+  "options": [
+   "Density plot",
+   "Histogram",
+   "Box plot",
+   "KPI card",
+   "Gantt chart"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Công cụ trực quan phổ biến cho phân phối: histogram, density plot, box plot, violin plot (khi phù hợp). (Deck 5, slide 16)"
+ },
+ {
+  "id": 63,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Which of the following are typical mistakes when teams skip descriptive statistics? (Choose 3)",
+  "options": [
+   "Comparing totals without checking group size",
+   "Investigating outliers before deciding what to do",
+   "Assuming a normal shape without visual confirmation",
+   "Using the mean only when the data are heavily skewed",
+   "Checking a numerical summary alongside each chart"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Lỗi điển hình: chỉ dùng mean khi dữ liệu lệch mạnh, so sánh tổng mà không xét cỡ nhóm, coi outlier là lỗi khi thiếu bối cảnh, giả định phân phối chuẩn mà không kiểm tra bằng hình, đọc một biểu đồ mà không xem tóm tắt số. (Deck 5, slide 7)"
+ },
+ {
+  "id": 64,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Which items belong to the minimum grouped summary recommended in the lecture? (Choose 4)",
+  "options": [
+   "Mean or median",
+   "The sum of the ID column",
+   "Count",
+   "Spread (std or IQR)",
+   "Share / proportion when relevant",
+   "The chart title"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Tóm tắt theo nhóm tối thiểu: count, mean hoặc median, spread (std hoặc IQR), tỷ trọng khi phù hợp. Dùng count cùng trung bình để tránh diễn giải quá mức nhóm nhỏ. (Deck 5, slide 14)"
+ },
+ {
+  "id": 65,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Medium",
+  "question": "In the delivery-time mini case (average = 3.8 days), which follow-up metrics does the lecture suggest? (Choose 2)",
+  "options": [
+   "Median delivery time",
+   "Number of product categories",
+   "Delivery time by region or carrier",
+   "Average order value"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Các metric bổ sung gợi ý: median delivery time, IQR hoặc standard deviation, on-time delivery rate, delivery time theo region hoặc carrier. (Deck 5, slide 25)"
+ },
+ {
+  "id": 66,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "According to the lecture, outliers can come from which sources? (Choose 3)",
+  "options": [
+   "The colour scheme of the chart",
+   "Data entry issues",
+   "The number of columns in the dataset",
+   "A distinct subgroup",
+   "Unusual but valid events"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Outlier có thể đến từ lỗi nhập liệu, sự kiện bất thường nhưng hợp lệ, hoặc một nhóm con riêng biệt. Không loại outlier tự động mà cần điều tra trước. (Deck 5, slide 18)"
+ },
+ {
+  "id": 67,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Which chart pairing does the lecture recommend for a categorical distribution?",
+  "options": [
+   "Histogram + mean/median note",
+   "Box plot + robust summary",
+   "Density plot only",
+   "Bar chart + counts / proportions"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Theo bảng chọn biểu đồ theo hình dạng phân phối: phân phối categorical dùng bar chart kèm counts/proportions. (Deck 5, slide 20)"
+ },
+ {
+  "id": 68,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "Two teams have the same average order value of 250. Team B has median 170 and standard deviation 210. How does the lecture describe Team B's distribution?",
+  "options": [
+   "Highly skewed distribution",
+   "Stable order values with few outliers",
+   "Perfectly symmetric distribution",
+   "No variation at all"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Team B: median 170, std 210, vài đơn rất lớn, phân phối lệch mạnh. Team A mới là nhóm ổn định, ít outlier. Cùng mean nhưng thực tế khác nhau. (Deck 5, slide 15)"
+ },
+ {
+  "id": 69,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "How does the lecture say an identifier variable is usually summarized?",
+  "options": [
+   "By its mean and standard deviation, like a measure",
+   "By its trend over time and its seasonality",
+   "It is usually not summarized as a metric",
+   "By counts and rates, like a boolean field"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Identifier thường không được tóm tắt như một metric. Trend/seasonality dành cho datetime; counts và rates dành cho boolean. (Deck 5, slide 10)"
+ },
+ {
+  "id": 70,
+  "topic": "Descriptive Statistics and Distributions",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what may a multimodal distribution indicate?",
+  "options": [
+   "A data-entry error in every row",
+   "Natural segments in the data",
+   "That the mean is always the best summary",
+   "That the variable is an identifier"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Hình dạng đa đỉnh có thể cho thấy các phân khúc tự nhiên trong dữ liệu (ví dụ ngày thường và cuối tuần); một trung bình chung có thể che giấu cấu trúc quan trọng. (Deck 5, slide 19)"
+ },
+ {
+  "id": 71,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Which of the following are examples of relationship analysis rather than group comparison? (Choose 2)",
+  "options": [
+   "Churn rate by contract type",
+   "Sales vs. advertising spend",
+   "Revenue by region",
+   "Study time vs. grade"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Relationship analysis xem hai hay nhiều biến biến động cùng nhau ra sao (sales vs advertising spend, study time vs grade, age vs income). Revenue by region và churn rate by contract type là ví dụ group comparison. (Deck 6, slide 7)"
+ },
+ {
+  "id": 72,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "According to the lecture, which of the following can correlation NOT tell you? (Choose 3)",
+  "options": [
+   "Causation",
+   "A quick summary of linear association",
+   "Which variables are worth exploring early in EDA",
+   "Whether a third variable is driving both patterns",
+   "Whether the relationship is nonlinear"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4
+  ],
+  "explanation": "Correlation không cho biết quan hệ nhân quả, quan hệ có phi tuyến không, hay có biến thứ ba chi phối cả hai không. Nó hữu ích để tóm tắt nhanh liên hệ tuyến tính, sàng lọc sớm trong EDA và tìm biến đáng khám phá. (Deck 6, slide 19)"
+ },
+ {
+  "id": 73,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Which visuals does the lecture recommend for relationship analysis? (Choose 3)",
+  "options": [
+   "A KPI card showing one total",
+   "Facet/small multiples by subgroup",
+   "A decorative 3D chart",
+   "Scatter plot",
+   "Heatmap for many pairwise correlations"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Visual cho relationship: scatter plot (lựa chọn đầu tiên cho hai biến số), scatter + trend line, heatmap cho nhiều tương quan cặp, facet/small multiples để so sánh theo nhóm con. (Deck 6, slide 21)"
+ },
+ {
+  "id": 74,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what makes a good comparison? (Choose 4)",
+  "options": [
+   "The metric matches the decision problem",
+   "The comparison is fair (same time window, same denominator, same unit)",
+   "The groups are clearly defined",
+   "The visual or table makes the comparison easy to read",
+   "Raw totals are compared regardless of group size",
+   "Groups are taken from different time windows without saying so"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "So sánh tốt: nhóm được định nghĩa rõ, metric khớp bài toán quyết định, so sánh công bằng (cùng khung thời gian, mẫu số, đơn vị), bảng/hình dễ đọc. (Deck 6, slide 10)"
+ },
+ {
+  "id": 75,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Which of the following are typical mistakes in group comparison? (Choose 3)",
+  "options": [
+   "Comparing means without checking spread or outliers",
+   "Checking data quality before comparing",
+   "Treating correlation as causation",
+   "Comparing raw totals when group sizes are very different",
+   "Using rates instead of totals for unequal groups"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Lỗi điển hình: so tổng thô khi cỡ nhóm chênh lệch, so mean mà không xem độ phân tán/outlier, coi tương quan là nhân quả, chọn biểu đồ không phù hợp, bỏ qua chất lượng dữ liệu. Dùng tỷ lệ và kiểm tra chất lượng là việc nên làm. (Deck 6, slides 5, 12)"
+ },
+ {
+  "id": 76,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Why does \"correlation ≠ causation\" matter, according to the lecture? (Choose 2)",
+  "options": [
+   "Correlation always reveals the direction of influence",
+   "Two variables can move together because of coincidence",
+   "Subgroups and time effects never affect relationships",
+   "A hidden third factor may affect both variables"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Hai biến có thể cùng biến động do ngẫu nhiên, do yếu tố thứ ba ẩn, hướng ảnh hưởng có thể không rõ, và một số quan hệ do cấu trúc nhóm con hoặc hiệu ứng thời gian. (Deck 6, slide 20)"
+ },
+ {
+  "id": 77,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "When reading a scatter plot, what should you look for according to the lecture? (Choose 4)",
+  "options": [
+   "Clusters and subgroups",
+   "The font used in the axis labels",
+   "Curvature or nonlinear shape",
+   "Overall direction",
+   "Outliers",
+   "Only the single highest point"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Đọc scatter plot: hướng tổng thể, cụm và nhóm con, outlier, độ cong/phi tuyến, mẫu hình có đổi theo category hay thời gian không. (Deck 6, slide 22)"
+ },
+ {
+  "id": 78,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Medium",
+  "question": "Which of the following are hidden problems in relationship analysis? (Choose 3)",
+  "options": [
+   "Outliers can create or hide apparent relationships",
+   "Missing values can bias the visible pattern",
+   "Adding one limitation to the interpretation",
+   "Aggregated data can hide subgroup differences",
+   "Using a scatter plot for two numerical variables"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Vấn đề ẩn: outlier tạo ra hoặc che giấu quan hệ, dữ liệu gộp che khác biệt nhóm con, thang đo không đều làm sai cảm nhận, missing làm lệch mẫu hình. Scatter plot và nêu giới hạn là thực hành tốt. (Deck 6, slides 21, 23, 25)"
+ },
+ {
+  "id": 79,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Medium",
+  "question": "Region North has the highest total revenue. Which steps does the suggested solution path include before investing more there? (Choose 2)",
+  "options": [
+   "Check profit margin by region",
+   "Invest immediately because total revenue is highest",
+   "Compare only total revenue across regions",
+   "Compare revenue per customer, not only total revenue"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Hướng giải: so revenue per customer, xem profit margin theo vùng, so độ ổn định xu hướng theo tháng, xem product mix và AOV, nêu giới hạn là vùng lớn thường chiếm ưu thế về tổng chỉ vì quy mô. (Deck 6, slide 31)"
+ },
+ {
+  "id": 80,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Which visual does the lecture suggest for a distribution comparison such as delivery time by courier?",
+  "options": [
+   "Box plot or violin plot",
+   "Line chart over time",
+   "Pie chart of all couriers",
+   "Sorted bar chart of counts"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Distribution comparison (delivery time by courier) dùng median/spread và box plot hoặc violin plot. (Deck 6, slide 11)"
+ },
+ {
+  "id": 81,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Which visual does the lecture suggest for a time comparison such as monthly orders by team?",
+  "options": [
+   "Bar chart",
+   "Line chart",
+   "Heatmap",
+   "Scatter plot"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Time comparison (monthly orders by team) dùng count/average và line chart. (Deck 6, slide 11)"
+ },
+ {
+  "id": 82,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what does an insight do?",
+  "options": [
+   "It simply says what the data show, without interpretation",
+   "It suggests what to do next, based on evidence and caution",
+   "It explains why the observation matters for a decision",
+   "It lists every raw value in the table for the reader"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Observation nói dữ liệu cho thấy gì; insight giải thích vì sao quan sát đó quan trọng với quyết định; recommendation gợi ý làm gì tiếp theo. (Deck 6, slide 26)"
+ },
+ {
+  "id": 83,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Which of the following is given as an example of a fairer per-unit metric instead of a raw total?",
+  "options": [
+   "Total revenue of the largest region",
+   "Total number of orders",
+   "Total number of defects",
+   "Defects per 1,000 units"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Khi cỡ nhóm khác nhau nên so tỷ lệ, trung bình hoặc giá trị theo đơn vị: revenue per customer, defects per 1,000 units, completion rate, average basket value. (Deck 6, slide 12)"
+ },
+ {
+  "id": 84,
+  "topic": "Relationships and Group Comparisons",
+  "difficulty": "Easy",
+  "question": "Without stronger evidence, which wording does the lecture say good analysts use instead of \"caused by\"?",
+  "options": [
+   "Proved by",
+   "Associated with",
+   "Determined by",
+   "Guaranteed by"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Nhà phân tích tốt nói 'associated with' chứ không nói 'caused by' trừ khi có bằng chứng mạnh hơn. (Deck 6, slide 20)"
+ },
+ {
+  "id": 85,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "For time-based data, the lecture recommends splitting training and testing data randomly rather than chronologically.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sai. Với dữ liệu theo thời gian, slide khuyên chia theo trình tự thời gian thay vì ngẫu nhiên. (Deck 7, slide 12)"
+ },
+ {
+  "id": 86,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as bad targets for regression? (Choose 4)",
+  "options": [
+   "Noisy labels with no business meaning",
+   "Monthly sales",
+   "Values created after the event",
+   "Categories encoded as numbers",
+   "IDs",
+   "House price"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Target xấu cho regression: ID, category mã hóa thành số, nhãn nhiễu không có ý nghĩa nghiệp vụ, giá trị tạo ra sau sự kiện. House price và monthly sales là ví dụ target tốt. (Deck 7, slide 10)"
+ },
+ {
+  "id": 87,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which statements about RMSE match the lecture? (Choose 2)",
+  "options": [
+   "If RMSE is much larger than MAE, a few very bad predictions may be driving the error",
+   "RMSE is more intuitive to explain than MAE",
+   "RMSE penalizes larger errors more strongly than MAE",
+   "RMSE is in a different unit from the target"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "RMSE phạt lỗi lớn mạnh hơn MAE; nếu RMSE lớn hơn nhiều so với MAE thì vài dự đoán rất tệ đang chi phối lỗi. RMSE vẫn cùng đơn vị với target và kém trực quan hơn MAE. (Deck 7, slides 17, 19)"
+ },
+ {
+  "id": 88,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which cautions about R² are given in the lecture? (Choose 3)",
+  "options": [
+   "A low R² always means the model is useless",
+   "R² ≠ accuracy",
+   "R² ≠ causality",
+   "A high R² guarantees good predictions",
+   "R² should never be explained alone"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Lưu ý: R² không phải accuracy, không phải nhân quả, không bao giờ giải thích một mình. R² cao không đảm bảo dự đoán tốt; R² thấp chưa chắc mô hình vô dụng nếu sai số chấp nhận được. (Deck 7, slide 18)"
+ },
+ {
+  "id": 89,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which of the following are common risks before modeling, according to the lecture? (Choose 3)",
+  "options": [
+   "Presenting coefficients or predictions as causal truth",
+   "Starting with a simple, interpretable baseline",
+   "Poor train/test splitting, especially for time-based data",
+   "Data leakage: using information not available at prediction time",
+   "Reading metrics together with business context"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Rủi ro: data leakage, target leakage, chia train/test kém (nhất là dữ liệu thời gian), dùng metric thiếu bối cảnh/hiểu sai R², trình bày hệ số hoặc dự đoán như sự thật nhân quả. Baseline đơn giản và đọc metric kèm bối cảnh là thực hành tốt. (Deck 7, slides 7, 8, 15)"
+ },
+ {
+  "id": 90,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "According to the lecture, which properties should good features (X) have? (Choose 2)",
+  "options": [
+   "Directly revealing the target value",
+   "Relevant to the target",
+   "Recorded after the target is known",
+   "Available at prediction time"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Feature tốt cần liên quan, có sẵn tại thời điểm dự đoán và tương đối sạch. Không đưa vào feature tiết lộ trực tiếp target hoặc xảy ra sau target. (Deck 7, slide 11)"
+ },
+ {
+  "id": 91,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which questions does a baseline model help answer? (Choose 4)",
+  "options": [
+   "Which colours should the dashboard use?",
+   "Is the problem worth modeling further?",
+   "Which variable causes the target to change?",
+   "How large is the typical error?",
+   "Which variables seem influential?",
+   "What can we predict with current features?"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Baseline trả lời: dự đoán được gì với feature hiện có, lỗi điển hình lớn cỡ nào, biến nào có vẻ ảnh hưởng, bài toán có đáng mô hình hóa tiếp không. Quan hệ dự đoán không chứng minh nhân quả. (Deck 7, slides 7, 21)"
+ },
+ {
+  "id": 92,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which statements about residuals match the lecture? (Choose 2)",
+  "options": [
+   "Residuals roughly centered around zero with no obvious pattern are a good sign",
+   "Residuals are only useful for classification models",
+   "A fan shape in the residuals is a good sign",
+   "A residual is the actual value minus the predicted value"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Residual = giá trị thực tế trừ giá trị dự đoán. Dấu hiệu tốt: residual quanh 0, không có mẫu hình. Dấu hiệu cảnh báo: có xu hướng, hình quạt hoặc cấu trúc theo nhóm. (Deck 7, slide 20)"
+ },
+ {
+  "id": 93,
+  "topic": "Regression Workflow",
+  "difficulty": "Medium",
+  "question": "In the apartment price mini case, which columns are suggested as reasonable features? (Choose 3)",
+  "options": [
+   "Bedrooms",
+   "Distance to city center",
+   "Post-sale discounts",
+   "Area",
+   "Final listed price"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Feature hợp lý: area, bedrooms, district, floor, building age, distance to city center. Final listed price là target y. Post-sale discounts là ví dụ leakage cần tránh khi dự đoán giá nhà. (Deck 7, slides 11, 24)"
+ },
+ {
+  "id": 94,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which rules of thumb for train/test data are given in the lecture? (Choose 2)",
+  "options": [
+   "Fit on train only",
+   "Peek at the test data while tuning decisions",
+   "Fit the model on the test set",
+   "Evaluate on test only"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Quy tắc: fit chỉ trên tập train, đánh giá chỉ trên tập test, không 'nhìn trộm' dữ liệu test khi điều chỉnh. (Deck 7, slide 12)"
+ },
+ {
+  "id": 95,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "If MAE = 12, what does this mean according to the lecture?",
+  "options": [
+   "The model explains 12% of the variance",
+   "Exactly 12 predictions were wrong",
+   "The model is off by about 12 units on average",
+   "Large errors are penalized 12 times more"
+  ],
+  "correctAnswer": 2,
+  "explanation": "MAE là trung bình sai lệch tuyệt đối giữa giá trị thực và dự đoán, cùng đơn vị với target. MAE = 12 nghĩa là mô hình lệch khoảng 12 đơn vị trung bình. (Deck 7, slide 16)"
+ },
+ {
+  "id": 96,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "Which metric does the lecture describe as a good first metric for stakeholder-friendly communication?",
+  "options": [
+   "MAE",
+   "RMSE",
+   "R²",
+   "Residual variance"
+  ],
+  "correctAnswer": 0,
+  "explanation": "MAE thường là metric đầu tiên tốt để giao tiếp với stakeholder vì dễ giải thích và cùng đơn vị với target. (Deck 7, slides 16, 24)"
+ },
+ {
+  "id": 97,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "What is a common starting train/test split mentioned in the lecture?",
+  "options": [
+   "50/50 or 40/60",
+   "95/5 only",
+   "100% train with no test set",
+   "80/20 or 70/30"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Tỷ lệ chia khởi đầu phổ biến là 80/20 hoặc 70/30. (Deck 7, slide 12)"
+ },
+ {
+  "id": 98,
+  "topic": "Regression Workflow",
+  "difficulty": "Easy",
+  "question": "In the apartment price mini case, which column is suggested as the target variable y?",
+  "options": [
+   "Distance to city center",
+   "Final listed price",
+   "Building age",
+   "Number of bedrooms"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Target y: final listed price (số, liên tục). Các cột còn lại là feature. (Deck 7, slide 24)"
+ },
+ {
+  "id": 99,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "Which of the following describe an overfit model according to the lecture? (Choose 3)",
+  "options": [
+   "Both training and validation error stay high",
+   "Looks great on training data",
+   "Validation performance becomes unstable",
+   "Model is too simple and misses important structure",
+   "Learns noise and accidental patterns"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Overfit: rất tốt trên dữ liệu train, học cả nhiễu và mẫu ngẫu nhiên, hiệu năng validation không ổn định. Mô hình quá đơn giản và lỗi train/validation đều cao là dấu hiệu underfit. (Deck 8, slide 6)"
+ },
+ {
+  "id": 100,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as bad habits in validation hygiene? (Choose 2)",
+  "options": [
+   "Scale the full dataset before splitting",
+   "Tune hyperparameters on the test set",
+   "Fit encoders and scalers on training data",
+   "Use validation or cross-validation for comparisons"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Thói quen xấu: scale toàn bộ dữ liệu trước khi chia, chọn feature bằng mọi bản ghi, tune hyperparameter trên tập test. Fit encoder/scaler trên train và dùng validation/cross-validation là thực hành tốt hơn. (Deck 8, slide 11)"
+ },
+ {
+  "id": 101,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "Which of the following are types of data leakage listed in the lecture? (Choose 4)",
+  "options": [
+   "Proxy variables",
+   "Future information",
+   "Train-test contamination",
+   "Target leakage",
+   "Cross-validation",
+   "Regularization"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "Các dạng leakage: target leakage, train-test contamination, future information, proxy variables. Regularization và cross-validation là công cụ cải thiện, không phải leakage. (Deck 8, slide 12)"
+ },
+ {
+  "id": 102,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what benefits does a pipeline provide? (Choose 3)",
+  "options": [
+   "Guarantees a higher training score",
+   "Removes the need for a test set",
+   "Prevents forgotten steps and inconsistent preprocessing",
+   "Reduces leakage by fitting transformations within the right training loop",
+   "Improves reproducibility and makes the workflow easier to reuse"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Pipeline nối các bước theo thứ tự để áp dụng nhất quán: tránh quên bước và tiền xử lý không đồng nhất, giảm leakage, tăng khả năng tái lập và tái sử dụng. (Deck 8, slide 13)"
+ },
+ {
+  "id": 103,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Medium",
+  "question": "Which statements about regularization match the lecture? (Choose 2)",
+  "options": [
+   "No regularization always gives the most stable coefficients",
+   "Too much regularization can cause underfitting and lose important signal",
+   "Too much regularization always improves accuracy",
+   "Moderate regularization gives a simpler pattern and often better generalization"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Không regularize có thể đuổi theo nhiễu, hệ số không ổn định; regularize vừa phải cho mẫu hình đơn giản hơn, thường tổng quát hóa tốt hơn; regularize quá mức dẫn tới underfit, mất tín hiệu quan trọng. (Deck 8, slide 10)"
+ },
+ {
+  "id": 104,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "How should model refinements be compared fairly, according to the lecture? (Choose 2)",
+  "options": [
+   "Change the validation strategy for every experiment",
+   "Keep the validation strategy consistent",
+   "Prefer a complicated but fragile improvement",
+   "Change one major factor at a time when possible"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "So sánh công bằng: thay đổi một yếu tố chính mỗi lần, giữ chiến lược validation nhất quán, ghi lại thay đổi gì/vì sao/metric ra sao, ưu tiên cải tiến đơn giản và dễ giải thích. (Deck 8, slide 16)"
+ },
+ {
+  "id": 105,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "Which items are listed under \"Model settings\" that can be refined after the baseline? (Choose 3)",
+  "options": [
+   "Cross-validation",
+   "Encoding",
+   "Polynomial degree",
+   "Hyperparameters",
+   "Regularization strength"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Nhóm Model settings: regularization strength, polynomial degree, hyperparameters. Encoding thuộc nhóm Features; cross-validation thuộc nhóm Validation. (Deck 8, slide 7)"
+ },
+ {
+  "id": 106,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "Which of the following are given as feature engineering examples in the lecture? (Choose 4)",
+  "options": [
+   "Tuning hyperparameters on the test set",
+   "log(price)",
+   "area × location",
+   "Month, weekday, recency",
+   "One-hot encoding",
+   "Scaling the full dataset before splitting"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Ví dụ feature engineering: biến đổi số (log(price), scaling), xử lý category (one-hot, gộp category hiếm), đặc trưng thời gian (month, weekday, recency, seasonality), tương tác (area × location). Tune trên test và scale toàn bộ dữ liệu trước khi chia là thói quen xấu. (Deck 8, slides 9, 11)"
+ },
+ {
+  "id": 107,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Medium",
+  "question": "In the mini case, RMSE dropped sharply after the team selected the \"best\" model using the test set. Which issues does the debrief identify? (Choose 2)",
+  "options": [
+   "Test-set leakage through model selection on the test set",
+   "Keeping an experiment log of changes",
+   "Preprocessing or tuning based on the full dataset can bias the result",
+   "Using a pipeline to keep preprocessing inside the training loop"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Vấn đề chính là leakage tập test do chọn mô hình trên tập test; tiền xử lý hoặc tuning dựa trên toàn bộ dữ liệu cũng làm lệch kết quả. Pipeline và experiment log là giải pháp được khuyến nghị. (Deck 8, slide 20)"
+ },
+ {
+  "id": 108,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "According to the mini case debrief, when should the test set be touched?",
+  "options": [
+   "After every tuning step",
+   "Before splitting the data",
+   "During feature selection",
+   "Only once, for final reporting"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Nguyên tắc đúng: tune trên validation, chỉ chạm vào tập test một lần để báo cáo cuối. (Deck 8, slide 20)"
+ },
+ {
+  "id": 109,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "A model is too simple and both training and validation error stay high. What is this called in the lecture?",
+  "options": [
+   "Overfit",
+   "Underfit",
+   "Useful balance",
+   "Proxy leakage"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Underfit: mô hình quá đơn giản, bỏ sót cấu trúc quan trọng, lỗi train và validation đều cao. (Deck 8, slide 6)"
+ },
+ {
+  "id": 110,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "Using a feature that almost directly reveals the target is which type of leakage?",
+  "options": [
+   "Proxy variables",
+   "Future information",
+   "Train-test contamination",
+   "Regularization"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Proxy variables: dùng một feature gần như tiết lộ trực tiếp target. (Deck 8, slide 12)"
+ },
+ {
+  "id": 111,
+  "topic": "Refinement and Pipelines",
+  "difficulty": "Easy",
+  "question": "Scaling or imputation performed before splitting is which type of leakage?",
+  "options": [
+   "Target leakage",
+   "Proxy variables",
+   "Train-test contamination",
+   "Future information from later actions"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Train-test contamination: scale hoặc impute trước khi chia dữ liệu. (Deck 8, slide 12)"
+ },
+ {
+  "id": 112,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "According to the lecture, a chart title should often communicate the takeaway, not only name the metric.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Đúng. Tiêu đề nên truyền đạt takeaway. Ví dụ tiêu đề yếu: 'Monthly sales by region'; mạnh hơn: 'Sales decline is concentrated in the North region despite stable order volume'. (Deck 9, slide 12)"
+ },
+ {
+  "id": 113,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which of the following describe a strong output rather than a weak output? (Choose 4)",
+  "options": [
+   "Chooses only the evidence needed to answer that question",
+   "Shows many charts but no hierarchy",
+   "Uses generic titles such as \"Chart 1\"",
+   "Ends with a clear implication or recommendation",
+   "Uses insight-driven titles and annotations",
+   "Starts from the business question"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Output mạnh: bắt đầu từ câu hỏi kinh doanh, chỉ chọn bằng chứng cần thiết, dùng tiêu đề và chú thích hướng insight, kết thúc bằng hàm ý hoặc khuyến nghị rõ. Nhiều biểu đồ không phân cấp và tiêu đề chung chung là output yếu. (Deck 9, slide 7)"
+ },
+ {
+  "id": 114,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what does an executive audience need? (Choose 2)",
+  "options": [
+   "Methods, assumptions, and data quality detail",
+   "Every raw table in the dataset",
+   "A high-level message",
+   "Risk, opportunity, and action"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Executive cần thông điệp tổng quan, rủi ro, cơ hội và hành động. Methods, assumptions, data quality và chi tiết là nhu cầu của analyst/technical peer. (Deck 9, slide 10)"
+ },
+ {
+  "id": 115,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common storytelling mistakes? (Choose 3)",
+  "options": [
+   "Using insight-first titles",
+   "Placing non-essential detail in an appendix",
+   "Recommendation not supported by the evidence shown",
+   "Too many messages on one slide",
+   "Charts with generic titles and no takeaway"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Lỗi thường gặp: quá nhiều thông điệp trên một slide, tiêu đề chung chung không có takeaway, quá nhiều chi tiết kỹ thuật cho người không chuyên, khuyến nghị không được bằng chứng hỗ trợ, ẩn các lưu ý quan trọng. Tiêu đề insight-first và đưa chi tiết phụ vào appendix là thực hành tốt. (Deck 9, slides 14, 18, 22)"
+ },
+ {
+  "id": 116,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which steps make up the simple narrative arc presented in the lecture? (Choose 4)",
+  "options": [
+   "Recommendation",
+   "Question",
+   "Insight",
+   "Evidence",
+   "Decoration",
+   "Raw data dump"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "Narrative arc đơn giản: Question → Evidence → Insight → Recommendation. (Deck 9, slides 4, 13)"
+ },
+ {
+  "id": 117,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which of the following are among the three useful story structures in the lecture? (Choose 3)",
+  "options": [
+   "Before → change → after",
+   "Chart → chart → chart",
+   "Problem → analysis → action",
+   "Data dump → appendix → end",
+   "Question → evidence → answer"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Ba cấu trúc: Problem → analysis → action (business review, dashboard); Question → evidence → answer (bài trình bày ngắn, báo cáo viết); Before → change → after (so sánh can thiệp hoặc kịch bản). (Deck 9, slide 17)"
+ },
+ {
+  "id": 118,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which practices for reducing clutter does the lecture recommend? (Choose 2)",
+  "options": [
+   "Use as many colours as possible to decorate",
+   "Remove unnecessary gridlines, borders, and repeated legends",
+   "Use colour sparingly to highlight what matters",
+   "Fill all whitespace with extra charts"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Giảm rối: bỏ gridline, nhãn, viền, legend lặp không cần thiết; dùng màu tiết chế để làm nổi điều quan trọng chứ không để trang trí; whitespace tạo khoảng thở và hỗ trợ phân cấp. (Deck 9, slide 20)"
+ },
+ {
+  "id": 119,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which of the following are dashboard storytelling cues listed in the lecture? (Choose 3)",
+  "options": [
+   "Hide the intended reading order",
+   "Detail first, headline last",
+   "Comparison next",
+   "KPI first",
+   "Clear headline"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Gợi ý kể chuyện trên dashboard: headline rõ, KPI trước, so sánh tiếp theo, chi tiết sau, ghi chú hành động khi cần. Không bắt người xem đoán thứ tự đọc. (Deck 9, slide 21)"
+ },
+ {
+  "id": 120,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "According to the rule of thumb, what does one key question usually need? (Choose 2)",
+  "options": [
+   "Every available table",
+   "Six charts on one slide",
+   "One main chart",
+   "One supporting comparison"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Một câu hỏi chính thường cần một biểu đồ chính, một so sánh hỗ trợ và một takeaway rõ, chứ không phải sáu biểu đồ trên một slide. (Deck 9, slide 14)"
+ },
+ {
+  "id": 121,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which of the following are given as good annotation examples? (Choose 3)",
+  "options": [
+   "\"Chart 1\"",
+   "\"Target exceeded for the first time\"",
+   "\"Sales Dashboard\"",
+   "\"Largest drop occurs here\"",
+   "\"Delay increased after policy change\""
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Chú thích tốt nêu insight chứ không chỉ con số: 'Largest drop occurs here', 'Target exceeded for the first time', 'Delay increased after policy change'. 'Chart 1' và 'Sales Dashboard' là tiêu đề chung chung của output yếu. (Deck 9, slides 7, 19)"
+ },
+ {
+  "id": 122,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "According to the debrief, what is a useful test of a good story?",
+  "options": [
+   "Can someone understand the main message in under 1 hour?",
+   "Can someone understand the main message in under 10 seconds?",
+   "Does the slide contain at least six charts?",
+   "Does every chart use a different colour?"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Phép thử hữu ích: người xem có hiểu thông điệp chính trong dưới 10 giây không? (Deck 9, slide 27)"
+ },
+ {
+  "id": 123,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which audience needs methods, assumptions, data quality, and detail?",
+  "options": [
+   "Executive audience",
+   "Department manager",
+   "External customer group",
+   "Analyst/technical peer"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Analyst/technical peer cần phương pháp, giả định, chất lượng dữ liệu và chi tiết. Executive cần thông điệp tổng quan; manager cần driver, so sánh và hàm ý vận hành. (Deck 9, slide 10)"
+ },
+ {
+  "id": 124,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "Which chart title does the lecture present as the stronger version?",
+  "options": [
+   "Monthly sales by region across all product categories and months",
+   "Chart 1: overview of regional sales figures for the current year",
+   "Sales decline is concentrated in the North region despite stable order volume",
+   "Sales Dashboard showing every region, category and month together"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Tiêu đề mạnh truyền đạt takeaway: 'Sales decline is concentrated in the North region despite stable order volume'. 'Monthly sales by region' là ví dụ tiêu đề yếu. (Deck 9, slide 12)"
+ },
+ {
+  "id": 125,
+  "topic": "Data Storytelling",
+  "difficulty": "Easy",
+  "question": "When is the \"Before → change → after\" story structure useful?",
+  "options": [
+   "When comparing interventions or scenarios",
+   "For short presentations and written reports",
+   "For business reviews and dashboards",
+   "For logging data cleaning steps"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Before → change → after hữu ích khi so sánh can thiệp hoặc kịch bản. Question → evidence → answer dùng cho bài ngắn/báo cáo viết; Problem → analysis → action dùng cho business review/dashboard. (Deck 9, slide 17)"
+ },
+ {
+  "id": 126,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "Which question-type → chart pairings match the lecture's recommendations? (Choose 4)",
+  "options": [
+   "Relationship between two variables → scatter plot",
+   "Trend over time → pie chart",
+   "Trend over time → line chart",
+   "Distribution of a variable → line chart",
+   "Distribution of a variable → histogram",
+   "Compare categories → bar chart"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Line cho xu hướng theo thời gian, bar cho so sánh category, scatter cho quan hệ hai biến, histogram cho phân phối. (Deck 10, slides 12, 28)"
+ },
+ {
+  "id": 127,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "Which statements about the figure–axes model match the lecture? (Choose 2)",
+  "options": [
+   "A figure is the overall canvas that may contain one or more plots",
+   "An axes object is the actual plotting area where data are drawn",
+   "A figure is a single bar inside the chart",
+   "An axes object is the overall canvas that holds several figures"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Figure là toàn bộ khung vẽ, có thể chứa một hay nhiều biểu đồ; axes là vùng vẽ thực sự nơi dữ liệu được vẽ. (Deck 10, slide 10)"
+ },
+ {
+  "id": 128,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "Which practices for bar charts does the lecture recommend? (Choose 3)",
+  "options": [
+   "Truncate the axis to emphasize small differences",
+   "Sort bars when ranking matters",
+   "Use horizontal bars for long labels",
+   "Add 3D effects to give depth",
+   "Start the axis at zero when bar length encodes magnitude"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Bar chart: sắp xếp khi thứ hạng quan trọng, dùng thanh ngang cho nhãn dài, trục bắt đầu từ 0 khi độ dài thanh biểu diễn độ lớn. Trục bị cắt phóng đại khác biệt nhỏ; 3D làm sai lệch cảm nhận độ lớn. (Deck 10, slides 14, 26)"
+ },
+ {
+  "id": 129,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "According to the lecture, which techniques can help when overplotting hides patterns in a scatter plot? (Choose 3)",
+  "options": [
+   "3D effects",
+   "Larger markers",
+   "Smaller markers",
+   "Transparency",
+   "Jitter"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Overplotting có thể che mẫu hình; transparency, jitter hoặc marker nhỏ hơn có thể giúp. (Deck 10, slide 15)"
+ },
+ {
+  "id": 130,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "Which statements about histogram bins match the lecture? (Choose 2)",
+  "options": [
+   "Bin size does not affect what the histogram shows",
+   "Too few bins can hide structure",
+   "Too many bins can create noise",
+   "Histograms are mainly for comparing unrelated categories"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Kích thước bin quan trọng: quá ít bin che cấu trúc, quá nhiều bin tạo nhiễu. Histogram dùng để xem phân phối của biến số. (Deck 10, slide 16)"
+ },
+ {
+  "id": 131,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common problems when students start plotting? (Choose 3)",
+  "options": [
+   "Too many defaults left unchanged",
+   "Using direct labels for a small number of lines",
+   "Wrong chart type",
+   "Weak titles and labels",
+   "Starting bar axes at zero"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Vấn đề thường gặp: để nguyên quá nhiều mặc định, chọn sai loại biểu đồ, tiêu đề/nhãn yếu, thang đo hoặc legend lộn xộn. Direct label và trục bắt đầu từ 0 là thực hành được khuyến nghị. (Deck 10, slides 8, 14, 20)"
+ },
+ {
+  "id": 132,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "When is a line chart appropriate, according to the lecture? (Choose 2)",
+  "options": [
+   "For showing twelve parts of a whole",
+   "When the x-axis has a natural order, especially time",
+   "For trend, seasonality, growth, or decline over time",
+   "When the x-axis is just a set of unrelated categories"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Line chart dùng khi trục x có thứ tự tự nhiên, nhất là thời gian; phù hợp cho xu hướng, mùa vụ, tăng giảm. Tránh dùng khi trục x là các category không liên quan vì đường kẻ ngụ ý tính liên tục không tồn tại. (Deck 10, slide 13)"
+ },
+ {
+  "id": 133,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Medium",
+  "question": "In the monthly sales dashboard mini case, which \"better direction\" fixes are suggested? (Choose 4)",
+  "options": [
+   "Add more 3D depth to the bar chart",
+   "Label the time axis of the line chart clearly",
+   "Add more slices to the pie chart",
+   "Add a title, labels, units, and takeaway to the scatter plot",
+   "Replace the 12-slice pie chart with a line chart for monthly trend",
+   "Replace the 3D bar chart with a clean 2D bar chart"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Hướng cải thiện: pie 12 lát → line chart cho xu hướng tháng; bar 3D → bar 2D gọn; line thiếu nhãn tháng → ghi rõ trục thời gian; scatter không giải thích → thêm tiêu đề, nhãn, đơn vị, takeaway. (Deck 10, slide 26)"
+ },
+ {
+  "id": 134,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "Which practices for legends and annotations does the lecture recommend? (Choose 2)",
+  "options": [
+   "Annotate every single data point",
+   "Annotate peaks, drops, anomalies, or decision-relevant events",
+   "Use direct labels instead of distant legends for a small number of lines",
+   "Make legends as detailed and complex as possible"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Direct label thường tốt hơn legend ở xa khi có ít đường/category; chú thích các đỉnh, sụt giảm, bất thường hoặc sự kiện liên quan quyết định, không trang trí mọi điểm. Legend nên đơn giản, dễ đối chiếu. (Deck 10, slide 20)"
+ },
+ {
+  "id": 135,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "In the lecture's analogy for the figure–axes model, what does the figure correspond to?",
+  "options": [
+   "A sheet of paper",
+   "The chart area on the paper",
+   "The lines and dots inside the chart",
+   "The legend box"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Phép so sánh: Figure = tờ giấy; Axes = vùng biểu đồ trên tờ giấy; Plot elements = đường, cột, điểm, nhãn trong vùng đó. (Deck 10, slide 10)"
+ },
+ {
+  "id": 136,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "Which chart title does the lecture give as the better title?",
+  "options": [
+   "Sales by Month for the full year, all regions combined",
+   "Chart 1: monthly sales values plotted as a line",
+   "Monthly sales recovered in Q4 after a weak Q2",
+   "Results of the monthly sales analysis for this year"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Tiêu đề tốt hơn truyền đạt insight: 'Monthly sales recovered in Q4 after a weak Q2'. 'Sales by Month' là tiêu đề yếu; 'Chart 1', 'Results' không có giá trị phân tích. (Deck 10, slide 18)"
+ },
+ {
+  "id": 137,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "In the mini case, what is the problem with the 3D bar chart for regional comparison?",
+  "options": [
+   "It has too few categories",
+   "Decoration distorts magnitude perception",
+   "It lacks a time axis",
+   "It shows a relationship between two variables"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Biểu đồ cột 3D: trang trí làm sai lệch cảm nhận độ lớn, nên dùng bar chart 2D gọn gàng. (Deck 10, slide 26)"
+ },
+ {
+  "id": 138,
+  "topic": "Matplotlib Foundations",
+  "difficulty": "Easy",
+  "question": "According to the rule of thumb for readability, if removing an element does not reduce understanding, the element is...",
+  "options": [
+   "essential and should be enlarged",
+   "worth duplicating on every chart",
+   "the main message of the chart",
+   "probably clutter"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Quy tắc: nếu bỏ một thành phần mà không làm giảm khả năng hiểu, thành phần đó có lẽ là rác thị giác (clutter). (Deck 10, slide 21)"
+ },
+ {
+  "id": 139,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "A 100% stacked bar is useful for comparing proportions, but it hides absolute size.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Đúng. 100% stacked bar hữu ích để so sánh tỷ trọng nhưng che mất độ lớn tuyệt đối. (Deck 11, slide 13)"
+ },
+ {
+  "id": 140,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common mistakes before visualization? (Choose 4)",
+  "options": [
+   "Ignoring sort order",
+   "Using pie charts for everything",
+   "Writing titles that state the insight",
+   "Sorting intentionally",
+   "Too many categories on one chart",
+   "Using raw counts when proportions matter"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "explanation": "Lỗi thường gặp: dùng pie cho mọi thứ, bỏ qua thứ tự sắp xếp, quá nhiều category trên một biểu đồ, dùng số đếm thô khi tỷ lệ mới quan trọng, trộn thẩm mỹ với thông điệp. Sắp xếp có chủ đích và tiêu đề nêu insight là thực hành tốt. (Deck 11, slide 6)"
+ },
+ {
+  "id": 141,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "What do box plots summarize, according to the lecture? (Choose 3)",
+  "options": [
+   "Potential outliers",
+   "The full list of raw values",
+   "Exact density at every value",
+   "Quartiles",
+   "Median"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4
+  ],
+  "explanation": "Box plot tóm tắt median, quartiles và outlier tiềm năng; dùng khi mật độ chính xác ít quan trọng hơn việc so sánh nhanh. (Deck 11, slide 12)"
+ },
+ {
+  "id": 142,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "When are proportions/percentages more useful than counts, according to the lecture? (Choose 2)",
+  "options": [
+   "When comparing groups of different size",
+   "For fairness and share analysis",
+   "When absolute volume matters",
+   "For operational planning of volume"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Tỷ lệ hữu ích khi so các nhóm khác cỡ và cho phân tích công bằng/tỷ trọng. Số đếm hữu ích khi khối lượng tuyệt đối quan trọng và cho lập kế hoạch vận hành. (Deck 11, slide 15)"
+ },
+ {
+  "id": 143,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which rules for sorting categories match the lecture? (Choose 4)",
+  "options": [
+   "Random order works best for time categories",
+   "Descending order usually supports the fastest reading of rank",
+   "Alphabetical order is always best for showing rank",
+   "Natural order should be used for ordinal categories",
+   "Alphabetical order is acceptable only when ranking is not the message",
+   "Chronological order should be used for time categories"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Sắp giảm dần giúp đọc thứ hạng nhanh nhất; category thứ bậc dùng thứ tự tự nhiên; category thời gian dùng thứ tự thời gian; thứ tự chữ cái chỉ chấp nhận được khi thứ hạng không phải là thông điệp. (Deck 11, slide 18)"
+ },
+ {
+  "id": 144,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which colour practices does the lecture recommend? (Choose 2)",
+  "options": [
+   "Avoid rainbow palettes for simple categorical comparisons",
+   "One neutral palette plus one highlight colour is often enough",
+   "Use colour mainly to decorate the chart",
+   "Use a rainbow palette for every bar chart"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Dùng màu để dẫn dắt sự chú ý chứ không trang trí; một bảng màu trung tính cộng một màu nhấn thường là đủ; tránh bảng màu cầu vồng cho so sánh category đơn giản; kiểm tra độ tương phản. (Deck 11, slide 19)"
+ },
+ {
+  "id": 145,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Medium",
+  "question": "Which of the following are listed as misleading design choices to avoid? (Choose 3)",
+  "options": [
+   "Ignoring missing values",
+   "Labelling whether values are counts or percentages",
+   "Grouping long tails explicitly as \"Other\"",
+   "Truncated axes in bar charts",
+   "Mixing counts and percentages"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4
+  ],
+  "explanation": "Lựa chọn gây hiểu nhầm: trục bar bị cắt, gộp category không giải thích, bỏ qua missing, trộn counts và percentages, màu quá bão hòa. Gộp đuôi dài thành 'Other' rõ ràng và ghi rõ counts hay percentages là phương án an toàn hơn. (Deck 11, slide 21)"
+ },
+ {
+  "id": 146,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which of the following are among the four design levers to watch in the lecture? (Choose 3)",
+  "options": [
+   "File name",
+   "Ordering",
+   "Font family",
+   "Annotation",
+   "Binning"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Bốn đòn bẩy cần chú ý: binning, ordering, scale, annotation. Cùng dữ liệu có thể trông rất khác tùy các lựa chọn này. (Deck 11, slide 16)"
+ },
+ {
+  "id": 147,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which chart options does the lecture list for categorical variables? (Choose 2)",
+  "options": [
+   "Histogram",
+   "Count plot",
+   "Bar chart",
+   "Density curve"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Biến categorical: bar chart (xếp hạng/độ lớn), count plot (tần suất thô), stacked bar, 100% stacked bar. Histogram và density curve là lựa chọn cho biến số. (Deck 11, slides 10, 13)"
+ },
+ {
+  "id": 148,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Medium",
+  "question": "In the home office segment mini case, which steps are part of the suggested answer path? (Choose 2)",
+  "options": [
+   "Jump directly to a complex dashboard",
+   "Use percentages instead of counts if group sizes are very different",
+   "Use a pie chart for every comparison",
+   "Start with a histogram or box plot for sales to inspect spread and outliers"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Hướng giải: bắt đầu với histogram/box plot cho sales, dùng sorted bar chart so sánh theo segment, dùng phần trăm khi cỡ nhóm rất khác nhau, viết tiêu đề takeaway. Không nhảy thẳng vào dashboard phức tạp. (Deck 11, slide 26)"
+ },
+ {
+  "id": 149,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which chart does the lecture describe as best for showing raw frequency across categories?",
+  "options": [
+   "Violin plot",
+   "Density curve",
+   "Count plot",
+   "Histogram"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Count plot là tốt nhất để thể hiện tần suất thô giữa các category. (Deck 11, slide 13)"
+ },
+ {
+  "id": 150,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "According to the quick decision rule, if the question is about one variable, what should you begin with?",
+  "options": [
+   "A univariate view",
+   "A categorical comparison",
+   "A multivariate dashboard",
+   "A geographic map"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Quy tắc nhanh: câu hỏi về một biến thì bắt đầu với univariate view; câu hỏi về các nhóm thì bắt đầu với so sánh categorical. (Deck 11, slide 7)"
+ },
+ {
+  "id": 151,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which numeric chart is useful when you need both shape and spread, but is less beginner-friendly?",
+  "options": [
+   "Histogram",
+   "Box plot",
+   "Bar chart",
+   "Violin plot"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Violin plot hữu ích khi cần cả hình dạng và độ phân tán nhưng kém thân thiện với người mới. (Deck 11, slide 10)"
+ },
+ {
+  "id": 152,
+  "topic": "Univariate and Categorical Views",
+  "difficulty": "Easy",
+  "question": "Which chart title does the lecture present as the stronger title?",
+  "options": [
+   "Sales by category for Q2 across all product groups",
+   "Technology accounts for the largest share of revenue in Q2",
+   "Category chart showing revenue for every segment",
+   "Revenue data by category and quarter in one table"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Tiêu đề mạnh nêu takeaway phân tích: 'Technology accounts for the largest share of revenue in Q2'; 'Sales by category' là tiêu đề yếu. (Deck 11, slide 20)"
+ },
+ {
+  "id": 153,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what can a scatter plot help reveal? (Choose 4)",
+  "options": [
+   "Proof that X causes Y",
+   "Form (linear/nonlinear)",
+   "Clusters",
+   "Exact category shares of a whole",
+   "Strength (weak/strong pattern)",
+   "Direction (positive/negative)"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Scatter plot giúp thấy hướng, dạng, độ mạnh, cụm và outlier. Nó có thể gợi ý quan hệ nhưng tự nó không chứng minh nhân quả. (Deck 12, slide 11)"
+ },
+ {
+  "id": 154,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "Which chart families does the lecture recommend for a Numeric + Categorical combination? (Choose 3)",
+  "options": [
+   "Strip plot",
+   "Hexbin",
+   "Violin plot",
+   "Mosaic-like view",
+   "Box plot"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Numeric + Categorical: box plot, violin plot, strip plot, grouped bar (cẩn thận). Hexbin dành cho Numeric + Numeric; mosaic-like view dành cho Categorical + Categorical. (Deck 12, slide 10)"
+ },
+ {
+  "id": 155,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as typical remedies for overplotting? (Choose 3)",
+  "options": [
+   "Facets",
+   "Hexbin/binning",
+   "Sampling",
+   "Adding colour, size, shape, and labels all at once",
+   "3D effects"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Biện pháp cho overplotting: marker nhỏ hơn, transparency (alpha), jitter, sampling, hexbin/binning, facets. Thêm nhiều encoding cùng lúc và hiệu ứng 3D là lỗi gây hiểu nhầm. (Deck 12, slides 20, 23)"
+ },
+ {
+  "id": 156,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Medium",
+  "question": "According to the lecture, when do heatmaps fail? (Choose 2)",
+  "options": [
+   "When exact values matter more than pattern",
+   "When the colour scale is poorly chosen",
+   "When showing a correlation matrix for numeric variables",
+   "When scanning hour × weekday service demand"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Heatmap thất bại khi giá trị chính xác quan trọng hơn mẫu hình, khi thang màu chọn kém, hoặc khi có quá nhiều category. Ma trận tương quan và nhu cầu theo giờ × ngày là use case phù hợp. (Deck 12, slide 17)"
+ },
+ {
+  "id": 157,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as misleading multivariate chart practices? (Choose 4)",
+  "options": [
+   "Keeping scales consistent across small multiples",
+   "Legend overload or unclear colour scale",
+   "Too many encodings at once (color + size + shape + labels)",
+   "Explaining the colour scale",
+   "3D effects that distort perception",
+   "Inconsistent axes across facets"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Biểu đồ đa biến gây hiểu nhầm: quá nhiều encoding, trục không nhất quán giữa các facet, hiệu ứng 3D, legend quá tải hoặc thang màu không rõ, trend line thiếu giải thích, so nhóm cỡ mẫu rất khác mà không cảnh báo. Thang đo nhất quán và giải thích thang màu là thực hành tốt. (Deck 12, slides 17, 21, 23)"
+ },
+ {
+  "id": 158,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "Which statements about pair plots match the lecture? (Choose 2)",
+  "options": [
+   "They are useful early in EDA to screen variables",
+   "They are never useful for exploration",
+   "They are rarely the final communication artifact for non-technical audiences",
+   "They are the best final chart for non-technical executives"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Pair plot hữu ích sớm trong EDA để sàng lọc biến, phát hiện cụm, nhưng hiếm khi là sản phẩm truyền đạt cuối cho người không chuyên. Dùng để khám phá, rồi chọn một hai biểu đồ rõ hơn để trình bày. (Deck 12, slide 18)"
+ },
+ {
+  "id": 159,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "Which statements about facets and small multiples match the lecture? (Choose 2)",
+  "options": [
+   "Axes, scales, and layout must stay consistent to support comparison",
+   "Facets are most useful when one overall trend matters more than subgroup trends",
+   "Each facet should use its own different scale",
+   "Facets repeat the same chart structure for different groups"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Facet lặp cùng cấu trúc biểu đồ cho các nhóm khác nhau; trục, thang đo và bố cục phải nhất quán; đặc biệt hữu ích khi xu hướng nhóm con quan trọng hơn một xu hướng chung. (Deck 12, slide 16)"
+ },
+ {
+  "id": 160,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "Which of the following are question types that bivariate and multivariate charts should answer? (Choose 3)",
+  "options": [
+   "Relationship",
+   "Interaction",
+   "Decoration",
+   "Data entry",
+   "Comparison"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "Các loại câu hỏi: relationship, comparison, composition across groups, interaction. Nên chọn biểu đồ sau khi đã gọi tên phép so sánh cần làm. (Deck 12, slide 9)"
+ },
+ {
+  "id": 161,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Medium",
+  "question": "Which cautions about extra encodings match the lecture? (Choose 2)",
+  "options": [
+   "Annotation: more text always improves the view",
+   "Shape: works best with a large number of groups",
+   "Size: area is hard to compare precisely",
+   "Colour: too many colours destroy comparison"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Color: quá nhiều màu phá hỏng so sánh. Size: diện tích khó so chính xác. Shape: chỉ hợp với số nhóm nhỏ, quá nhiều hình dạng gây rối. Annotation: quá nhiều chữ làm rối. (Deck 12, slide 19)"
+ },
+ {
+  "id": 162,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "In the in-class activity, which question → chart family matches are given? (Choose 3)",
+  "options": [
+   "How does margin change as discount increases? → Scatter plot",
+   "How does margin change as discount increases? → Heatmap",
+   "How do delivery times differ across shipping methods? → Box plot / violin plot",
+   "Which regions show similar monthly sales patterns? → Pie chart",
+   "Where are issue rates highest across category and region? → Heatmap"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Ghép đúng: margin theo discount → scatter plot; thời gian giao theo phương thức → box/violin plot; vùng có mẫu bán hàng tương tự → small multiples/faceted line chart; tỷ lệ sự cố theo category × region → heatmap. (Deck 12, slide 24)"
+ },
+ {
+  "id": 163,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "According to the lecture's priority rule, which visual channel should be used first?",
+  "options": [
+   "Colour hue",
+   "Marker size",
+   "Marker shape",
+   "Position"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Thứ tự ưu tiên kênh thị giác: position trước, rồi đến color dùng tiết chế, sau đó là annotation cho takeaway. (Deck 12, slide 19)"
+ },
+ {
+  "id": 164,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "According to the lecture, delivery time by shipping method is often better shown with which chart?",
+  "options": [
+   "A grouped bar chart of averages",
+   "A box plot",
+   "A pie chart",
+   "A single KPI card"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Thời gian giao hàng theo phương thức vận chuyển thường nên dùng box plot thay vì cột, vì cột che mất độ biến thiên và các trường hợp trễ cực đoan. (Deck 12, slide 13)"
+ },
+ {
+  "id": 165,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "How does the lecture define an interaction?",
+  "options": [
+   "The effect of one variable changes across levels of another variable",
+   "Two variables always increase together at the same rate",
+   "A chart uses more than three colours to show its groups",
+   "Values are missing completely at random across all rows"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Interaction tồn tại khi tác động của một biến thay đổi theo các mức của biến khác, ví dụ discount liên hệ với revenue khác nhau giữa sản phẩm giá thấp và cao cấp. (Deck 12, slide 22)"
+ },
+ {
+  "id": 166,
+  "topic": "Bivariate and Multivariate Views",
+  "difficulty": "Easy",
+  "question": "When regions have different population sizes, which metric does the lecture suggest instead of total incidents?",
+  "options": [
+   "Total incidents recorded in each region",
+   "Number of regions in the comparison",
+   "Incident rate per 1,000 customers",
+   "The largest single incident in any region"
+  ],
+  "correctAnswer": 2,
+  "explanation": "So tổng sự cố theo vùng có thể không công bằng khi quy mô dân số khác nhau; tỷ lệ sự cố trên 1.000 khách hàng có thể là metric tốt hơn. (Deck 12, slide 21)"
+ },
+ {
+  "id": 167,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "According to the lecture, word clouds are strong for precise comparison of term frequencies.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sai. Word cloud hấp dẫn về hình ảnh nhưng yếu khi cần so sánh chính xác; sorted bar chart tần suất từ thường tốt hơn. (Deck 13, slide 13)"
+ },
+ {
+  "id": 168,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "What does a slope chart show, according to the lecture? (Choose 3)",
+  "options": [
+   "Direction of change",
+   "Exact part-to-whole composition",
+   "Relative magnitude of change",
+   "Trends across many time periods",
+   "Ranking shifts between two points"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Slope chart thể hiện hướng thay đổi, độ lớn tương đối của thay đổi, và thay đổi thứ hạng giữa hai thời điểm. Khi có nhiều kỳ, line chart hoặc small multiples phù hợp hơn. (Deck 13, slide 10)"
+ },
+ {
+  "id": 169,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "Which of the following are dimensions in the lecture's critique framework for advanced charts? (Choose 4)",
+  "options": [
+   "Novelty",
+   "Comparability",
+   "Decorative appeal",
+   "Readability",
+   "Integrity",
+   "Message clarity"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Khung phê bình gồm: message clarity, readability, comparability, suitability, integrity, audience fit. Novelty và decorative appeal không thuộc khung này. (Deck 13, slide 15)"
+ },
+ {
+  "id": 170,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "Which redesign paths are listed as typical in the lecture? (Choose 3)",
+  "options": [
+   "Sorted bars → waffle chart",
+   "Word cloud → ranked frequency bars",
+   "Small multiples → word cloud",
+   "Waffle chart → sorted bars",
+   "Crowded multiseries line chart → small multiples"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Đường redesign điển hình: waffle chart → sorted bars; word cloud → ranked frequency bars; line chart nhiều chuỗi chật chội → small multiples. (Deck 13, slide 16)"
+ },
+ {
+  "id": 171,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common mistakes with advanced charts? (Choose 2)",
+  "options": [
+   "Keeping consistent scales across panels",
+   "Using an uncommon chart without orienting the audience",
+   "Checking whether a bar chart would communicate more clearly",
+   "Choosing a specialized chart before clarifying the analytical question"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Lỗi thường gặp: chọn biểu đồ chuyên biệt trước khi rõ câu hỏi, dùng biểu đồ lạ mà không hướng dẫn người xem, nén nhãn/thang đo đến mức không đọc được, thêm tính mới lạ nhưng giảm khả năng so sánh, bỏ qua việc bar/line/box plot có thể rõ hơn. (Deck 13, slides 7, 11)"
+ },
+ {
+  "id": 172,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what do small multiples require? (Choose 2)",
+  "options": [
+   "Many colours and legends in every panel",
+   "Consistent scales",
+   "A different y-axis in each panel without notice",
+   "Disciplined labeling"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Small multiples cần thang đo nhất quán, thứ tự rõ ràng và ghi nhãn có kỷ luật. Panel khác thang đo mà không báo là use case xấu. (Deck 13, slide 11)"
+ },
+ {
+  "id": 173,
+  "topic": "Advanced Charts",
+  "difficulty": "Medium",
+  "question": "A good advanced chart should improve at least one of which aspects? (Choose 4)",
+  "options": [
+   "Comparability across multiple groups",
+   "Looking more modern than other charts",
+   "Space efficiency without losing the message",
+   "Communication of composition or emphasis",
+   "Visibility of change or ranking",
+   "Seeming more impressive to the audience"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Biểu đồ nâng cao tốt nên cải thiện: khả năng so sánh giữa nhiều nhóm, tầm nhìn về thay đổi hoặc thứ hạng, truyền đạt thành phần hoặc điểm nhấn, tiết kiệm không gian mà không mất thông điệp. Chọn vì 'trông hiện đại' hay 'ấn tượng hơn' là dấu hiệu cảnh báo. (Deck 13, slide 6)"
+ },
+ {
+  "id": 174,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "Why can regression-style trend lines mislead, according to the lecture? (Choose 2)",
+  "options": [
+   "A single line can hide subgroup variation",
+   "A trend line proves causation",
+   "A trend line always represents all groups fairly",
+   "A single line can hide nonlinearity and outliers"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Một đường xu hướng duy nhất có thể che giấu khác biệt nhóm con, tính phi tuyến, outlier và quan hệ khác nhau giữa các phân khúc. (Deck 13, slide 14)"
+ },
+ {
+  "id": 175,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "What does an executive audience usually need from a chart, according to the lecture? (Choose 3)",
+  "options": [
+   "Stronger guidance",
+   "Denser charts",
+   "Faster interpretation",
+   "Fewer encodings",
+   "More encodings"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Executive thường cần diễn giải nhanh hơn, ít encoding hơn, hướng dẫn mạnh hơn; biểu đồ đơn giản thường hiệu quả hơn. Người đọc kỹ thuật mới có thể chấp nhận biểu đồ dày đặc hơn. (Deck 13, slide 17)"
+ },
+ {
+  "id": 176,
+  "topic": "Advanced Charts",
+  "difficulty": "Medium",
+  "question": "In the marketing review mini case, which recommendations appear in the suggested answer pathway? (Choose 2)",
+  "options": [
+   "Two-period campaign change with few entities → slope chart",
+   "Conversion composition by channel → waffle chart first, regardless of precision",
+   "Keyword themes for decisions → ranked bars or grouped text summary",
+   "Many-period campaign trend → slope chart"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Thay đổi hai kỳ, ít đối tượng → slope chart; xu hướng nhiều kỳ → line chart hoặc small multiples; chủ đề từ khóa → ranked bars hoặc tóm tắt nhóm văn bản; thành phần chuyển đổi theo kênh → sorted bars trước, waffle chỉ khi tóm tắt thu hút là đủ. (Deck 13, slide 20)"
+ },
+ {
+  "id": 177,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "What is a waffle chart, according to the lecture?",
+  "options": [
+   "A grid of equal cells showing part-to-whole composition",
+   "A line connecting each entity's values at two time points",
+   "A matrix of cells coloured by correlation strength",
+   "A cloud of words sized by how often they appear"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Waffle chart chuyển thành phần phần-tổng thể thành lưới các ô bằng nhau, thường dùng cho phần trăm hoặc tỷ trọng category. (Deck 13, slide 12)"
+ },
+ {
+  "id": 178,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "According to the decision rule, when should an advanced chart be used?",
+  "options": [
+   "Whenever it looks more modern than a standard bar chart",
+   "Whenever the audience is made up of senior executives",
+   "Only when it makes the intended comparison clearer than a simpler chart would",
+   "Whenever the dataset contains more than two variables"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Quy tắc: chỉ dùng biểu đồ nâng cao khi nó làm phép so sánh dự định rõ hơn so với biểu đồ đơn giản. (Deck 13, slide 6)"
+ },
+ {
+  "id": 179,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "If there are many periods, what does the lecture suggest may be better than forcing a slope chart?",
+  "options": [
+   "A word cloud of period names",
+   "A waffle chart of each period",
+   "A pie chart with one slice per period",
+   "A line chart or small multiples"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Khi có nhiều kỳ, line chart hoặc small multiples có thể tốt hơn ép dùng slope chart. (Deck 13, slide 10)"
+ },
+ {
+  "id": 180,
+  "topic": "Advanced Charts",
+  "difficulty": "Easy",
+  "question": "Which audience may tolerate denser charts if the analytical payoff is strong and the reading pattern is familiar?",
+  "options": [
+   "Executive audience",
+   "Technical audience",
+   "Audience with no chart literacy",
+   "Any audience, always"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Technical audience có thể chấp nhận biểu đồ dày đặc hơn nếu lợi ích phân tích cao và cách đọc quen thuộc; executive thường cần biểu đồ đơn giản hơn. (Deck 13, slide 17)"
+ },
+ {
+  "id": 181,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "According to the lecture, when should you choose a choropleth? (Choose 3)",
+  "options": [
+   "The message is about regional variation",
+   "You need to see exact positions of each point",
+   "The location of individual events matters",
+   "Values are aggregated to meaningful boundaries",
+   "Rates or normalized metrics are available"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4
+  ],
+  "explanation": "Chọn choropleth khi thông điệp là biến động theo vùng, giá trị đã gộp theo ranh giới có ý nghĩa, và có tỷ lệ/metric đã chuẩn hóa. Khi vị trí từng sự kiện hoặc vị trí chính xác quan trọng thì chọn point map. (Deck 14, slide 13)"
+ },
+ {
+  "id": 182,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "Which of the following are common mistakes in beginner geo visualization? (Choose 4)",
+  "options": [
+   "Explaining the denominator behind the mapped value",
+   "Mapping raw counts when population-normalized rates are needed",
+   "Using a choropleth for point events that should be shown as points or clusters",
+   "Choosing a colour scale that exaggerates weak differences",
+   "Ignoring aggregation level (store, district, city, region)",
+   "Pairing a choropleth with a sorted bar chart"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Lỗi thường gặp: map số đếm thô khi cần tỷ lệ chuẩn hóa theo dân số, dùng choropleth cho sự kiện dạng điểm, thang màu phóng đại khác biệt nhỏ, bỏ qua mức gộp, dùng map khi vị trí không đổi quyết định, quên vùng lớn trông quan trọng hơn thực tế. Ghép choropleth với sorted bar và giải thích mẫu số là thực hành tốt. (Deck 14, slides 7, 15, 16)"
+ },
+ {
+  "id": 183,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "What does a point map show well, according to the lecture? (Choose 3)",
+  "options": [
+   "Precise comparison of totals by region",
+   "Spatial distribution",
+   "Clustering tendency",
+   "Exact ranking of regions by revenue",
+   "Outlier locations"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Point map thể hiện tốt phân bố không gian, xu hướng tụ cụm, vị trí ngoại lai và độ trải rộng địa lý. Nó không thể hiện tốt so sánh chính xác tổng theo vùng nếu không gộp hoặc chuẩn hóa riêng. (Deck 14, slide 10)"
+ },
+ {
+  "id": 184,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "Which statements about marker clusters match the lecture? (Choose 2)",
+  "options": [
+   "They remove the need to explain what the pattern suggests",
+   "They are best when the audience needs a single static takeaway",
+   "They are interaction-dependent, so their value can disappear in a static screenshot",
+   "They help when many points overlap and a raw point map becomes crowded"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Marker cluster giúp khi nhiều điểm chồng lên nhau; hữu ích cho khám phá tương tác nhưng kém hiệu quả khi cần một takeaway tĩnh, và mất giá trị trong ảnh chụp báo cáo nếu không zoom được. Vẫn phải giải thích mẫu hình gợi ý gì và không chứng minh gì. (Deck 14, slide 11)"
+ },
+ {
+  "id": 185,
+  "topic": "Geo Visualization",
+  "difficulty": "Medium",
+  "question": "Which statements about map colour scales and legends match the lecture? (Choose 2)",
+  "options": [
+   "A legend is optional if the colours look good",
+   "Diverging scales fit deviation around a meaningful midpoint",
+   "Sequential scales fit ordered intensity",
+   "More colour bins always add true precision"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Thang tuần tự hợp với cường độ có thứ tự; thang phân kỳ hợp với độ lệch quanh một điểm giữa có ý nghĩa. Map không có legend rõ là chưa hoàn chỉnh; quá nhiều bin màu tạo độ chính xác giả. (Deck 14, slide 14)"
+ },
+ {
+  "id": 186,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "Which of the following are given as examples of normalized values for mapping? (Choose 3)",
+  "options": [
+   "Stores per 100,000 residents",
+   "Incidents per district population",
+   "Total complaints across all districts",
+   "Raw count of stores",
+   "Complaints per 1,000 customers"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "Ví dụ chuẩn hóa: complaints per 1,000 customers, incidents per district population, stores per 100,000 residents. Tổng thô thường gây hiểu nhầm trên bản đồ vì các vùng khác nhau về dân số, diện tích, số khách hàng. (Deck 14, slide 16)"
+ },
+ {
+  "id": 187,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "What does the lecture suggest as an ethical response when area size may distort a map? (Choose 2)",
+  "options": [
+   "Provide labels or complementary charts and explain the map's limitations",
+   "Enlarge the biggest regions further",
+   "Normalize values",
+   "Remove the legend to reduce clutter"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Phản ứng có đạo đức: chuẩn hóa giá trị, cung cấp nhãn hoặc biểu đồ bổ trợ, và giải thích giới hạn của bản đồ khi diện tích có thể làm sai lệch diễn giải. (Deck 14, slide 15)"
+ },
+ {
+  "id": 188,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "Which questions are part of the lecture's critique framework for geo visualizations? (Choose 4)",
+  "options": [
+   "Does the map look more impressive than a bar chart?",
+   "Would a rate or normalized value be fairer than a raw count?",
+   "Is the geographic unit appropriate and clearly explained?",
+   "Is the colour scale and legend interpretable?",
+   "Is the question spatial enough to justify a map?",
+   "Does the map use as many colours as possible?"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Khung phê bình: câu hỏi có đủ tính không gian không; đơn vị địa lý có phù hợp và được giải thích không; thang màu/legend có diễn giải được không; tỷ lệ chuẩn hóa có công bằng hơn số đếm thô không; bar chart hoặc bảng có truyền đạt chính xác hơn không. (Deck 14, slide 17)"
+ },
+ {
+  "id": 189,
+  "topic": "Geo Visualization",
+  "difficulty": "Medium",
+  "question": "In the public service response mini case, which recommendations appear in the suggested answer pathway? (Choose 2)",
+  "options": [
+   "Use a choropleth of raw complaint totals",
+   "Use a choropleth for complaint rate by district, preferring normalized values",
+   "Use a map for exact top/bottom district ranking",
+   "Use point markers or marker clusters for exact service-point locations"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "So sánh quận: choropleth cho tỷ lệ trễ/khiếu nại, ưu tiên giá trị chuẩn hóa. Điểm dịch vụ: point marker hoặc marker cluster. Câu hỏi xếp hạng: sorted bar chart có thể tốt hơn bản đồ. (Deck 14, slide 20)"
+ },
+ {
+  "id": 190,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "What does a choropleth do?",
+  "options": [
+   "Places one marker at each exact event location on the map",
+   "Colours geographic areas by a value such as rate or share",
+   "Groups overlapping markers together as the user zooms in",
+   "Connects each entity's values at two time points with a line"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Choropleth tô màu các vùng địa lý theo một giá trị như tỷ lệ, tỷ trọng hoặc cường độ đã chuẩn hóa. (Deck 14, slide 12)"
+ },
+ {
+  "id": 191,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "For exact top/bottom district comparison, what does the lecture suggest may outperform a map?",
+  "options": [
+   "A choropleth of raw counts",
+   "A marker cluster",
+   "A point map",
+   "A sorted bar chart"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Với câu hỏi xếp hạng, sorted bar chart có thể tốt hơn bản đồ khi so sánh chính xác quận đứng đầu/cuối. (Deck 14, slide 20)"
+ },
+ {
+  "id": 192,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "What do point data usually represent?",
+  "options": [
+   "Exact locations such as stores or incidents",
+   "Areas such as districts, provinces, or sales regions",
+   "Colour bins shown in the legend of a choropleth map",
+   "Population denominators used to calculate rates"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Point data thường là vị trí chính xác như cửa hàng, sự cố, tọa độ khách hàng. Polygon/boundary data biểu diễn khu vực như quận, tỉnh, vùng bán hàng. (Deck 14, slide 9)"
+ },
+ {
+  "id": 193,
+  "topic": "Geo Visualization",
+  "difficulty": "Easy",
+  "question": "According to the decision rule, when should a map be used?",
+  "options": [
+   "Whenever coordinates are available in the dataset",
+   "Because maps look better than ordinary charts",
+   "Only if geography itself helps explain the pattern",
+   "Whenever the audience is an executive team"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Chỉ dùng map nếu chính yếu tố địa lý giúp giải thích mẫu hình, không phải chỉ vì có tọa độ. (Deck 14, slide 6)"
+ },
+ {
+  "id": 194,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "In a simple star schema, one-to-many is described as the normal target relationship pattern.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Đúng. Sinh viên cần hiểu one-to-many là mẫu quan hệ mục tiêu bình thường trong star schema đơn giản (ví dụ Date → Sales, Product → Sales). (Deck 15, slide 13)"
+ },
+ {
+  "id": 195,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "Which of the following are typical transformation steps in Power Query? (Choose 4)",
+  "options": [
+   "Remove irrelevant rows or columns",
+   "Trim spaces and standardize text values",
+   "Create relationships on non-unique keys",
+   "Fix the same issue manually in Excel every week",
+   "Promote headers and assign correct data types",
+   "Handle missing values where appropriate"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "explanation": "Bước biến đổi điển hình: promote header và gán kiểu dữ liệu, xóa dòng/cột không liên quan, cắt khoảng trắng và chuẩn hóa text, tách/gộp cột, xử lý missing, gộp hoặc reshape theo grain. Sửa tay trong Excel mỗi tuần là thói quen xấu; tạo quan hệ trên khóa không duy nhất là lỗi mô hình. (Deck 15, slides 7, 10)"
+ },
+ {
+  "id": 196,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "Which characteristics describe a fact table? (Choose 3)",
+  "options": [
+   "Usually fewer rows",
+   "Usually many rows",
+   "Stores measurable events or transactions",
+   "Contains keys linking to dimensions",
+   "Stores descriptive context"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "Fact table lưu sự kiện/giao dịch đo được, thường nhiều dòng, chứa khóa liên kết tới dimension. Dimension table lưu ngữ cảnh mô tả và thường ít dòng hơn. (Deck 15, slide 12)"
+ },
+ {
+  "id": 197,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "Which of the following are given as examples of dimension tables? (Choose 4)",
+  "options": [
+   "Orders",
+   "Sales",
+   "Region",
+   "Product",
+   "Customer",
+   "Date"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Ví dụ dimension: Date, Product, Customer, Region. Ví dụ fact: Orders, Sales, Transactions. (Deck 15, slide 12)"
+ },
+ {
+  "id": 198,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "Which of the following are common beginner mistakes in BI preparation? (Choose 2)",
+  "options": [
+   "Writing down the intended grain of each table",
+   "Importing one flat file and assuming no model is needed",
+   "Naming transformation steps clearly",
+   "Creating relationships on non-unique keys"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Lỗi người mới: nhập một file phẳng và cho rằng không cần mô hình, giữ ngày/số dạng text, trộn dữ liệu giao dịch với lookup, tạo quan hệ trên khóa không duy nhất, bỏ qua grain, sửa tay mỗi lần refresh. Đặt tên bước rõ ràng và ghi grain là thói quen tốt. (Deck 15, slides 7, 10, 15)"
+ },
+ {
+  "id": 199,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "Which stages make up the simple BI preparation workflow (ETL) in Power Query? (Choose 3)",
+  "options": [
+   "Decorate",
+   "Load",
+   "Present",
+   "Extract",
+   "Transform"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Quy trình ETL: Extract (đưa dữ liệu từ CSV, Excel, database, web vào Power Query) → Transform (làm sạch kiểu, lọc, chuẩn hóa, tách/gộp, định hình) → Load (đưa bảng đã chuẩn bị vào model). (Deck 15, slide 9)"
+ },
+ {
+  "id": 200,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "What can happen when tables of different grains are mixed carelessly? (Choose 2)",
+  "options": [
+   "Cleaner category labels",
+   "Incorrect sums",
+   "Duplicate counts",
+   "Faster refresh"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Trộn grain bừa bãi dẫn tới tổng sai, đếm trùng hoặc filter bị hỏng. Trước khi tạo metric hãy hỏi 'một dòng nghĩa là gì?'. (Deck 15, slide 15)"
+ },
+ {
+  "id": 201,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "Which questions belong to the checklist for critiquing a beginner data model? (Choose 3)",
+  "options": [
+   "Are all fields merged into one flat table?",
+   "Does the model use as many tables as possible?",
+   "Is each table's grain clear?",
+   "Can this model support refresh and scaling without manual repair?",
+   "Are relationships based on clean, meaningful keys?"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Checklist: grain của mỗi bảng có rõ không; trường mô tả có tách khỏi sự kiện giao dịch không; quan hệ có dựa trên khóa sạch, có nghĩa không; thiết kế kiểu star có đơn giản hóa filter và measure không; mô hình có hỗ trợ refresh và mở rộng mà không cần sửa tay không. (Deck 15, slide 16)"
+ },
+ {
+  "id": 202,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "In the retail dashboard pipeline mini case, which tables are suggested as likely fact tables? (Choose 2)",
+  "options": [
+   "Product",
+   "Customer",
+   "OrderItems",
+   "Orders"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Fact table có thể: Orders/OrderItems (và Targets nếu mô hình hóa cẩn thận theo grain). Dimension có thể: Date, Product, Customer, Region. (Deck 15, slide 19)"
+ },
+ {
+  "id": 203,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Medium",
+  "question": "Which statements about refresh logic match the lecture? (Choose 2)",
+  "options": [
+   "Manual weekly fixes in Excel increase dashboard trust",
+   "If a step depends on manual editing outside the pipeline, dashboard trust decreases",
+   "Transformation logic should be stable enough to re-run on refresh",
+   "A brittle pipeline can never cause silent data issues"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Logic biến đổi cần đủ ổn định để chạy lại khi refresh; bước phụ thuộc chỉnh sửa tay bên ngoài pipeline làm giảm độ tin cậy. Pipeline giòn có thể gây lỗi refresh hoặc vấn đề dữ liệu âm thầm. (Deck 15, slide 11)"
+ },
+ {
+  "id": 204,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "What does granularity mean in the lecture?",
+  "options": [
+   "The total number of tables loaded into the data model",
+   "The colour scheme applied to every page of the report",
+   "The level of detail represented by one row in a table",
+   "How often the dataset is refreshed in the service"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Granularity là mức chi tiết mà một dòng trong bảng biểu diễn (một đơn hàng, một dòng hàng, tổng tháng, hay snapshot khách hàng). (Deck 15, slide 15)"
+ },
+ {
+  "id": 205,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "According to the teaching message, which question points to a fact table?",
+  "options": [
+   "\"What happened?\"",
+   "\"What describes it?\"",
+   "\"Which colour should be used?\"",
+   "\"Who designed the report?\""
+  ],
+  "correctAnswer": 0,
+  "explanation": "'What happened?' → fact table; 'What describes it?' → dimension table. (Deck 15, slide 12)"
+ },
+ {
+  "id": 206,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "What problem can occur when monthly target data are joined directly to transaction-level sales without clear handling?",
+  "options": [
+   "Refresh becomes faster because fewer rows are loaded",
+   "All duplicate rows are removed from the sales table",
+   "Text dates are converted to proper dates automatically",
+   "Target values can be duplicated across many rows"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ví dụ lỗi grain: join trực tiếp target theo tháng vào sales ở mức giao dịch có thể nhân bản giá trị target trên nhiều dòng. (Deck 15, slide 15)"
+ },
+ {
+  "id": 207,
+  "topic": "Power Query and Data Model",
+  "difficulty": "Easy",
+  "question": "What do relationships in the data model let filters do?",
+  "options": [
+   "Let fact tables delete rows from dimension tables",
+   "Let filters from dimension tables affect fact tables correctly",
+   "Convert text values into numbers during each refresh",
+   "Publish the report to the Power BI service automatically"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Relationship cho phép filter từ dimension table tác động đúng lên fact table. Khóa trùng hoặc không nhất quán có thể làm tổng phình to, biến mất hoặc hoạt động khó đoán. (Deck 15, slide 13)"
+ },
+ {
+  "id": 208,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "Which characteristics describe a calculated column rather than a measure? (Choose 2)",
+  "options": [
+   "Useful when each row needs a derived value",
+   "Computed row by row and stored in the model",
+   "Useful for aggregated business logic such as margin %",
+   "Calculated at query/report time under current filters"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Calculated column: tính theo từng dòng và lưu trong model, hữu ích khi mỗi dòng cần một giá trị dẫn xuất. Measure: tính tại thời điểm truy vấn/báo cáo theo filter hiện tại, hữu ích cho logic kinh doanh tổng hợp. (Deck 16, slide 9)"
+ },
+ {
+  "id": 209,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "Which of the following are common beginner mistakes with DAX and KPI logic? (Choose 4)",
+  "options": [
+   "Ignoring filter context and slicing behavior",
+   "Testing measures in multiple filter combinations",
+   "Summing percentages instead of computing a true ratio",
+   "Defining numerator and denominator explicitly",
+   "Hard-coding business logic that should depend on current filters",
+   "Using a calculated column when a measure is the better choice"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Lỗi người mới: dùng calculated column khi measure phù hợp hơn, cộng phần trăm thay vì tính tỷ lệ thật, bỏ qua filter context, xây measure trên quan hệ yếu, hard-code logic, publish mà không kiểm tra người xem hiểu định nghĩa KPI. Kiểm thử nhiều tổ hợp filter và định nghĩa rõ tử/mẫu số là thực hành tốt. (Deck 16, slides 7, 10, 11)"
+ },
+ {
+  "id": 210,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed under the \"Ratios and rates\" KPI pattern? (Choose 3)",
+  "options": [
+   "Profit Margin",
+   "Total Sales",
+   "Conversion Rate",
+   "Completion Rate",
+   "Distinct Customers"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Ratios and rates: Conversion Rate, Completion Rate, Profit Margin. Total Sales và Distinct Customers thuộc nhóm Totals and counts. (Deck 16, slide 11)"
+ },
+ {
+  "id": 211,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Medium",
+  "question": "Which practices for ratio measures match the lecture? (Choose 2)",
+  "options": [
+   "Sum the row-level percentages to get the ratio",
+   "Compute Profit Margin as the sum of per-row profit percentages",
+   "Calculate numerator and denominator separately, then divide in a controlled way",
+   "Handle a zero or blank denominator safely"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Tỷ lệ không phải tổng các phần trăm từng dòng: tính tử số và mẫu số riêng rồi chia có kiểm soát, xử lý an toàn khi mẫu số bằng 0 hoặc trống. Profit Margin = total profit / total revenue. (Deck 16, slide 12)"
+ },
+ {
+  "id": 212,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "How should a measure be validated before trusting it, according to the lecture? (Choose 3)",
+  "options": [
+   "Test it only in one summary card",
+   "Test it under different filters such as region, product, date, segment",
+   "Compare the result with a manual spot-check or a smaller table",
+   "Check the measure at the overall level first",
+   "Accept it because it looks reasonable"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "Xác thực measure: kiểm tra ở mức tổng trước, thử dưới các filter khác nhau, so với spot-check thủ công hoặc bảng nhỏ, tìm dấu hiệu đáng ngờ, ghi định nghĩa nghiệp vụ. Chấp nhận KPI vì 'trông hợp lý' là thói quen xấu; không chỉ kiểm thử trong một summary card. (Deck 16, slides 10, 14)"
+ },
+ {
+  "id": 213,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Medium",
+  "question": "Which of the following are listed as suspicious signs when validating a measure? (Choose 3)",
+  "options": [
+   "Filters that have no effect",
+   "Totals that shrink unexpectedly",
+   "Results that change when meaningful filters change",
+   "Ratios above logical limits",
+   "A KPI that matches a manual spot-check"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Dấu hiệu đáng ngờ: tổng co lại bất thường, tỷ lệ vượt giới hạn logic, filter không có tác dụng. Kết quả thay đổi theo filter là hành vi bình thường của measure. (Deck 16, slides 10, 14)"
+ },
+ {
+  "id": 214,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "Which steps are part of the basic Power BI publishing workflow in the lecture? (Choose 4)",
+  "options": [
+   "Delete the local file after publishing",
+   "Validate model and measures",
+   "Publish to service/workspace",
+   "Build locally",
+   "Skip validation to publish faster",
+   "Share responsibly"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "explanation": "Quy trình publish: build locally → validate model và measures → publish lên service/workspace → share có trách nhiệm → theo dõi cập nhật. (Deck 16, slide 15)"
+ },
+ {
+  "id": 215,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "What should be checked before sharing a report, according to the lecture? (Choose 2)",
+  "options": [
+   "Does the report use as many colours as possible?",
+   "Does the report expose any sensitive fields?",
+   "Are KPI definitions clear?",
+   "Have all KPI definitions been removed to save space?"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Trước khi share: định nghĩa KPI có rõ không, tiêu đề và nhãn có dễ hiểu không, báo cáo có lộ trường nhạy cảm không. (Deck 16, slide 16)"
+ },
+ {
+  "id": 216,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "In the sales dashboard mini case, which KPIs are described as most denominator-sensitive? (Choose 2)",
+  "options": [
+   "Conversion Rate",
+   "Revenue",
+   "Number of orders",
+   "Profit Margin"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Conversion Rate và Profit Margin thường sai nếu logic tử số/mẫu số được định nghĩa kém. (Deck 16, slide 19)"
+ },
+ {
+  "id": 217,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "Which example does the lecture give for a calculated column?",
+  "options": [
+   "Total revenue across all orders",
+   "Margin % for the selected region",
+   "Churn rate by customer segment",
+   "Extracting year from order date"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ví dụ calculated column: trích năm từ order date. Total revenue, margin %, churn rate là ví dụ của measure. (Deck 16, slide 9)"
+ },
+ {
+  "id": 218,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "If the answer should change when users filter the report, where should students consider placing the logic?",
+  "options": [
+   "In a calculated column",
+   "In a measure",
+   "Only in Power Query",
+   "In a static text box"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Nếu kết quả cần thay đổi khi người dùng lọc báo cáo, sinh viên nên cân nhắc đặt logic trong measure. (Deck 16, slide 9)"
+ },
+ {
+  "id": 219,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "How should Profit Margin be calculated, according to the lecture?",
+  "options": [
+   "Sum of per-row profit percentages",
+   "Total revenue / total profit",
+   "Total profit / total revenue",
+   "Average of the row-level margins"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Profit Margin = total profit / total revenue, không phải tổng các phần trăm lợi nhuận theo dòng. (Deck 16, slide 12)"
+ },
+ {
+  "id": 220,
+  "topic": "DAX Measures and Publishing",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what does publishing do to a report?",
+  "options": [
+   "Moves it from local development to shared use",
+   "Moves it from shared use back to local development",
+   "Converts it from Power Query into Excel",
+   "Rewrites its DAX measures in Python"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Publishing chuyển báo cáo từ phát triển cục bộ sang sử dụng chung, kéo theo trách nhiệm về người xem, dữ liệu và refresh. (Deck 16, slide 15)"
+ },
+ {
+  "id": 221,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "According to the lecture, AI-generated code can be treated as correct as soon as it runs without errors.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sai. Một failure mode là code chạy được nhưng làm sai việc; không bao giờ coi code sinh ra là đúng cho tới khi đã chạy và kiểm tra. (Deck 17, slides 7, 12)"
+ },
+ {
+  "id": 222,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "Which of the following are common failure modes in GenAI-assisted analysis? (Choose 4)",
+  "options": [
+   "Documenting AI use transparently",
+   "Generating code that runs but does the wrong thing",
+   "Hallucinating column meanings, metric definitions, or business context",
+   "Producing summaries that sound professional but are unsupported by the data",
+   "Overgeneralizing from a tiny sample or partial screenshot",
+   "Asking the AI for verification suggestions"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Failure mode: ảo giác về ý nghĩa cột/định nghĩa metric, code chạy nhưng sai, tóm tắt nghe chuyên nghiệp nhưng không có dữ liệu hỗ trợ, khái quát hóa từ mẫu nhỏ, bịa 'best practice', che giấu sự không chắc chắn. Minh bạch và xin gợi ý kiểm chứng là thực hành tốt. (Deck 17, slides 7, 11)"
+ },
+ {
+  "id": 223,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "Which elements does the lecture say a strong prompt should include? (Choose 3)",
+  "options": [
+   "The output type: checklist, code draft, summary, or critique",
+   "\"Analyze this for me\" with no further detail",
+   "Constraints such as no fabricated assumptions and preserving privacy",
+   "A request for the AI to hide uncertainty",
+   "Context: dataset, task, audience, and course level"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Prompt mạnh: cho bối cảnh, nêu vai trò mong muốn, chỉ định loại đầu ra, nêu ràng buộc (không bịa giả định, nói rõ không chắc chắn, bảo vệ quyền riêng tư), xin các bước lập luận/kiểm chứng. 'Analyze this for me' là mẫu prompt yếu. (Deck 17, slide 11)"
+ },
+ {
+  "id": 224,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Medium",
+  "question": "Which items does the lecture list under \"Where GenAI should not be trusted without checking\"? (Choose 2)",
+  "options": [
+   "Brainstorming analysis questions",
+   "Polishing slide notes and summaries",
+   "Any code that modifies data or transforms a dataset at scale",
+   "Any metric definition that depends on business rules or edge cases"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Không tin nếu chưa kiểm tra: định nghĩa metric phụ thuộc quy tắc nghiệp vụ, diễn giải về nhân quả/khuyến nghị thiếu bằng chứng, code sửa đổi dữ liệu quy mô lớn, giải thích biểu đồ khi chưa xem dữ liệu, tóm tắt bỏ qua sự không chắc chắn. Brainstorm và chỉnh sửa ghi chú slide nằm trong danh sách việc AI có thể giúp. (Deck 17, slides 9, 10)"
+ },
+ {
+  "id": 225,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "Which tasks are listed under \"Planning\" where GenAI can help? (Choose 3)",
+  "options": [
+   "Draft README sections",
+   "Propose KPI candidates",
+   "Draft pandas code",
+   "Brainstorm analysis questions",
+   "Draft EDA checklist"
+  ],
+  "correctAnswer": [
+   1,
+   3,
+   4
+  ],
+  "explanation": "Planning: brainstorm câu hỏi phân tích, soạn EDA checklist, đề xuất KPI. Draft pandas code thuộc Technical drafting; draft README thuộc Communication. (Deck 17, slide 9)"
+ },
+ {
+  "id": 226,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "Which practices for prompting code assistance does the lecture recommend? (Choose 2)",
+  "options": [
+   "Ask for comments or explanation so you understand the code",
+   "Copy generated code into an assignment without checking the logic",
+   "Request likely failure cases or edge cases to check",
+   "Treat generated code as correct before running it"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Khi nhờ AI viết code: mô tả input/output, chỉ định thư viện, xin chú thích/giải thích, xin các trường hợp lỗi/biên cần kiểm tra. Không coi code là đúng trước khi chạy và kiểm tra; không chép code mà không hiểu logic. (Deck 17, slide 12)"
+ },
+ {
+  "id": 227,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "Which steps belong to the practical verification workflow for AI use? (Choose 4)",
+  "options": [
+   "Draft with AI only after clarifying the task and available evidence",
+   "Document what AI helped with and what the student verified personally",
+   "Transfer final responsibility to the AI tool",
+   "Rewrite or constrain the prompt when the output is vague, overconfident, or wrong",
+   "Skip checking when the wording sounds fluent",
+   "Check the output against the dataset, model, code result, or course requirement"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "explanation": "Quy trình kiểm chứng: soạn với AI sau khi rõ nhiệm vụ và bằng chứng; đối chiếu với dữ liệu/mô hình/kết quả code/yêu cầu môn học; sửa hoặc ràng buộc prompt khi kết quả mơ hồ hay sai; ghi lại AI giúp gì và sinh viên tự kiểm chứng gì; trách nhiệm cuối cùng thuộc về sinh viên/nhóm. (Deck 17, slides 10, 14)"
+ },
+ {
+  "id": 228,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Medium",
+  "question": "In the dashboard project mini case, which areas are listed as high-risk and needing strong validation? (Choose 2)",
+  "options": [
+   "Data transformation code",
+   "Metric logic",
+   "Chart annotation draft",
+   "README draft"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Vùng rủi ro cao cần kiểm chứng kỹ: logic metric, code biến đổi dữ liệu, insight được khẳng định, khuyến nghị kinh doanh. README draft và chart annotation draft là hỗ trợ hợp lý. (Deck 17, slide 19)"
+ },
+ {
+  "id": 229,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "Which disclosure practices for AI use does the lecture recommend? (Choose 3)",
+  "options": [
+   "Keep final accountability with the team",
+   "Present AI-generated content as your own unaided reasoning",
+   "State where AI helped",
+   "Omit AI use if the output looks polished",
+   "State what humans checked"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Công bố: nêu AI giúp ở đâu, nêu con người đã kiểm tra gì, giữ trách nhiệm cuối cùng ở nhóm. Không ngụ ý nội dung do AI tạo là suy luận độc lập của mình nếu nó định hình đáng kể kết quả. (Deck 17, slides 15, 19)"
+ },
+ {
+  "id": 230,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "Even when AI helps draft it, what should the final documentation still include? (Choose 2)",
+  "options": [
+   "Hidden uncertainty",
+   "KPI definitions",
+   "Invented steps that were never performed",
+   "Dataset scope"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Tài liệu cuối vẫn phải có phạm vi dữ liệu, logic biến đổi, định nghĩa KPI và ghi chú kiểm chứng. README bóng bẩy nhưng che giấu bất định hoặc chứa bước chưa từng làm là kết quả xấu. (Deck 17, slide 16)"
+ },
+ {
+  "id": 231,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "According to the recap, how is GenAI best used?",
+  "options": [
+   "As an evidence source",
+   "As a drafting and support tool",
+   "As a replacement for validation",
+   "As the final authority on metrics"
+  ],
+  "correctAnswer": 1,
+  "explanation": "GenAI tốt nhất là công cụ soạn thảo và hỗ trợ, không phải nguồn bằng chứng. (Deck 17, slide 20)"
+ },
+ {
+  "id": 232,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "According to the rule of thumb, when should students validate AI output explicitly?",
+  "options": [
+   "Only when the AI output is longer than one page",
+   "Only when the AI itself admits that it is uncertain",
+   "When the output affects a score, a stakeholder decision, or a public-facing dashboard",
+   "Never, as long as the wording sounds fluent and confident"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Nếu đầu ra ảnh hưởng tới điểm số, quyết định của stakeholder hoặc dashboard công khai, sinh viên phải kiểm chứng tường minh. (Deck 17, slide 10)"
+ },
+ {
+  "id": 233,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "What is the biggest over-reliance risk identified in the mini case?",
+  "options": [
+   "Accepting polished but unsupported text or code because it \"sounds right\"",
+   "Writing too many validation notes in the project README",
+   "Disclosing in the README that AI helped with drafting",
+   "Testing generated code with small, known example inputs"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Rủi ro lớn nhất khi phụ thuộc quá mức: chấp nhận văn bản hoặc code bóng bẩy nhưng không có căn cứ vì nó 'nghe có vẻ đúng'. (Deck 17, slide 19)"
+ },
+ {
+  "id": 234,
+  "topic": "GenAI-assisted Workflow",
+  "difficulty": "Easy",
+  "question": "According to the verification workflow, who keeps final responsibility for AI-assisted work?",
+  "options": [
+   "The AI tool",
+   "The software vendor",
+   "The course textbook",
+   "The student or team"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Bước 5: trách nhiệm cuối cùng thuộc về sinh viên hoặc nhóm, không phải công cụ. (Deck 17, slide 14)"
+ },
+ {
+  "id": 235,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as key responsible AI and analytics risks? (Choose 4)",
+  "options": [
+   "Including an \"assumptions and limitations\" note",
+   "Bias amplification through poor data or bad proxies",
+   "Automation bias",
+   "Masking or aggregating sensitive fields",
+   "Privacy and sensitive data exposure",
+   "Governance failures such as unclear ownership and definitions"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Rủi ro chính: lộ dữ liệu nhạy cảm, automation bias, biểu đồ/tóm tắt gây hiểu nhầm, khuếch đại thiên lệch, công bố yếu, thất bại quản trị. Ghi chú assumptions/limitations và masking/aggregation là cách giảm rủi ro. (Deck 18, slides 7, 10, 11)"
+ },
+ {
+  "id": 236,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "Which of the following are red flags that should trigger rework? (Choose 3)",
+  "options": [
+   "Each KPI has a clear numerator and denominator",
+   "The team can say exactly where AI helped and what was checked",
+   "The conclusions are stronger than the evidence",
+   "A chart looks impressive but does not answer the stated question",
+   "A KPI cannot be explained clearly in one or two sentences"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Red flag: KPI không giải thích được trong một hai câu, biểu đồ ấn tượng nhưng không trả lời câu hỏi, measure hoạt động lạ dưới filter cơ bản, nhóm không nói được AI giúp gì và kiểm tra gì, báo cáo chứa dữ liệu nhạy cảm, kết luận mạnh hơn bằng chứng. (Deck 18, slide 14)"
+ },
+ {
+  "id": 237,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what should responsible outputs disclose or state? (Choose 2)",
+  "options": [
+   "Only the strengths of the analysis",
+   "Where AI assisted the workflow and where outputs were validated",
+   "Key data limitations such as missing fields or time coverage gaps",
+   "Polished wording that implies full certainty"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Output có trách nhiệm phân biệt bằng chứng, giả định và diễn giải; công bố nơi AI hỗ trợ và nơi đã kiểm chứng; nêu giới hạn dữ liệu chính. Để ngôn từ bóng bẩy ngụ ý chắc chắn là thói quen xấu. (Deck 18, slide 11)"
+ },
+ {
+  "id": 238,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "In the external presentation mini case, what should the team fix before presenting? (Choose 3)",
+  "options": [
+   "Add more screenshots of low-level records",
+   "Check whether all AI-assisted text was verified",
+   "Remove or mask sensitive details",
+   "Hide the fact that AI was used",
+   "Clarify the KPI definition"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Cần sửa trước khi trình bày: xóa hoặc che chi tiết nhạy cảm, làm rõ định nghĩa KPI, kiểm tra toàn bộ văn bản có AI hỗ trợ đã được xác minh chưa. Đồng thời công bố việc AI hỗ trợ soạn thảo. (Deck 18, slide 18)"
+ },
+ {
+  "id": 239,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "Which practices does the lecture recommend for reducing privacy exposure? (Choose 2)",
+  "options": [
+   "Question whether a field not needed for the message belongs in the shared output",
+   "Use masking or aggregation when appropriate",
+   "Publish dashboard screenshots with personal identifiers",
+   "Include low-level location data in public materials by default"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Quy trình có trách nhiệm giảm phơi bày không cần thiết bằng masking hoặc aggregation; nếu một trường không cần cho thông điệp phân tích thì nên xem lại có nên đưa vào output chia sẻ không. Ảnh chụp có thông tin định danh hay vị trí chi tiết có thể gây hại. (Deck 18, slide 10)"
+ },
+ {
+  "id": 240,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Medium",
+  "question": "Which workflow stage → responsibility pairings match the lecture? (Choose 4)",
+  "options": [
+   "Data sourcing → use any accessible data without checking",
+   "Visualization → avoid misleading emphasis, false precision, and overconfident narrative",
+   "Cleaning & EDA → do not let automation hide missingness, outliers, or bias patterns",
+   "Visualization → maximize emphasis to impress the audience",
+   "AI-assisted support → disclose use, verify outputs, and preserve human accountability",
+   "Data sourcing → check legality, appropriateness, and sensitivity of the source"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Responsible AI qua quy trình: sourcing – kiểm tra tính hợp pháp, phù hợp, nhạy cảm; cleaning & EDA – không để tự động hóa che missing/outlier/thiên lệch; visualization – tránh nhấn mạnh sai, độ chính xác giả, câu chuyện quá tự tin; BI & sharing – làm rõ KPI, kiểm tra filter, bảo vệ dữ liệu; AI support – công bố, kiểm chứng, giữ trách nhiệm con người. (Deck 18, slide 9)"
+ },
+ {
+  "id": 241,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "Which questions belong to the final review checklist before project delivery? (Choose 3)",
+  "options": [
+   "Have we disclosed assumptions, AI support, and limitations clearly?",
+   "Have we validated calculations, filters, and chart interpretations?",
+   "Does the dashboard use the newest chart types?",
+   "Do we understand the business question and stakeholder need?",
+   "Is the slide deck long enough?"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Checklist cuối: hiểu câu hỏi và nhu cầu stakeholder chưa; dữ liệu phù hợp, có tài liệu, làm sạch tái lập được chưa; metric và hình ảnh khớp câu hỏi chưa; đã kiểm chứng tính toán, filter, diễn giải chưa; đã công bố giả định, hỗ trợ AI, giới hạn chưa; có tự tin bảo vệ trước người phản biện không. (Deck 18, slide 13)"
+ },
+ {
+  "id": 242,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "Which kinds of fields does the lecture say can create privacy risk when shared carelessly? (Choose 2)",
+  "options": [
+   "Colour palettes",
+   "Demographic attributes",
+   "Chart titles",
+   "Identifiers"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Định danh, vị trí, thuộc tính nhân khẩu học hoặc tổ hợp các trường có thể gây rủi ro quyền riêng tư khi chia sẻ bất cẩn. (Deck 18, slide 10)"
+ },
+ {
+  "id": 243,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "In the integrated course review, which items are listed under Module 5? (Choose 2)",
+  "options": [
+   "Build a clean model",
+   "Check distributions and relationships carefully",
+   "Choose charts by question",
+   "Define measures clearly"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Module 5: build a clean model, define measures clearly, publish responsibly. 'Check distributions and relationships carefully' thuộc Module 3; 'Choose charts by question' thuộc Module 4. (Deck 18, slide 12)"
+ },
+ {
+  "id": 244,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "How does the lecture describe automation bias?",
+  "options": [
+   "Data that are missing completely at random in a table",
+   "Charts that use 3D effects which distort perception",
+   "Trusting AI output because it sounds confident or efficient",
+   "Using too many KPIs on a single dashboard page"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Automation bias: tin vào đầu ra AI vì nó nghe tự tin hoặc hiệu quả. (Deck 18, slide 7)"
+ },
+ {
+  "id": 245,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "Which statement represents the \"Best\" level of the responsible project mindset?",
+  "options": [
+   "\"The dashboard works and every page loads without errors.\"",
+   "\"The dashboard works and looks polished with consistent colours.\"",
+   "\"The dashboard works, has many charts, and uses interactive buttons.\"",
+   "\"The dashboard works, is reviewable, protects data appropriately, discloses limitations, and can be defended under questioning.\""
+  ],
+  "correctAnswer": 3,
+  "explanation": "Not enough: 'The dashboard works.' Best: dashboard hoạt động, có thể rà soát, bảo vệ dữ liệu, công bố giới hạn và bảo vệ được khi bị chất vấn. (Deck 18, slide 15)"
+ },
+ {
+  "id": 246,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "According to the approval standard in the mini case, when should the team present the dashboard?",
+  "options": [
+   "As soon as the numbers on every page look consistent",
+   "Only when it is analytically defensible and responsibly shareable",
+   "After more AI-generated text has been added to the slides",
+   "When every screenshot includes the raw low-level records"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Tiêu chuẩn phê duyệt: chỉ trình bày khi dashboard có thể bảo vệ về mặt phân tích và chia sẻ một cách có trách nhiệm. (Deck 18, slide 18)"
+ },
+ {
+  "id": 247,
+  "topic": "Responsible AI and Integrated Review",
+  "difficulty": "Easy",
+  "question": "According to the lecture, where does data responsibility begin?",
+  "options": [
+   "At sourcing",
+   "Only at publishing",
+   "At the final presentation",
+   "At grading"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Trách nhiệm dữ liệu bắt đầu từ khâu sourcing, không chỉ khi publish. (Deck 18, slide 6)"
+ },
+ {
+  "id": 248,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common assignment mistakes across the course? (Choose 4)",
+  "options": [
+   "Selecting a dataset that does not support the required question or task scope",
+   "Spot-checking key values before submitting",
+   "Confusing screenshots with evidence of understanding",
+   "Doing many steps but documenting very little",
+   "Using meaningful file names and consistent folders",
+   "Ignoring reproducibility, file organization, or clear README-style explanation"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "explanation": "Lỗi thường gặp: chọn dataset không hỗ trợ câu hỏi, làm nhiều bước nhưng ghi chép ít, không giải thích vì sao lựa chọn phù hợp, nhầm ảnh chụp với bằng chứng hiểu biết, visual đẹp nhưng metric yếu, bỏ qua tái lập/tổ chức file/README. Đặt tên file có nghĩa và spot-check là thực hành tốt. (Deck 19, slides 7, 14, 15)"
+ },
+ {
+  "id": 249,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "Which items are listed as strong evidence for Asm1? (Choose 3)",
+  "options": [
+   "Source description",
+   "Import logic",
+   "Readable dashboard pages",
+   "Only screenshots of code with little explanation",
+   "Missing/quality notes"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "Bằng chứng mạnh cho Asm1: mô tả nguồn, logic import, tổng quan trường, ghi chú missing/chất lượng, đường làm sạch có tài liệu. Chỉ chụp màn hình code là bằng chứng yếu; dashboard thuộc Asm3. (Deck 19, slides 9, 11)"
+ },
+ {
+  "id": 250,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "Which items are listed as weak evidence for Asm2? (Choose 2)",
+  "options": [
+   "Clear EDA questions",
+   "A coherent narrative of key findings",
+   "Insights that overclaim beyond what the data show",
+   "Many charts with little interpretation"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Bằng chứng yếu cho Asm2: nhiều biểu đồ ít diễn giải, tiêu đề yếu, insight vượt quá dữ liệu. Câu hỏi EDA rõ và câu chuyện mạch lạc là bằng chứng mạnh. (Deck 19, slide 10)"
+ },
+ {
+  "id": 251,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "What does Asm3 build, according to the lecture? (Choose 3)",
+  "options": [
+   "Reproducibility",
+   "BI implementation",
+   "Cleaning habits",
+   "Measure logic",
+   "Chart selection"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Asm3 xây dựng: BI implementation, measure logic, reproducibility, delivery readiness. Chart selection thuộc Asm2; cleaning habits thuộc Asm1. (Deck 19, slide 12)"
+ },
+ {
+  "id": 252,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "What do reviewers usually look for in a submission? (Choose 2)",
+  "options": [
+   "Can the reviewer see evidence of validation, not only final output?",
+   "Does the submission clearly address the required task?",
+   "Does it contain as many screenshots as possible?",
+   "Is the submission as long as possible?"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Người chấm xem: bài có giải quyết đúng nhiệm vụ không, quy trình có dễ hiểu không, biểu đồ/bảng có phù hợp không, có bằng chứng kiểm chứng không, bài có được tổ chức và ghi chép đủ để người khác theo dõi không. (Deck 19, slide 13)"
+ },
+ {
+  "id": 253,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "Which questions belong to the pre-submission checklist for all three assignments? (Choose 4)",
+  "options": [
+   "Does my dataset or dashboard actually support the required question?",
+   "Have I added as many charts as possible?",
+   "Would another reviewer understand the submission structure without extra explanation?",
+   "Can I explain the task objective in one or two sentences?",
+   "Does the notebook open, regardless of whether the argument is sound?",
+   "Have I documented key workflow choices, not just shown outputs?"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "explanation": "Checklist trước khi nộp: giải thích được mục tiêu trong một hai câu; dữ liệu/dashboard có hỗ trợ câu hỏi; đã ghi lại lựa chọn quy trình; metric/biểu đồ đã kiểm chứng và diễn giải được; người khác hiểu cấu trúc bài mà không cần giải thích thêm. Chỉ kiểm tra notebook có mở được là rủi ro. (Deck 19, slides 14, 16)"
+ },
+ {
+  "id": 254,
+  "topic": "Assignment Clinic",
+  "difficulty": "Medium",
+  "question": "In the near-final submission mini case, which top review concerns are identified? (Choose 3)",
+  "options": [
+   "Too much interpretation of the charts",
+   "Weak source documentation",
+   "Unclear KPI logic",
+   "The notebook does not run at all",
+   "Insufficient README / reproducibility notes"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Mối lo chính: tài liệu nguồn yếu, logic KPI chưa rõ, README/ghi chú tái lập chưa đủ. Tình huống nói notebook vẫn chạy và biểu đồ có mặt. (Deck 19, slides 18, 19)"
+ },
+ {
+  "id": 255,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what can validation before submission include? (Choose 2)",
+  "options": [
+   "Adding more unsupported claims",
+   "Spot-checking values",
+   "Only checking that the notebook opens",
+   "Reviewing chart labels"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Kiểm chứng có thể gồm spot-check giá trị, thử dưới các filter, xem lại nhãn biểu đồ, đối chiếu các khẳng định chính với bằng chứng. Chỉ kiểm tra notebook có mở được là rủi ro. (Deck 19, slide 14)"
+ },
+ {
+  "id": 256,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "Which assignment → module pairings match the course-to-assessment progression? (Choose 2)",
+  "options": [
+   "Asm3 → Modules 5–6",
+   "Asm2 → Modules 5–6",
+   "Asm1 → Modules 3–4",
+   "Asm1 → Modules 1–2"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Tiến trình: Modules 1–2 → Asm1; Modules 3–4 → Asm2; Modules 5–6 → Asm3; sau đó là thực hiện project. (Deck 19, slide 5)"
+ },
+ {
+  "id": 257,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "Which assignment emphasizes EDA, visualization, and narrative?",
+  "options": [
+   "Asm2",
+   "Asm1",
+   "Asm3",
+   "None of the assignments"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Asm1 xây dựng thói quen sourcing và cleaning; Asm2 nhấn mạnh EDA, visualization và narrative; Asm3 tập trung BI và bàn giao dashboard tái lập được. (Deck 19, slide 5)"
+ },
+ {
+  "id": 258,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "In the near-final submission mini case, which assignment type does the submission most likely resemble?",
+  "options": [
+   "Asm1",
+   "Asm2",
+   "A project proposal",
+   "Asm3"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Nhiều khả năng là Asm3 nếu dashboard và logic KPI là trọng tâm, dù có thể bộc lộ điểm yếu kế thừa từ Asm1 và Asm2. (Deck 19, slide 19)"
+ },
+ {
+  "id": 259,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "Which simple habit does the lecture recommend before submitting?",
+  "options": [
+   "Check only the total file size of the submission folder",
+   "Count how many charts are included and add more if few",
+   "Ask whether you can explain and defend one chart, one metric, and one workflow step if challenged",
+   "Rename the files randomly so the folder looks organized"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Thói quen đơn giản: trước khi nộp, tự hỏi nếu người chấm chất vấn một biểu đồ, một metric và một bước quy trình thì mình có giải thích và bảo vệ được không. (Deck 19, slide 14)"
+ },
+ {
+  "id": 260,
+  "topic": "Assignment Clinic",
+  "difficulty": "Easy",
+  "question": "How does the lecture suggest students should see the three assignments?",
+  "options": [
+   "As isolated tasks",
+   "As a staircase",
+   "As a random sequence",
+   "As optional extras"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sinh viên nên xem các bài tập như một cầu thang: thói quen yếu ở Asm1 thường lộ rõ ở Asm2 và Asm3. (Deck 19, slide 12)"
+ },
+ {
+  "id": 261,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "Which of the following are listed as common DAX pain points in student work? (Choose 4)",
+  "options": [
+   "Totals look reasonable in one visual but break in another",
+   "Spot-checking with a small table",
+   "Documenting the final definition and limitations",
+   "The KPI is shown, but its business definition is unclear",
+   "A ratio changes oddly when filters are applied",
+   "Month-over-month logic fails because the date structure is weak"
+  ],
+  "correctAnswer": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Điểm đau thường gặp: tổng hợp lý ở visual này nhưng hỏng ở visual khác, tỷ lệ thay đổi lạ khi lọc, measure chỉ đúng với một category, MoM hỏng do cấu trúc ngày yếu, không phân biệt được kết quả measure và giá trị theo dòng, KPI có trên dashboard nhưng định nghĩa không rõ. Ghi định nghĩa và spot-check là bước debug tốt. (Deck 20, slides 7, 9)"
+ },
+ {
+  "id": 262,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "Which steps belong to the simple debugging workflow for measures? (Choose 3)",
+  "options": [
+   "Skip documentation if no error appears",
+   "Accept the measure once any number appears",
+   "State the intended business meaning of the measure in plain language",
+   "Spot-check with a small table or manual calculation",
+   "Check the numerator, denominator, and required filters separately"
+  ],
+  "correctAnswer": [
+   2,
+   3,
+   4
+  ],
+  "explanation": "Quy trình debug: nêu ý nghĩa nghiệp vụ bằng lời thường, kiểm tra riêng tử số/mẫu số/filter, thử dưới nhiều lát cắt, spot-check bằng bảng nhỏ hoặc tính tay, ghi lại định nghĩa và giới hạn. 'Measure chạy vì có con số hiện ra' là suy nghĩ sai. (Deck 20, slides 6, 9)"
+ },
+ {
+  "id": 263,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Medium",
+  "question": "Which statements about ratios and percentages match the lecture? (Choose 2)",
+  "options": [
+   "A ratio that looks right in one card is always right in grouped visuals",
+   "Percentages should not be handled as if they were additive values",
+   "Completion Rate = completed orders / total orders",
+   "Percentages can be summed across rows to get the total rate"
+  ],
+  "correctAnswer": [
+   1,
+   2
+  ],
+  "explanation": "Nhiều dashboard yếu vì xử lý phần trăm như giá trị cộng dồn. Completion Rate = completed orders / total orders. Tỷ lệ đúng trong một card vẫn có thể sai trong visual nhóm. (Deck 20, slide 10)"
+ },
+ {
+  "id": 264,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Medium",
+  "question": "Which statements about totals in DAX visuals match the lecture? (Choose 2)",
+  "options": [
+   "A total row is always the simple sum of the visible rows",
+   "A total row is often the measure recalculated at a broader context",
+   "Totals never differ from what row-by-row reading suggests",
+   "The correct total depends on the KPI, not on intuition alone"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Dòng tổng thường là measure được tính lại ở ngữ cảnh rộng hơn, không phải lúc nào cũng là 'tổng những gì bạn thấy'; câu trả lời đúng phụ thuộc vào KPI chứ không chỉ trực giác. (Deck 20, slide 11)"
+ },
+ {
+  "id": 265,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "How should you test measures like a reviewer, according to the lecture? (Choose 3)",
+  "options": [
+   "Spot-check one or two groups manually",
+   "Test it only in a single card",
+   "Apply filters by time, region, product, or segment",
+   "Trust the number if it appears without errors",
+   "Test the measure in more than one visual type"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Kiểm thử như người chấm: thử trên nhiều loại visual, lọc theo thời gian/vùng/sản phẩm/phân khúc, spot-check thủ công vài nhóm, so hành vi ở mức chi tiết và tổng hợp, hỏi định nghĩa có hợp lý với stakeholder không. (Deck 20, slide 13)"
+ },
+ {
+  "id": 266,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "Which questions are on the DAX clinic checklist before dashboard submission? (Choose 4)",
+  "options": [
+   "Does the measure use the longest possible formula?",
+   "Do I know the numerator, denominator, and intended filters?",
+   "Have I checked behavior in cards, tables, and charts?",
+   "Is the measure explanation documented clearly enough for another reviewer?",
+   "Is it enough that the measure stopped producing errors?",
+   "Can I define each KPI in plain language?"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "explanation": "Checklist: định nghĩa KPI bằng lời thường, biết tử số/mẫu số/filter, kiểm tra trên card/bảng/biểu đồ, tổng và giá trị nhóm có hợp lý, giải thích measure đủ rõ cho người khác. Measure sẵn sàng khi giải thích được, kiểm thử được, ổn định – không chỉ khi hết lỗi. (Deck 20, slide 14)"
+ },
+ {
+  "id": 267,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "In the dashboard-fixing mini case, which good tests are suggested? (Choose 2)",
+  "options": [
+   "Slice by region/time",
+   "Add more visuals to the page",
+   "Compare card vs table",
+   "Change the colour theme"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Các phép thử tốt: so card với bảng, lọc theo vùng/thời gian, spot-check thủ công một tập con. (Deck 20, slide 18)"
+ },
+ {
+  "id": 268,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Medium",
+  "question": "How does the suggested answer split likely issues between the model and the measure definition? (Choose 2)",
+  "options": [
+   "Numerator/denominator logic is measure-related",
+   "Grain issues are measure-definition-related",
+   "Numerator/denominator logic is model-related",
+   "Broken relationships are model-related"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Quan hệ bị hỏng hoặc vấn đề grain thuộc về model; logic tử số/mẫu số thuộc về định nghĩa measure. (Deck 20, slide 18)"
+ },
+ {
+  "id": 269,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what do time comparisons such as month-over-month require? (Choose 3)",
+  "options": [
+   "A reliable date structure",
+   "Checking only a single summary card",
+   "Validation at both detailed and summary levels",
+   "Interpreting growth before confirming the baseline period",
+   "A clear period definition"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "So sánh theo thời gian cần cấu trúc ngày đáng tin cậy, định nghĩa kỳ rõ ràng, và kiểm chứng ở cả mức chi tiết lẫn tổng hợp. Diễn giải 'growth' trước khi xác nhận kỳ gốc là lỗi thường gặp. (Deck 20, slide 12)"
+ },
+ {
+  "id": 270,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "According to the practical standard, when is a measure ready?",
+  "options": [
+   "When it stops producing errors",
+   "When any number appears on the card",
+   "When it is explainable, testable, and stable",
+   "When its formula is as long as possible"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Measure sẵn sàng khi giải thích được, kiểm thử được và ổn định, không chỉ khi hết báo lỗi. (Deck 20, slide 14)"
+ },
+ {
+  "id": 271,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "According to the decision rule in the mini case, which KPI should not be presented?",
+  "options": [
+   "A KPI you cannot explain and validate under basic review questions",
+   "Any KPI that appears inside a card visual on the page",
+   "A KPI that already has a clear plain-language definition",
+   "A KPI that has already been tested by region and by time"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Quy tắc: không trình bày KPI mà bạn không giải thích và kiểm chứng được trước các câu hỏi rà soát cơ bản. (Deck 20, slide 18)"
+ },
+ {
+  "id": 272,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "If a student cannot explain why a number changes when filters change, what does the lecture conclude?",
+  "options": [
+   "The measure is ready",
+   "The measure is not ready",
+   "The model has no relationships at all",
+   "The dashboard needs more charts"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Dấu hiệu yếu: nếu sinh viên không giải thích được vì sao con số thay đổi khi filter thay đổi, measure chưa sẵn sàng. (Deck 20, slide 13)"
+ },
+ {
+  "id": 273,
+  "topic": "DAX Practice Clinic",
+  "difficulty": "Easy",
+  "question": "In the mini case, which KPI should be validated first?",
+  "options": [
+   "The KPI with the largest value shown on the page",
+   "The KPI placed in the top-left corner of the page",
+   "The KPI that the team added to the dashboard most recently",
+   "The KPI whose business meaning is least clear or whose totals look least stable"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Kiểm chứng trước KPI có ý nghĩa nghiệp vụ kém rõ nhất hoặc có tổng trông kém ổn định nhất. (Deck 20, slide 18)"
+ },
+ {
+  "id": 274,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "According to the lecture, whitespace on a dashboard is not wasted space if it improves legibility and focus.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Đúng. Whitespace không phải là lãng phí nếu nó giúp dễ đọc và tập trung; lấp mọi góc trống bằng visual là thực hành yếu. (Deck 21, slide 11)"
+ },
+ {
+  "id": 275,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "Which of the following are common dashboard UX problems in student work? (Choose 4)",
+  "options": [
+   "Repeated slicers or inconsistent filtering logic across pages",
+   "Interaction features added because they are available, not because they help",
+   "Too many visuals competing for attention on one page",
+   "Weak visual hierarchy: users cannot tell what matters most",
+   "Making each page's role clear",
+   "Using consistent margins and a visible grid"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "Vấn đề UX thường gặp: quá nhiều visual tranh nhau sự chú ý, phân cấp thị giác yếu, slicer lặp hoặc logic lọc không nhất quán, trang trí chiếm chỗ, căn chỉnh/khoảng cách kém, thêm tương tác chỉ vì có sẵn. Lề nhất quán và vai trò trang rõ ràng là thực hành tốt. (Deck 21, slides 7, 11, 14)"
+ },
+ {
+  "id": 276,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "Which elements belong to the primary layer of dashboard visual hierarchy? (Choose 3)",
+  "options": [
+   "Most decision-relevant chart",
+   "Headline KPIs",
+   "Main trend or main comparison",
+   "Deep drill paths",
+   "Detail tables"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Lớp chính: KPI tiêu đề, xu hướng hoặc so sánh chính, biểu đồ liên quan quyết định nhất. Bảng chi tiết và đường drill sâu thuộc lớp thứ ba. (Deck 21, slide 10)"
+ },
+ {
+  "id": 277,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "Which of the following are examples of good interaction practice in the lecture? (Choose 2)",
+  "options": [
+   "Justifying each interaction by the question it helps answer",
+   "A bookmark button sequence that looks impressive but adds little analytical value",
+   "A region slicer that clearly changes all relevant charts",
+   "Adding every available interaction feature to each page"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Tương tác tốt: slicer vùng thay đổi rõ ràng mọi biểu đồ liên quan; mỗi tương tác cần được biện minh bằng câu hỏi nó giúp trả lời. Chuỗi nút bookmark trông ấn tượng nhưng ít giá trị là tương tác yếu. (Deck 21, slide 12)"
+ },
+ {
+  "id": 278,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "According to the lecture, what should dashboard UX achieve? (Choose 4)",
+  "options": [
+   "Clear focus",
+   "Less cognitive load",
+   "More decoration on each page",
+   "Predictable navigation",
+   "As many visuals per page as possible",
+   "Fast interpretation"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "explanation": "UX dashboard cần đạt: tập trung rõ, diễn giải nhanh, điều hướng dễ đoán, giảm tải nhận thức, hỗ trợ quyết định tốt hơn. (Deck 21, slide 6)"
+ },
+ {
+  "id": 279,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "Which statements about filter behavior match the lecture? (Choose 2)",
+  "options": [
+   "Add as many slicers as possible to every page",
+   "Users should be left to guess which visuals respond to a filter",
+   "Users should understand what is being filtered and what remains constant",
+   "Filter controls should be easy to find and consistent across pages if reused"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Người dùng cần hiểu cái gì đang được lọc và cái gì giữ nguyên; điều khiển filter nên dễ tìm và nhất quán giữa các trang. Quá nhiều slicer gây quá tải; người dùng phải đoán là dấu hiệu yếu. (Deck 21, slide 13)"
+ },
+ {
+  "id": 280,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "Which page roles does the lecture mention for multi-page dashboard navigation? (Choose 3)",
+  "options": [
+   "Decoration",
+   "Diagnostics",
+   "Drill-down",
+   "Overview",
+   "Duplicate copy"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "Vai trò trang: overview, drill-down, comparison, diagnostics, detail. Nên tránh trang trùng lặp chỉ khác chút ít. (Deck 21, slide 14)"
+ },
+ {
+  "id": 281,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "Which questions belong to the critique checklist for dashboard UX? (Choose 3)",
+  "options": [
+   "Can the user see the main message quickly?",
+   "Does the page fill every empty corner?",
+   "Would a real stakeholder know what to do next after reading the page?",
+   "Do filters and interactions behave in an understandable way?",
+   "Does the dashboard use every interaction feature?"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Checklist UX: thấy thông điệp chính nhanh không; trang tổ chức theo ưu tiên hay trang trí; filter/tương tác có dễ hiểu không; nhãn, tiêu đề, biểu đồ có giúp người dùng không; stakeholder có biết làm gì tiếp theo không. (Deck 21, slide 15)"
+ },
+ {
+  "id": 282,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "Which layout practices does the lecture recommend? (Choose 2)",
+  "options": [
+   "Use consistent margins and a visible grid logic",
+   "Keep page density restrained",
+   "Fill every empty corner with a visual",
+   "Group unrelated visuals together"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Thực hành tốt: lề nhất quán, logic lưới rõ, mật độ trang tiết chế. Lấp mọi góc trống vì trang 'trông trống' là thực hành yếu; visual không liên quan không nên trông như bị nhóm lại. (Deck 21, slide 11)"
+ },
+ {
+  "id": 283,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Medium",
+  "question": "In the mini case (correct measures but crowded, inconsistent pages), which points appear in the suggested answer pathway? (Choose 2)",
+  "options": [
+   "Next, clarify filter behavior and remove confusing interaction patterns",
+   "Explain the redesign in terms of personal taste",
+   "Keep all content on one page regardless of crowding",
+   "First redesign priority is usually hierarchy and focal structure"
+  ],
+  "correctAnswer": [
+   0,
+   3
+  ],
+  "explanation": "Ưu tiên đầu: phân cấp và cấu trúc tiêu điểm; tiếp theo: làm rõ hành vi filter. Thường nên giảm hoặc tổ chức lại nội dung, và giải thích redesign theo công sức người dùng chứ không theo sở thích cá nhân. (Deck 21, slide 18)"
+ },
+ {
+  "id": 284,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "If a user spends only 10 seconds on a dashboard page, what does the lecture's good design question ask?",
+  "options": [
+   "How many charts can fit on the page?",
+   "What should they notice first?",
+   "Which colour palette is most fashionable?",
+   "How many pages does the report have?"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Câu hỏi thiết kế tốt: nếu người dùng chỉ dành 10 giây cho trang, họ nên chú ý điều gì đầu tiên? (Deck 21, slide 9)"
+ },
+ {
+  "id": 285,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "In the visual hierarchy, which layer do detail tables belong to?",
+  "options": [
+   "Primary layer",
+   "Secondary layer",
+   "Headline layer",
+   "Tertiary layer"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lớp thứ ba (tertiary): bảng chi tiết, đường drill sâu, ngữ cảnh hữu ích nhưng không chính. (Deck 21, slide 10)"
+ },
+ {
+  "id": 286,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "In the lecture's good multi-page pattern, what is Page 1?",
+  "options": [
+   "Executive overview",
+   "Operational details or exceptions",
+   "Raw data dump",
+   "Category breakdown"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Mẫu tốt: Page 1 = executive overview, Page 2 = category breakdown, Page 3 = operational details hoặc exceptions. (Deck 21, slide 14)"
+ },
+ {
+  "id": 287,
+  "topic": "Dashboard UX and Interaction Design",
+  "difficulty": "Easy",
+  "question": "According to the lecture's bridge forward, a usable dashboard is not automatically what?",
+  "options": [
+   "Highly interactive",
+   "Colourful",
+   "Publish-ready",
+   "Multi-page"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Dashboard dùng được chưa chắc đã sẵn sàng publish; bước tiếp theo là nghĩ về quản trị, chia sẻ và phát hành có trách nhiệm. (Deck 21, slide 20)"
+ },
+ {
+  "id": 288,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "Which of the following are common publish and governance mistakes? (Choose 4)",
+  "options": [
+   "Using consistent names and version notes",
+   "Leaving sensitive fields or overly detailed records visible",
+   "Sharing a dashboard without clarifying the intended audience",
+   "Having no clear owner for updates, fixes, or KPI questions",
+   "Publishing without checking whether refresh works outside the local environment",
+   "Stating whether the dashboard is static or refreshable"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Lỗi thường gặp: share mà không rõ đối tượng, để lộ trường nhạy cảm, publish mà không kiểm tra refresh ngoài môi trường cục bộ, không có người phụ trách, tiêu đề/measure/giả định không rõ, coi file mới nhất là 'sự thật' mà không rõ phiên bản. Đặt tên và ghi chú phiên bản nhất quán, nói rõ static hay refreshable là thực hành tốt. (Deck 22, slides 7, 11, 14)"
+ },
+ {
+  "id": 289,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "Which questions belong to the release-readiness checklist for dashboards? (Choose 4)",
+  "options": [
+   "Are sensitive details protected or removed?",
+   "Is the latest file automatically the trusted one?",
+   "Is the audience clear?",
+   "Does the dashboard use as many visuals as possible?",
+   "Is ownership or maintenance responsibility clear?",
+   "Is the refresh expectation realistic and documented?"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Checklist sẵn sàng phát hành: đối tượng rõ chưa; chi tiết nhạy cảm đã được bảo vệ/xóa chưa; filter, measure, trang hoạt động đúng chưa; kỳ vọng refresh có thực tế và được ghi lại chưa; trách nhiệm duy trì rõ chưa; người khác có biết phiên bản nào là đáng tin không. (Deck 22, slide 13)"
+ },
+ {
+  "id": 290,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "What should students think about before sharing a dashboard, according to the lecture? (Choose 3)",
+  "options": [
+   "How many colours should the page use?",
+   "What data should remain hidden?",
+   "Who maintains it after release?",
+   "How to make it look live even if it is not maintained?",
+   "Who should see this?"
+  ],
+  "correctAnswer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Trước khi share cần nghĩ: ai nên xem, họ được làm gì, dữ liệu nào phải ẩn, ai duy trì sau khi phát hành. (Deck 22, slide 6)"
+ },
+ {
+  "id": 291,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "Which refresh practices does the lecture recommend? (Choose 2)",
+  "options": [
+   "Treat refresh as a technical afterthought",
+   "Treat refresh logic as part of release quality",
+   "Present the dashboard as live even if it only worked once locally",
+   "State whether the dashboard is a one-time artifact or a refreshable workflow"
+  ],
+  "correctAnswer": [
+   1,
+   3
+  ],
+  "explanation": "Nên coi logic refresh là một phần chất lượng phát hành và nói rõ dashboard là sản phẩm một lần hay quy trình làm mới định kỳ. Trình bày như dashboard 'live' trong khi chỉ chạy một lần ở máy cục bộ là thực hành yếu. (Deck 22, slide 11)"
+ },
+ {
+  "id": 292,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "Which practices support version clarity and handoff quality? (Choose 2)",
+  "options": [
+   "Treat the latest file as \"the truth\" without version clarity",
+   "Send several slightly different files with no explanation",
+   "Distinguish draft, review, and final versions clearly",
+   "Use consistent names, version notes, and README or summary text"
+  ],
+  "correctAnswer": [
+   2,
+   3
+  ],
+  "explanation": "Phân biệt rõ bản nháp, bản review, bản cuối; dùng tên nhất quán, ghi chú phiên bản, README. Gửi nhiều file gần giống nhau không giải thích hay coi file mới nhất là sự thật là lỗi. (Deck 22, slides 7, 14)"
+ },
+ {
+  "id": 293,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "In the release mini case, what must be documented clearly before sharing? (Choose 3)",
+  "options": [
+   "Intended audience",
+   "Owner / maintainer",
+   "The number of pages",
+   "Refresh expectation",
+   "The colour palette"
+  ],
+  "correctAnswer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Cần ghi rõ: đối tượng dự kiến, kỳ vọng refresh, người phụ trách/duy trì, các giả định chính. (Deck 22, slide 18)"
+ },
+ {
+  "id": 294,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "Which questions should good dashboard documentation help answer? (Choose 2)",
+  "options": [
+   "What does this KPI mean?",
+   "What should the viewer be careful about?",
+   "Which font family is used?",
+   "How many hours did it take to build?"
+  ],
+  "correctAnswer": [
+   0,
+   1
+  ],
+  "explanation": "Tài liệu tốt giúp trả lời: KPI này nghĩa là gì, trang này dùng dữ liệu nào, người xem cần lưu ý điều gì. (Deck 22, slide 12)"
+ },
+ {
+  "id": 295,
+  "topic": "Publish and Governance",
+  "difficulty": "Medium",
+  "question": "In the release mini case, why should the dashboard not be approved yet? (Choose 3)",
+  "options": [
+   "Sensitive detail is still exposed",
+   "The UX has not been improved",
+   "Refresh after publish is uncertain",
+   "The README is weak about audience and ownership",
+   "The KPIs have not been validated"
+  ],
+  "correctAnswer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Chưa duyệt vì: còn lộ chi tiết nhạy cảm, refresh sau khi publish chưa chắc chắn, README yếu (không nêu đối tượng và người phụ trách). Tình huống nói KPI đã được kiểm chứng và UX đã cải thiện. (Deck 22, slides 17, 18)"
+ },
+ {
+  "id": 296,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "Which statements about dashboard ownership match the lecture? (Choose 2)",
+  "options": [
+   "A published dashboard should have a clear owner responsible for fixes, updates, and metric clarification",
+   "Classroom projects do not benefit from naming any owner",
+   "A dashboard with no owner is difficult to correct, explain, or trust",
+   "Ownership has no effect on trust"
+  ],
+  "correctAnswer": [
+   0,
+   2
+  ],
+  "explanation": "Dashboard đã publish cần có người/nhóm chịu trách nhiệm sửa, cập nhật, làm rõ metric; không có chủ thì khó sửa, giải thích, tin tưởng. Ngay cả dự án trên lớp cũng nên nêu tên người phụ trách. (Deck 22, slide 10)"
+ },
+ {
+  "id": 297,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "According to the key distinction, what does \"publish-ready\" mean?",
+  "options": [
+   "It can be shared responsibly and understood safely",
+   "It runs without errors on the author's own laptop",
+   "It has the largest possible number of report pages",
+   "It uses many interactive buttons and bookmarks"
+  ],
+  "correctAnswer": 0,
+  "explanation": "'Technically working' nghĩa là dashboard chạy được; 'publish-ready' nghĩa là có thể chia sẻ có trách nhiệm và được hiểu một cách an toàn. (Deck 22, slide 18)"
+ },
+ {
+  "id": 298,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "Which statement does the lecture call a weak assumption about access?",
+  "options": [
+   "Access decisions should match both usefulness and risk",
+   "Different audiences may require different levels of detail",
+   "Publishing starts with deciding who the report is for",
+   "If the report is technically shareable, then anyone can safely use it"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Giả định yếu: nếu báo cáo chia sẻ được về mặt kỹ thuật thì ai cũng dùng an toàn. Quyết định truy cập phải cân bằng giữa hữu ích và rủi ro. (Deck 22, slide 9)"
+ },
+ {
+  "id": 299,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "In the release mini case, what should be fixed first?",
+  "options": [
+   "Change the colour theme of every page",
+   "Protect detailed data exposure",
+   "Add more report pages for each region",
+   "Rename the report file to show the date"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sửa trước: bảo vệ phần dữ liệu chi tiết đang bị lộ, sau đó làm rõ người phụ trách và điều kiện phát hành. (Deck 22, slide 18)"
+ },
+ {
+  "id": 300,
+  "topic": "Publish and Governance",
+  "difficulty": "Easy",
+  "question": "According to the lecture, which is a weak sign for dashboard documentation?",
+  "options": [
+   "The dashboard includes README notes about its measures",
+   "Each KPI on the dashboard has a clear written definition",
+   "The dashboard only makes sense when the author explains it live",
+   "The dashboard names an owner responsible for updates"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Dấu hiệu yếu: dashboard chỉ có nghĩa khi tác giả giải thích trực tiếp. Tài liệu tốt biến dashboard từ một file thành sản phẩm có thể rà soát. (Deck 22, slide 12)"
+ }
+]

@@ -12,10 +12,12 @@ export function shuffle(items, random = Math.random) {
 }
 
 export function createSession(subjectId, mode, count, allQuestionIds, answeredIds = []) {
-  if (!['count', 'all'].includes(mode) || !allQuestionIds.length) throw new Error('Không có câu hỏi hợp lệ.');
+  if (!['count', 'all', 'parts'].includes(mode) || !allQuestionIds.length) throw new Error('Không có câu hỏi hợp lệ.');
   if (mode === 'count' && (!Number.isInteger(count) || count < 1 || count > allQuestionIds.length)) throw new Error(`Chọn từ 1 đến ${allQuestionIds.length} câu hỏi.`);
   let questionIds;
-  if (mode === 'all') {
+  if (mode === 'parts') {
+    questionIds = [...allQuestionIds];
+  } else if (mode === 'all') {
     // Học tất cả luôn lấy toàn bộ ngân hàng, kể cả câu đã trả lời.
     questionIds = shuffle(allQuestionIds);
   } else {

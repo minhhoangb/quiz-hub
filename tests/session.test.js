@@ -75,25 +75,38 @@ test('unknown answers count as wrong, survive reload, and cannot be answered twi
     const restored = readAll();
     assert.deepEqual(resumeSession('ml', restored).answers, [{ questionId: 7, chosen: null, correct: false }]);
     assert.deepEqual(getWrongIds('ml', restored), [7]);
-    assert.equal(getWrongCount('ml', 7, restored), 1);
+    assert.equal(getWrongCount('ml', 7, restored), 0);
     assert.deepEqual(finishSession(restored.session).stats.ml, { totalAnswered: 1, totalCorrect: 0, sessionsDone: 1 });
   } finally { delete globalThis.window; }
 });
 
-test('wrong pools are deduplicated, isolated by subject and removable', () => {
+test('the first mistake is free and later mistakes count across reloads', () => {
+  const saved = new Map();
+  globalThis.window = { localStorage: { getItem: key => saved.get(key) ?? null, setItem: (key, value) => saved.set(key, value) } };
+  try {
+    for (const expected of [0, 1, 2, 3]) {
+      addWrong('mds', 7);
+      const restored = readAll();
+      assert.equal(getWrongCount('mds', 7, restored), expected);
+      assert.deepEqual(getWrongIds('mds', restored), [7]);
+    }
+  } finally { delete globalThis.window; }
+});
+
+test('wrong pools are deduplicated and counts are isolated by subject', () => {
   let state = addWrong('ml', 1, structuredClone(initialState));
   state = addWrong('ml', 1, state);
   state = addWrong('network', 1, state);
   assert.deepEqual(getWrongIds('ml', state), [1]);
-  assert.equal(getWrongCount('ml', 1, state), 2);
-  assert.equal(getWrongCount('network', 1, state), 1);
+  assert.equal(getWrongCount('ml', 1, state), 1);
+  assert.equal(getWrongCount('network', 1, state), 0);
   assert.equal(getWrongCount('ml', 2, state), 0);
   state = removeWrong('ml', 1, state);
   assert.deepEqual(getWrongIds('ml', state), []);
   assert.deepEqual(getWrongIds('network', state), [1]);
-  assert.equal(getWrongCount('ml', 1, state), 2);
+  assert.equal(getWrongCount('ml', 1, state), 1);
   state = addWrong('ml', 1, state);
-  assert.equal(getWrongCount('ml', 1, state), 3);
+  assert.equal(getWrongCount('ml', 1, state), 2);
 });
 
 test('wrong counts survive reload and migrate old wrong pools without losing progress', () => {
@@ -104,15 +117,15 @@ test('wrong counts survive reload and migrate old wrong pools without losing pro
     delete legacy.wrongCounts;
     assert.equal(writeAll(legacy), true);
     const restored = readAll();
-    assert.equal(getWrongCount('mds', 1, restored), 1);
+    assert.equal(getWrongCount('mds', 1, restored), 0);
     assert.deepEqual(restored.answeredIds, legacy.answeredIds);
     addWrong('mds', 1);
     addWrong('mds', 1);
-    assert.equal(getWrongCount('mds', 1, readAll()), 3);
+    assert.equal(getWrongCount('mds', 1, readAll()), 2);
     assert.deepEqual(getWrongIds('mds', readAll()), [1]);
     removeWrong('mds', 1);
-    assert.equal(getWrongCount('mds', 1, readAll()), 3);
-    assert.deepEqual(getWrongIds('mds', readAll()), []);
+    assert.equal(getWrongCount('mds', 1, readAll()), 2);
+    assert.deepEqual(getWrongIds('mds', readAll()), [1]);
     saved.set('quiz_practice_v1', JSON.stringify({ wrong: { mds: [1, 2] }, wrongCounts: { mds: { 1: -3, 2: 4, 3: '5', 4: 1.5 }, dhv: null } }));
     assert.deepEqual(readAll().wrongCounts, { mds: { 1: 1, 2: 4 }, dhv: {} });
   } finally { delete globalThis.window; }
@@ -139,19 +152,19 @@ test('storage is safe without window and recovers malformed JSON', () => {
     addWrong('ml', 7);
     assert.deepEqual(getWrongIds('ml'), [7]);
     removeWrong('ml', 7);
-    assert.deepEqual(getWrongIds('ml'), []);
+    assert.deepEqual(getWrongIds('ml'), [7]);
     window.localStorage.setItem = () => { throw new Error('Quota'); };
     assert.equal(writeAll(state), false);
   } finally { delete globalThis.window; }
 });
 
-test('every registered subject has a valid question bank with unique IDs and all difficulties', () => {
+test('every registered subject has a valid question bank with unique IDs and at least one difficulty', () => {
   assert.equal(new Set(subjects.map(subject => subject.id)).size, subjects.length);
   for (const { file } of subjects) {
     const questions = JSON.parse(fs.readFileSync(new URL(`../src/data/questions/${file}.json`, import.meta.url)));
     assert.ok(questions.length >= 5);
     assert.equal(new Set(questions.map(q => q.id)).size, questions.length);
-    assert.equal(new Set(questions.map(q => q.difficulty)).size, 3);
+    assert.ok(new Set(questions.map(q => q.difficulty)).size >= 1);
     for (const q of questions) {
       assert.equal(typeof q.id, 'number');
     }

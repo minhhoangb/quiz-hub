@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Bước đầu tiên trong quy trình End-to-End Data Pipeline thường là gì?",
+    "options": [
+      "Thu thập dữ liệu (Data Acquisition)",
+      "Kiểm định giả thuyết",
+      "Xây dựng mô hình học máy",
+      "Trực quan hóa dữ liệu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pipeline bắt đầu bằng Data Acquisition (thu thập dữ liệu), sau đó mới làm sạch, phân tích, trực quan hóa và mô hình hóa."
+  },
+  {
+    "id": 2,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Định dạng nào sau đây thường được dùng để trao đổi dữ liệu giữa các ứng dụng web nhờ cấu trúc hướng đối tượng nhẹ?",
+    "options": [
+      "TXT",
+      "CSV",
+      "PDF",
+      "JSON"
+    ],
+    "correctAnswer": 3,
+    "explanation": "JSON có cấu trúc key–value nhẹ, gần với object nên là định dạng chuẩn để trao đổi dữ liệu giữa các ứng dụng web."
+  },
+  {
+    "id": 3,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Trong thư viện Pandas, hàm nào được dùng để đọc dữ liệu từ tệp Excel?",
+    "options": [
+      "pd.read_csv()",
+      "pd.read_json()",
+      "pd.read_excel()",
+      "pd.read_sql()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "pd.read_excel() đọc tệp .xlsx/.xls; read_csv đọc CSV, read_sql đọc từ database, read_json đọc JSON."
+  },
+  {
+    "id": 4,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Để kết nối và tải dữ liệu từ SQL Server vào Python, thành phần nào sau đây là cần thiết nhất?",
+    "options": [
+      "Một trình duyệt web",
+      "File Excel trung gian",
+      "Thư viện Matplotlib",
+      "Đối tượng kết nối (Connection object/driver)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Muốn đọc SQL Server từ Python cần connection object/driver (ví dụ pyodbc, SQLAlchemy engine) để mở kết nối và chạy truy vấn."
+  },
+  {
+    "id": 5,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Khái niệm \"Data Quality\" (Chất lượng dữ liệu) bao gồm các tiêu chí nào?",
+    "options": [
+      "Số lượng cột, số lượng hàng, tên tệp",
+      "Loại máy tính sử dụng để xử lý",
+      "Dung lượng tệp, màu sắc biểu đồ, tốc độ CPU",
+      "Độ chính xác, tính nhất quán, tính đầy đủ"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Data Quality gồm các chiều như accuracy, consistency, completeness (và validity, uniqueness, timeliness), không liên quan đến dung lượng tệp hay phần cứng."
+  },
+  {
+    "id": 6,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "\"Tỷ lệ các giá trị không bị khuyết trong một cột\" phản ánh tiêu chí nào của Data Quality?",
+    "options": [
+      "Timeliness (Tính kịp thời)",
+      "Completeness (Tính đầy đủ)",
+      "Accuracy (Độ chính xác)",
+      "Consistency (Tính nhất quán)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Completeness đo mức độ đầy đủ: tỷ lệ giá trị không bị thiếu trong cột."
+  },
+  {
+    "id": 7,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Mục đích chính của việc xuất dữ liệu kết quả từ Python ra tệp CSV sau khi xử lý là gì?",
+    "options": [
+      "Để tăng dung lượng lưu trữ của ổ cứng",
+      "Để xóa dữ liệu gốc",
+      "Để chạy code nhanh hơn",
+      "Để làm tệp nguồn cho các bước phân tích tiếp theo hoặc Power BI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Xuất CSV sau khi xử lý để có dữ liệu sạch làm nguồn cho bước phân tích tiếp theo hoặc nạp vào Power BI."
+  },
+  {
+    "id": 8,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Quy trình ETL là viết tắt của cụm từ nào?",
+    "options": [
+      "Entry, Transform, Look",
+      "Every, Thing, Learn",
+      "Extract, Transform, Load",
+      "End, Time, Line"
+    ],
+    "correctAnswer": 2,
+    "explanation": "ETL = Extract (trích xuất), Transform (biến đổi), Load (nạp)."
+  },
+  {
+    "id": 9,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Trong một Data Pipeline chuyên nghiệp, việc làm sạch dữ liệu (Cleaning) nên diễn ra khi nào?",
+    "options": [
+      "Trước khi thực hiện phân tích và mô hình hóa",
+      "Khi người dùng yêu cầu",
+      "Sau khi mô hình học máy đã chạy xong",
+      "Sau khi đã vẽ xong báo cáo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Làm sạch phải làm trước phân tích và mô hình hóa, nếu không kết quả phía sau sẽ sai theo dữ liệu bẩn."
+  },
+  {
+    "id": 10,
+    "topic": "Data Pipeline & Acquisition",
+    "difficulty": "Easy",
+    "question": "Phương thức nào trong Pandas trả về kích thước (số hàng, số cột) của DataFrame?",
+    "options": [
+      ".length",
+      ".count()",
+      ".shape",
+      ".size"
+    ],
+    "correctAnswer": 2,
+    "explanation": ".shape trả về tuple (số hàng, số cột); .size là tổng số ô, .count() đếm giá trị không thiếu theo cột."
+  },
+  {
+    "id": 11,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Phương thức nào của Pandas dùng để kiểm tra số lượng giá trị bị thiếu trong từng cột?",
+    "options": [
+      ".info()",
+      ".head()",
+      ".describe()",
+      ".isnull().sum()"
+    ],
+    "correctAnswer": 3,
+    "explanation": ".isnull().sum() đếm số giá trị thiếu trong từng cột; .info() chỉ cho số non-null, .describe() là thống kê mô tả."
+  },
+  {
+    "id": 12,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Nếu một cột dữ liệu có nhiều giá trị ngoại lai (outliers), bạn nên dùng đại lượng nào để điền vào giá trị khuyết?",
+    "options": [
+      "Mean (Trung bình)",
+      "Median (Trung vị)",
+      "Số 0",
+      "Giá trị lớn nhất"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Median ít bị ảnh hưởng bởi outlier nên phù hợp để điền giá trị thiếu khi cột có nhiều ngoại lai; mean bị kéo lệch."
+  },
+  {
+    "id": 13,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Kỹ thuật \"Normalization\" (Chuẩn hóa Min-Max) đưa dữ liệu về khoảng nào?",
+    "options": [
+      "[-1, 1]",
+      "[0, 100]",
+      "[0, 1]",
+      "Theo phân phối chuẩn N(0, 1)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Min-Max Normalization: (x − min) / (max − min), đưa dữ liệu về khoảng [0, 1]."
+  },
+  {
+    "id": 14,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Một cột có các giá trị \"Thấp\", \"Trung bình\", \"Cao\" nên được mã hóa bằng cách nào để giữ được ý nghĩa thứ tự?",
+    "options": [
+      "One-Hot Encoding",
+      "Xóa cột đó đi",
+      "Ordinal Encoding",
+      "Z-score Scaling"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ordinal Encoding gán số theo thứ tự (Thấp < Trung bình < Cao) nên giữ được ý nghĩa thứ bậc; One-Hot làm mất thứ tự."
+  },
+  {
+    "id": 15,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Phương thức .dropna() trong Pandas mặc định sẽ thực hiện việc gì?",
+    "options": [
+      "Xóa các hàng có chứa ít nhất một giá trị NaN",
+      "Xóa các cột chứa giá trị NaN",
+      "Báo lỗi nếu thấy ô trống",
+      "Điền giá trị 0 vào ô trống"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mặc định dropna() dùng axis=0, how=\"any\": xóa mọi hàng có ít nhất một NaN."
+  },
+  {
+    "id": 16,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "One-Hot Encoding tạo ra điều gì từ một cột phân loại có n giá trị khác nhau?",
+    "options": [
+      "n hàng mới cho mỗi bản ghi",
+      "Một cột duy nhất chứa các số từ 1 đến n",
+      "Một giá trị trung bình duy nhất",
+      "n cột mới chứa các giá trị nhị phân 0 và 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "One-Hot tạo n cột nhị phân (0/1), mỗi cột ứng với một giá trị của biến phân loại."
+  },
+  {
+    "id": 17,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Để chuyển đổi kiểu dữ liệu của một cột trong Pandas sang kiểu số, ta dùng:",
+    "options": [
+      ".drop()",
+      ".rename()",
+      ".to_string()",
+      ".astype()"
+    ],
+    "correctAnswer": 3,
+    "explanation": ".astype() đổi kiểu dữ liệu của cột, ví dụ .astype(float) hoặc .astype(int)."
+  },
+  {
+    "id": 18,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Trong Power Query, chức năng \"Unpivot\" giúp biến đổi dữ liệu từ dạng nào sang dạng nào?",
+    "options": [
+      "Dạng dọc sang dạng ngang",
+      "CSV sang Excel",
+      "Xóa dữ liệu trùng lặp",
+      "Dạng ngang (nhiều cột) sang dạng dọc (nhiều hàng)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Unpivot xoay nhiều cột thành các hàng (dạng ngang/wide sang dạng dọc/long), hợp với mô hình dữ liệu Power BI."
+  },
+  {
+    "id": 19,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Z-score Standardization biến đổi dữ liệu sao cho:",
+    "options": [
+      "Giá trị nhỏ nhất là 0",
+      "Mean = 1, Standard Deviation = 0",
+      "Dữ liệu không còn số âm",
+      "Mean = 0, Standard Deviation = 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Z-score: (x − mean) / std, sau khi biến đổi dữ liệu có mean = 0 và độ lệch chuẩn = 1."
+  },
+  {
+    "id": 20,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Phương thức nào của Pandas giúp loại bỏ các dòng bị trùng lặp hoàn toàn?",
+    "options": [
+      ".unique()",
+      ".drop()",
+      ".drop_duplicates()",
+      ".nunique()"
+    ],
+    "correctAnswer": 2,
+    "explanation": ".drop_duplicates() bỏ các dòng trùng lặp hoàn toàn; .unique()/.nunique() chỉ liệt kê hoặc đếm giá trị khác nhau."
+  },
+  {
+    "id": 21,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Phép toán df['Cột A'].fillna(df['Cột A'].mode()[0]) dùng để làm gì?",
+    "options": [
+      "Điền giá trị xuất hiện nhiều nhất (yếu vị) vào ô trống",
+      "Xóa các ô trống",
+      "Điền giá trị 0 vào ô trống",
+      "Điền giá trị trung bình vào ô trống"
+    ],
+    "correctAnswer": 0,
+    "explanation": ".mode()[0] lấy giá trị xuất hiện nhiều nhất (yếu vị), fillna dùng nó để điền ô trống; hay dùng cho biến phân loại."
+  },
+  {
+    "id": 22,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Thao tác gom nhóm dữ liệu trong Pandas tương đương với \"Group By\" trong SQL là:",
+    "options": [
+      ".aggregate()",
+      ".sort_values()",
+      ".groupby()",
+      ".pivot_table()"
+    ],
+    "correctAnswer": 2,
+    "explanation": ".groupby() tương đương GROUP BY trong SQL, thường đi kèm hàm tổng hợp như sum, mean, count."
+  },
+  {
+    "id": 23,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Kiểu dữ liệu object trong Pandas thường đại diện cho loại dữ liệu nào?",
+    "options": [
+      "Số thực",
+      "Chuỗi văn bản (String)",
+      "Boolean",
+      "Số nguyên"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kiểu object trong Pandas thường là chuỗi văn bản (string) hoặc dữ liệu hỗn hợp."
+  },
+  {
+    "id": 24,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Lợi ích chính của việc sử dụng Power Query thay vì xử lý thủ công trong Excel là gì?",
+    "options": [
+      "Làm tệp Excel nặng hơn",
+      "Tự động lặp lại các bước xử lý (Reproducibility)",
+      "Giấu dữ liệu khỏi người khác",
+      "Chỉ dùng được với SQL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Power Query ghi lại các bước biến đổi nên khi dữ liệu mới về chỉ cần Refresh là lặp lại được (reproducibility)."
+  },
+  {
+    "id": 25,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Trong Power Query, \"M language\" là gì?",
+    "options": [
+      "Ngôn ngữ máy học",
+      "Một loại virus máy tính",
+      "Ngôn ngữ dùng để vẽ biểu đồ",
+      "Ngôn ngữ kịch bản đứng sau các bước biến đổi dữ liệu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "M language là ngôn ngữ kịch bản Power Query sinh ra phía sau mỗi bước biến đổi (xem trong Advanced Editor)."
+  },
+  {
+    "id": 26,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Để gộp hai DataFrame theo một cột chung (như ID), ta dùng hàm nào?",
+    "options": [
+      "pd.join_simple()",
+      "pd.concat()",
+      "pd.append()",
+      "pd.merge()"
+    ],
+    "correctAnswer": 3,
+    "explanation": "pd.merge() nối hai DataFrame theo cột khóa chung (giống JOIN); pd.concat() chỉ ghép nối tiếp theo hàng hoặc cột."
+  },
+  {
+    "id": 27,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "\"Data Wrangling\" chiếm khoảng bao nhiêu phần trăm thời gian trong một dự án phân tích dữ liệu thông thường?",
+    "options": [
+      "10%",
+      "30%",
+      "50% - 80%",
+      "95%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Data Wrangling thường chiếm khoảng 50%–80% thời gian của một dự án phân tích dữ liệu."
+  },
+  {
+    "id": 28,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Khi dữ liệu bị lệch (skewed), việc chuẩn hóa giúp ích gì?",
+    "options": [
+      "Làm tăng số lượng quan sát",
+      "Làm dữ liệu hết lệch hoàn toàn",
+      "Giúp các thuật toán học máy hoạt động ổn định và hội tụ nhanh hơn",
+      "Xóa bỏ các giá trị âm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đưa các biến về cùng thang đo giúp thuật toán học máy (nhất là dựa trên khoảng cách hoặc gradient) ổn định và hội tụ nhanh hơn; scaling không xóa được độ lệch."
+  },
+  {
+    "id": 29,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Phép pd.get_dummies() thường được áp dụng cho:",
+    "options": [
+      "Biến định danh duy nhất (ID)",
+      "Biến danh mục (Categorical variables)",
+      "Biến thời gian",
+      "Biến mục tiêu liên tục"
+    ],
+    "correctAnswer": 1,
+    "explanation": "pd.get_dummies() thực hiện One-Hot Encoding cho biến danh mục (categorical)."
+  },
+  {
+    "id": 30,
+    "topic": "Data Wrangling",
+    "difficulty": "Easy",
+    "question": "Thao tác \"Binning\" (Chia thùng) dữ liệu số là để:",
+    "options": [
+      "Tính tổng dữ liệu",
+      "Biến biến liên tục thành biến phân loại theo khoảng",
+      "Xóa bớt dữ liệu",
+      "Tăng độ chính xác của số thập phân"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Binning chia biến liên tục thành các khoảng, biến nó thành biến phân loại (ví dụ nhóm tuổi)."
+  },
+  {
+    "id": 31,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Mục tiêu chính của EDA là gì?",
+    "options": [
+      "Chèn dữ liệu vào cơ sở dữ liệu",
+      "Viết báo cáo gửi khách hàng",
+      "Xây dựng mô hình dự báo chính xác nhất",
+      "Hiểu cấu trúc, đặc điểm và tìm ra các mẫu ẩn trong dữ liệu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "EDA nhằm hiểu cấu trúc, đặc điểm, phân phối và phát hiện mẫu ẩn, bất thường trong dữ liệu trước khi mô hình hóa."
+  },
+  {
+    "id": 32,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Hệ số tương quan Pearson nằm trong khoảng nào?",
+    "options": [
+      "[-1, 1]",
+      "[0, 1]",
+      "[0, 100]",
+      "[-∞, +∞]"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hệ số Pearson r nằm trong [−1, 1]: −1 nghịch hoàn hảo, 0 không tương quan tuyến tính, 1 thuận hoàn hảo."
+  },
+  {
+    "id": 33,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Nếu hệ số tương quan giữa hai biến là -0.9, điều đó nghĩa là:",
+    "options": [
+      "Hai biến có quan hệ thuận mạnh",
+      "Hai biến không có quan hệ",
+      "Hai biến có quan hệ nghịch mạnh",
+      "Hai biến bằng nhau"
+    ],
+    "correctAnswer": 2,
+    "explanation": "r = −0.9 gần −1 nên hai biến có quan hệ tuyến tính nghịch mạnh: biến này tăng thì biến kia giảm."
+  },
+  {
+    "id": 34,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Biểu đồ nào tốt nhất để quan sát mối quan hệ giữa hai biến định lượng?",
+    "options": [
+      "Scatter plot (Biểu đồ phân tán)",
+      "Bar chart",
+      "Histogram",
+      "Pie chart"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Scatter plot đặt hai biến định lượng lên hai trục nên thấy rõ chiều và độ mạnh của quan hệ."
+  },
+  {
+    "id": 35,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Kiểm định ANOVA được dùng để:",
+    "options": [
+      "So sánh trung bình của 2 nhóm",
+      "Đếm số lượng giá trị thiếu",
+      "So sánh trung bình của từ 3 nhóm trở lên",
+      "Kiểm tra tương quan giữa 2 biến số"
+    ],
+    "correctAnswer": 2,
+    "explanation": "ANOVA so sánh trung bình của từ 3 nhóm trở lên; so sánh 2 nhóm thì dùng t-test."
+  },
+  {
+    "id": 36,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Để kiểm tra sự phụ thuộc giữa hai biến phân loại, ta dùng kiểm định nào?",
+    "options": [
+      "T-test",
+      "Chi-square test (Chi-bình phương)",
+      "ANOVA",
+      "Pearson Correlation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chi-square test kiểm tra sự độc lập/phụ thuộc giữa hai biến phân loại (bảng chéo)."
+  },
+  {
+    "id": 37,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Giá trị p-value nhỏ hơn 0.05 thường có nghĩa là:",
+    "options": [
+      "Kết quả không có ý nghĩa thống kê",
+      "Dữ liệu bị sai",
+      "Kết quả có ý nghĩa thống kê (Bác bỏ giả thuyết H₀)",
+      "Cần thêm dữ liệu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "p-value < 0.05 (mức α thông dụng) thì kết quả có ý nghĩa thống kê, bác bỏ H₀."
+  },
+  {
+    "id": 38,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "\"Kurtosis\" (Độ nhọn) trong thống kê mô tả điều gì?",
+    "options": [
+      "Độ tập trung của dữ liệu tại phần đuôi và đỉnh của phân phối",
+      "Giá trị trung bình của dữ liệu",
+      "Khoảng cách giữa Max và Min",
+      "Độ lệch của phân phối về bên trái hay phải"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kurtosis mô tả độ nhọn: mức tập trung dữ liệu ở đỉnh và độ dày của phần đuôi; độ lệch trái/phải là skewness."
+  },
+  {
+    "id": 39,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "\"Skewness\" (Độ lệch) dương có nghĩa là:",
+    "options": [
+      "Phân phối cân đối hoàn hảo",
+      "Dữ liệu toàn số dương",
+      "Đuôi của phân phối kéo dài về phía bên trái",
+      "Đuôi của phân phối kéo dài về phía bên phải"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Skewness dương (lệch phải): đuôi dài về phía bên phải, thường mean > median."
+  },
+  {
+    "id": 40,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Biểu đồ Boxplot giúp xác định nhanh yếu tố nào?",
+    "options": [
+      "Xu hướng theo thời gian",
+      "Trung vị, các tứ phân vị và giá trị ngoại lai",
+      "Tần suất xuất hiện của văn bản",
+      "Mối quan hệ nhân quả"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Boxplot thể hiện median, Q1, Q3 (hộp), whiskers và các điểm ngoại lai."
+  },
+  {
+    "id": 41,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Trong EDA, \"Correlation is not Causation\" nghĩa là gì?",
+    "options": [
+      "Tương quan và nhân quả là một",
+      "Hai biến tương quan với nhau thì chắc chắn biến này gây ra biến kia",
+      "Không nên tính tương quan",
+      "Hai biến tương quan với nhau chưa chắc đã có quan hệ nhân quả"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tương quan chỉ cho biết hai biến cùng biến động, chưa chứng minh biến này gây ra biến kia (có thể do biến ẩn)."
+  },
+  {
+    "id": 42,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Ma trận tương quan (Correlation Matrix) thường được trực quan hóa bằng:",
+    "options": [
+      "Line chart",
+      "Heatmap",
+      "Pie chart",
+      "Boxplot"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Heatmap tô màu theo giá trị hệ số nên đọc ma trận tương quan rất nhanh."
+  },
+  {
+    "id": 43,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Sai số loại I (Type I Error) xảy ra khi:",
+    "options": [
+      "Dữ liệu bị mất",
+      "Bác bỏ một giả thuyết H₀ trong khi nó đúng",
+      "Chấp nhận một giả thuyết H₀ trong khi nó sai",
+      "Tính toán sai p-value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sai số loại I (false positive): bác bỏ H₀ trong khi H₀ đúng. Chấp nhận H₀ khi nó sai là sai số loại II."
+  },
+  {
+    "id": 44,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Giả thuyết vô hiệu (H₀) thường phát biểu rằng:",
+    "options": [
+      "Mô hình dự báo rất tốt",
+      "Không có sự khác biệt hoặc không có mối quan hệ giữa các biến",
+      "Dữ liệu không tuân theo phân phối chuẩn",
+      "Có sự khác biệt lớn giữa các nhóm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "H₀ (null hypothesis) phát biểu không có khác biệt hoặc không có mối quan hệ; giả thuyết đối H₁ mới nói có khác biệt."
+  },
+  {
+    "id": 45,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Đại lượng nào đo lường độ biến thiên của dữ liệu?",
+    "options": [
+      "Standard Deviation (Độ lệch chuẩn)",
+      "Median",
+      "Mode",
+      "Mean"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Standard deviation đo độ phân tán (biến thiên) quanh mean; mean, median, mode là đại lượng xu hướng trung tâm."
+  },
+  {
+    "id": 46,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "\"Outlier\" (Giá trị ngoại lai) là:",
+    "options": [
+      "Giá trị khác biệt đáng kể so với phần còn lại của dữ liệu",
+      "Giá trị xuất hiện nhiều nhất",
+      "Giá trị trung bình của tập dữ liệu",
+      "Giá trị bị thiếu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Outlier là giá trị khác biệt đáng kể so với phần lớn dữ liệu, thường nằm ngoài Q1 − 1.5·IQR hoặc Q3 + 1.5·IQR."
+  },
+  {
+    "id": 47,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "IQR (Interquartile Range) được tính bằng:",
+    "options": [
+      "Mean - Median",
+      "Max - Min",
+      "Q3 - Q1",
+      "Q2 - Q1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IQR = Q3 − Q1, độ rộng của 50% dữ liệu ở giữa; Max − Min là range."
+  },
+  {
+    "id": 48,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Phân phối chuẩn (Normal Distribution) có hình dạng như thế nào?",
+    "options": [
+      "Hình tròn",
+      "Hình chữ L",
+      "Hình cái chuông đối xứng",
+      "Hình đường thẳng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phân phối chuẩn có hình chuông đối xứng quanh mean (mean = median = mode)."
+  },
+  {
+    "id": 49,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Phương thức .describe() trong Pandas mặc định tính toán cho loại dữ liệu nào?",
+    "options": [
+      "Dữ liệu số",
+      "Dữ liệu thời gian",
+      "Dữ liệu chuỗi",
+      "Toàn bộ DataFrame"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mặc định .describe() chỉ tính cho cột số (count, mean, std, min, quartiles, max); muốn gồm cột chữ dùng include=\"all\"."
+  },
+  {
+    "id": 50,
+    "topic": "EDA & Statistics",
+    "difficulty": "Easy",
+    "question": "Mục đích của việc kiểm tra tính đa cộng tuyến (Multicollinearity) là để:",
+    "options": [
+      "Tìm các biến độc lập có tương quan quá mạnh với nhau",
+      "Vẽ biểu đồ đẹp hơn",
+      "Tăng số lượng biến",
+      "Tìm biến mục tiêu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kiểm tra multicollinearity để tìm các biến độc lập tương quan quá mạnh với nhau, vì chúng làm hệ số hồi quy kém ổn định (đo bằng VIF hoặc ma trận tương quan)."
+  },
+  {
+    "id": 51,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Thư viện Python nào chuyên dùng để vẽ biểu đồ thống kê với cú pháp ngắn gọn và giao diện đẹp?",
+    "options": [
+      "NumPy",
+      "Scipy",
+      "Seaborn",
+      "Matplotlib"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Seaborn xây trên Matplotlib, chuyên biểu đồ thống kê với cú pháp ngắn và giao diện đẹp sẵn."
+  },
+  {
+    "id": 52,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Để tạo bản đồ tương tác trong Python, thư viện nào là lựa chọn hàng đầu?",
+    "options": [
+      "Matplotlib",
+      "Pyplot",
+      "TensorFlow",
+      "Folium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Folium (dựa trên Leaflet.js) tạo bản đồ tương tác trong Python."
+  },
+  {
+    "id": 53,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Biểu đồ đường (Line chart) phù hợp nhất cho loại dữ liệu nào?",
+    "options": [
+      "Tỷ lệ phần trăm trên tổng thể",
+      "Phân phối tần suất",
+      "Dữ liệu theo chuỗi thời gian (Time-series)",
+      "So sánh các hạng mục độc lập"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Line chart thể hiện xu hướng theo thời gian (time-series); so sánh hạng mục độc lập dùng bar chart."
+  },
+  {
+    "id": 54,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Nguyên tắc \"Data-to-Ink ratio\" của Edward Tufte khuyên điều gì?",
+    "options": [
+      "Không dùng biểu đồ",
+      "Dùng càng nhiều mực và màu sắc càng tốt",
+      "Chỉ dùng mực đen",
+      "Tối đa hóa lượng mực dùng để hiển thị dữ liệu và giảm thiểu mực cho các chi tiết thừa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Data-to-Ink ratio của Tufte: dành tối đa mực cho dữ liệu, bỏ các chi tiết trang trí thừa (chart junk)."
+  },
+  {
+    "id": 55,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Khi so sánh trên 10 danh mục khác nhau, loại biểu đồ nào dễ đọc hơn biểu đồ tròn (Pie chart)?",
+    "options": [
+      "Donut chart",
+      "Scatter plot",
+      "Bar chart (Biểu đồ cột)",
+      "3D Pie chart"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Với nhiều hơn 10 danh mục, bar chart dễ so sánh độ dài hơn; pie chart nhiều lát khó so góc, 3D pie còn làm méo tỷ lệ."
+  },
+  {
+    "id": 56,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Trong Seaborn, hàm để vẽ biểu đồ phân tán kèm đường hồi quy là:",
+    "options": [
+      "sns.boxplot()",
+      "sns.countplot()",
+      "sns.lineplot()",
+      "sns.regplot()"
+    ],
+    "correctAnswer": 3,
+    "explanation": "sns.regplot() vẽ scatter kèm đường hồi quy (và vùng tin cậy)."
+  },
+  {
+    "id": 57,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Yếu tố nào quan trọng nhất trong \"Data Storytelling\"?",
+    "options": [
+      "Số lượng trang của báo cáo",
+      "Độ phức tạp của thuật toán",
+      "Kích thước tệp dữ liệu",
+      "Sự kết hợp giữa Dữ liệu, Hình ảnh và Lời kể (Narrative)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Data Storytelling = Data + Visuals + Narrative: dữ liệu đúng, hình ảnh rõ, lời kể dẫn đến insight."
+  },
+  {
+    "id": 58,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "\"Choropleth Map\" là loại bản đồ gì?",
+    "options": [
+      "Bản đồ địa hình 3D",
+      "Bản đồ các điểm đánh dấu (Markers)",
+      "Bản đồ chỉ đường",
+      "Bản đồ nhiệt vùng địa lý dựa trên màu sắc"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Choropleth map tô màu từng vùng địa lý theo giá trị (bản đồ nhiệt theo vùng); điểm đánh dấu là point/marker map."
+  },
+  {
+    "id": 59,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Màu sắc trong trực quan hóa dữ liệu nên được dùng để:",
+    "options": [
+      "Làm biểu đồ trông phức tạp hơn",
+      "Che đi các lỗi dữ liệu",
+      "Phân biệt các nhóm hoặc làm nổi bật thông tin quan trọng",
+      "Trang trí cho đẹp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Màu nên dùng có chủ đích: phân biệt nhóm hoặc làm nổi thông tin quan trọng, không phải để trang trí."
+  },
+  {
+    "id": 60,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Khi thiết kế Dashboard cho cấp quản lý cao cấp, yếu tố nào nên được ưu tiên?",
+    "options": [
+      "Sử dụng thật nhiều thuật ngữ kỹ thuật",
+      "Hiển thị mọi chi tiết của từng giao dịch",
+      "Các chỉ số quan trọng (KPIs) rõ ràng và tóm tắt tổng quát",
+      "Nhiều hiệu ứng chuyển động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Dashboard cho lãnh đạo cấp cao ưu tiên KPI rõ ràng và tóm tắt tổng quát, không đưa chi tiết từng giao dịch."
+  },
+  {
+    "id": 61,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Lỗi phổ biến nhất khi dùng biểu đồ cột là:",
+    "options": [
+      "Có quá nhiều hàng dữ liệu",
+      "Đặt tên biểu đồ bằng tiếng Anh",
+      "Trục tung (Y-axis) không bắt đầu từ số 0",
+      "Dùng màu xanh lá cây"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bar chart mã hóa giá trị bằng độ dài, nên trục Y không bắt đầu từ 0 sẽ phóng đại chênh lệch và gây hiểu nhầm."
+  },
+  {
+    "id": 62,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "\"Pre-attentive attributes\" là những thuộc tính giúp người xem:",
+    "options": [
+      "Đọc được mã nguồn tạo biểu đồ",
+      "Dự báo tương lai",
+      "Cảm thấy buồn ngủ",
+      "Hiểu dữ liệu mà không cần suy nghĩ tập trung (như màu sắc, độ dài)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pre-attentive attributes (màu, độ dài, kích thước, vị trí…) được mắt nhận ra gần như tức thì, không cần tập trung suy nghĩ."
+  },
+  {
+    "id": 63,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Trong Folium, để thêm một điểm đánh dấu vào bản đồ, ta dùng:",
+    "options": [
+      "folium.Layer()",
+      "folium.Marker()",
+      "folium.Circle()",
+      "folium.Add()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "folium.Marker() thêm điểm đánh dấu vào bản đồ, sau đó gọi .add_to(map)."
+  },
+  {
+    "id": 64,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Biểu đồ Histogram dùng để quan sát:",
+    "options": [
+      "Mối tương quan",
+      "Vị trí địa lý",
+      "Tỷ lệ phần trăm",
+      "Hình dạng phân phối của một biến định lượng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Histogram chia biến định lượng thành các bin để thấy hình dạng phân phối (lệch, nhọn, nhiều đỉnh)."
+  },
+  {
+    "id": 65,
+    "topic": "Visualization & Storytelling",
+    "difficulty": "Easy",
+    "question": "Một \"Gestalt principle\" thường dùng trong thiết kế biểu đồ là:",
+    "options": [
+      "Complexity (Sự phức tạp)",
+      "Proximity (Sự gần nhau - các nhóm gần nhau được coi là cùng loại)",
+      "Gravity (Trọng lực)",
+      "Velocity (Vận tốc)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Gestalt Proximity: các phần tử đặt gần nhau được cảm nhận là cùng nhóm."
+  },
+  {
+    "id": 66,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "\"Star Schema\" (Lược đồ hình sao) gồm những loại bảng nào?",
+    "options": [
+      "Bảng Header và Bảng Footer",
+      "Bảng Python và Bảng SQL",
+      "Bảng Input và Bảng Output",
+      "Bảng Fact (Thực tế) và Bảng Dimension (Thứ nguyên)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Star Schema gồm bảng Fact ở trung tâm và các bảng Dimension xung quanh."
+  },
+  {
+    "id": 67,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Bảng Fact thường chứa gì?",
+    "options": [
+      "Thông tin mô tả khách hàng",
+      "Tên các chi nhánh",
+      "Các sự kiện đo lường được (như Doanh số, Số lượng) và các khóa ngoại",
+      "Danh mục sản phẩm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bảng Fact chứa các số đo (doanh số, số lượng) cùng khóa ngoại trỏ tới các bảng Dimension; thông tin mô tả nằm ở Dimension."
+  },
+  {
+    "id": 68,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Mối quan hệ phổ biến nhất trong Power BI Data Modeling là:",
+    "options": [
+      "Nhiều - Nhiều (*:*)",
+      "Không có quan hệ",
+      "Một - Nhiều (1:*)",
+      "Một - Một (1:1)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quan hệ One-to-Many (1:*) giữa Dimension (phía 1) và Fact (phía nhiều) là phổ biến nhất trong Star Schema."
+  },
+  {
+    "id": 69,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "DAX là viết tắt của cụm từ nào?",
+    "options": [
+      "Data Analysis Expressions",
+      "Digital Analysis X-ray",
+      "Data Architecture X-factor",
+      "Data Analytics Extension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DAX = Data Analysis Expressions, ngôn ngữ công thức của Power BI cho measure và calculated column."
+  },
+  {
+    "id": 70,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Sự khác biệt giữa Measure và Calculated Column là:",
+    "options": [
+      "Measure làm file nặng hơn Column",
+      "Column tính toán tại thời điểm Refresh, Measure tính toán tại thời điểm người dùng tương tác (Filter context)",
+      "Column chỉ dùng được trong Power Query",
+      "Không có sự khác biệt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Calculated column tính lúc refresh và lưu trong model (theo row context); measure tính lúc truy vấn theo filter context khi người dùng tương tác."
+  },
+  {
+    "id": 71,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Hàm DAX nào dùng để thay đổi ngữ cảnh bộ lọc (Filter context)?",
+    "options": [
+      "MIN()",
+      "CALCULATE()",
+      "AVERAGE()",
+      "SUM()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "CALCULATE() đánh giá biểu thức trong filter context đã được thay đổi bởi các bộ lọc truyền vào."
+  },
+  {
+    "id": 72,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Để tạo một bảng thời gian chuẩn trong Power BI, ta nên:",
+    "options": [
+      "Tạo một \"Date Table\" riêng biệt và liên kết với các bảng Fact",
+      "Không cần bảng ngày",
+      "Dùng cột ngày có sẵn trong bảng Fact",
+      "Nhập tay từng ngày vào Excel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nên tạo Date Table riêng, liên tục, đánh dấu Mark as date table và nối với các bảng Fact để dùng Time Intelligence."
+  },
+  {
+    "id": 73,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Power BI Service dùng để làm gì?",
+    "options": [
+      "Làm sạch dữ liệu với Python",
+      "Chia sẻ và quản lý báo cáo trên môi trường đám mây",
+      "Thiết kế biểu đồ",
+      "Cài đặt hệ điều hành"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Power BI Service (cloud) dùng để publish, chia sẻ, phân quyền, lên lịch refresh và quản lý báo cáo; thiết kế báo cáo làm trên Power BI Desktop."
+  },
+  {
+    "id": 74,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "\"Cardinality\" trong mối quan hệ giữa hai bảng nghĩa là gì?",
+    "options": [
+      "Màu sắc của các bảng",
+      "Bản chất của sự liên kết (1:1, 1:n...)",
+      "Tên của bảng",
+      "Số lượng cột trong bảng"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cardinality là kiểu liên kết giữa hai bảng: 1:1, 1:* (one-to-many) hoặc *:* (many-to-many)."
+  },
+  {
+    "id": 75,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Hàm DAX nào thuộc nhóm \"Time Intelligence\"?",
+    "options": [
+      "FILTER",
+      "SAMEPERIODLASTYEAR",
+      "SUMX",
+      "COUNTROWS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "SAMEPERIODLASTYEAR thuộc nhóm Time Intelligence (so với cùng kỳ năm trước); SUMX là iterator, FILTER và COUNTROWS là hàm bảng/đếm."
+  },
+  {
+    "id": 76,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "\"Filter Context\" trong Power BI được quyết định bởi yếu tố nào?",
+    "options": [
+      "Slicer, Filters pane và các tương tác trên biểu đồ",
+      "Dung lượng RAM máy tính",
+      "Mã nguồn Python",
+      "Tên của tập dữ liệu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Filter context tạo ra bởi slicer, Filters pane, các trường trên visual và cross-filter khi click vào biểu đồ."
+  },
+  {
+    "id": 77,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "\"Row Context\" xảy ra khi nào?",
+    "options": [
+      "Khi tạo Measure",
+      "Khi xuất báo cáo ra PDF",
+      "Khi tạo Calculated Column hoặc dùng các hàm lặp (Iterators) như SUMX",
+      "Khi mở Power BI Service"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Row context xuất hiện khi tính calculated column hoặc trong iterator như SUMX, FILTER (duyệt từng hàng)."
+  },
+  {
+    "id": 78,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Để kết nối Power BI với dữ liệu On-premise (tại chỗ) và cập nhật tự động, cần cài đặt gì?",
+    "options": [
+      "SQL Server Management Studio",
+      "Google Drive",
+      "Python SDK",
+      "Data Gateway"
+    ],
+    "correctAnswer": 3,
+    "explanation": "On-premises Data Gateway là cầu nối giữa Power BI Service và nguồn dữ liệu tại chỗ để scheduled refresh."
+  },
+  {
+    "id": 79,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Chế độ \"DirectQuery\" trong Power BI có đặc điểm gì?",
+    "options": [
+      "Dữ liệu được tải hoàn toàn vào bộ nhớ Power BI",
+      "Chỉ dùng được với file CSV",
+      "Dữ liệu vẫn nằm ở nguồn và chỉ được truy vấn khi cần hiển thị biểu đồ",
+      "Không yêu cầu kết nối mạng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "DirectQuery không import dữ liệu: dữ liệu ở nguồn, mỗi lần visual hiển thị sẽ gửi truy vấn về nguồn."
+  },
+  {
+    "id": 80,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "\"Bi-directional cross-filtering\" (Lọc hai chiều) nên:",
+    "options": [
+      "Dùng để thay thế Star Schema",
+      "Chỉ dùng với bảng Fact",
+      "Dùng cho tất cả các bảng",
+      "Hạn chế sử dụng vì có thể gây ra lỗi mơ hồ (ambiguity) và giảm hiệu suất"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bi-directional filtering có thể gây ambiguity giữa nhiều đường lọc và làm chậm model, nên chỉ dùng khi thật cần."
+  },
+  {
+    "id": 81,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Hàm SUMX khác hàm SUM ở chỗ nào?",
+    "options": [
+      "SUMX là hàm lặp, có thể tính toán trên từng hàng trước khi cộng tổng",
+      "Không khác nhau",
+      "SUMX chỉ dùng cho số nguyên",
+      "SUM chạy nhanh hơn SUMX 100 lần"
+    ],
+    "correctAnswer": 0,
+    "explanation": "SUMX là iterator: tính biểu thức trên từng hàng (ví dụ Qty × Price) rồi mới cộng; SUM chỉ cộng một cột có sẵn."
+  },
+  {
+    "id": 82,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Trong Power BI, \"Tooltip\" là gì?",
+    "options": [
+      "Nút bấm để xóa báo cáo",
+      "Cửa sổ nhỏ hiện ra thông tin chi tiết khi di chuột qua một điểm dữ liệu",
+      "Một loại biểu đồ mới",
+      "Công cụ để sửa lỗi code"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tooltip là ô thông tin nhỏ hiện ra khi rê chuột lên điểm dữ liệu; có thể tùy biến bằng report page tooltip."
+  },
+  {
+    "id": 83,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "\"Drill-through\" trong Power BI giúp người dùng:",
+    "options": [
+      "Tải báo cáo về máy",
+      "Đổi màu biểu đồ",
+      "Đi từ báo cáo tổng quát sang một trang báo cáo chi tiết về một đối tượng cụ thể",
+      "Xóa dữ liệu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Drill-through: từ trang tổng quát, nhấp chuột phải vào một đối tượng để mở trang chi tiết đã được lọc theo đối tượng đó."
+  },
+  {
+    "id": 84,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "Một báo cáo Power BI (.pbix) bao gồm những thành phần nào?",
+    "options": [
+      "Chỉ có code Python",
+      "Dữ liệu, Mô hình dữ liệu và Hình ảnh báo cáo",
+      "Chỉ có hình ảnh",
+      "Chỉ có các tệp CSV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tệp .pbix chứa dữ liệu (đã import), data model (quan hệ, DAX) và các trang báo cáo (visuals)."
+  },
+  {
+    "id": 85,
+    "topic": "Power BI & Semantic Modeling",
+    "difficulty": "Easy",
+    "question": "\"Semantic Model\" (Mô hình ngữ nghĩa) là cách gọi khác của:",
+    "options": [
+      "Bản trình bày PowerPoint",
+      "Một tệp văn bản giải thích ý nghĩa dữ liệu",
+      "Power Query Editor",
+      "Tập dữ liệu đã được thiết lập quan hệ và tính toán trong Power BI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Semantic model (trước gọi là dataset) là tập dữ liệu đã có quan hệ, measure và tính toán, dùng làm nền cho báo cáo."
+  },
+  {
+    "id": 86,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Bài toán hồi quy (Regression) dùng để dự báo loại biến nào?",
+    "options": [
+      "Biến định lượng liên tục (như giá cả, doanh thu)",
+      "Hình ảnh",
+      "Biến danh mục (vâng/không)",
+      "Âm thanh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Regression dự báo biến định lượng liên tục (giá, doanh thu); biến danh mục là bài toán classification."
+  },
+  {
+    "id": 87,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Chỉ số R² (R-squared) trong hồi quy tuyến tính cho biết điều gì?",
+    "options": [
+      "Số lượng quan sát",
+      "Độ lỗi trung bình của mô hình",
+      "Tốc độ chạy của mô hình",
+      "Tỷ lệ phần trăm sự biến thiên của biến phụ thuộc được giải thích bởi các biến độc lập"
+    ],
+    "correctAnswer": 3,
+    "explanation": "R² là tỷ lệ phần biến thiên của biến phụ thuộc được giải thích bởi mô hình; càng gần 1 càng tốt."
+  },
+  {
+    "id": 88,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "\"Overfitting\" (Quá khớp) xảy ra khi:",
+    "options": [
+      "Mô hình quá đơn giản",
+      "Mô hình chạy quá chậm",
+      "Không có đủ dữ liệu",
+      "Mô hình học quá kỹ dữ liệu nhiễu trong tập huấn luyện và dự báo kém trên dữ liệu mới"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Overfitting: mô hình học cả nhiễu của tập train nên train tốt nhưng dự báo kém trên dữ liệu mới; mô hình quá đơn giản là underfitting."
+  },
+  {
+    "id": 89,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Tại sao cần chia dữ liệu thành tập Train (huấn luyện) và tập Test (kiểm thử)?",
+    "options": [
+      "Để máy tính chạy nhanh hơn",
+      "Vì bắt buộc phải làm vậy",
+      "Để đánh giá khả năng dự báo của mô hình trên dữ liệu mà nó chưa từng thấy",
+      "Để tăng kích thước dữ liệu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tập test là dữ liệu mô hình chưa thấy, dùng để ước lượng khả năng tổng quát hóa một cách khách quan."
+  },
+  {
+    "id": 90,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "\"Reproducible Notebook\" (như Jupyter Notebook) giúp gì cho làm việc nhóm?",
+    "options": [
+      "Thay thế cho việc thuyết trình",
+      "Dùng để chat giữa các thành viên",
+      "Tự động viết báo cáo",
+      "Cho phép người khác chạy lại toàn bộ quy trình và thu được kết quả tương tự"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Notebook tái lập được cho phép người khác chạy lại toàn bộ quy trình từ đầu và ra kết quả tương tự."
+  },
+  {
+    "id": 91,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Việc đặt \"Random Seed\" (ví dụ: random_state=42) khi chia tập dữ liệu có tác dụng gì?",
+    "options": [
+      "Đảm bảo kết quả chia dữ liệu luôn giống nhau ở mỗi lần chạy (tính tái lập)",
+      "Xóa các giá trị ngẫu nhiên",
+      "Tăng tốc độ máy tính",
+      "Làm mô hình chính xác hơn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "random_state cố định cách chia ngẫu nhiên nên mỗi lần chạy cho cùng một kết quả (tính tái lập), không làm mô hình chính xác hơn."
+  },
+  {
+    "id": 92,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Trong dự án nhóm, công cụ nào thường dùng để quản lý phiên bản mã nguồn?",
+    "options": [
+      "Facebook",
+      "Microsoft Paint",
+      "Git/GitHub",
+      "Excel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Git/GitHub quản lý phiên bản mã nguồn và hỗ trợ cộng tác nhóm (branch, commit, pull request)."
+  },
+  {
+    "id": 93,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Một báo cáo phân tích dữ liệu chuyên nghiệp nên có cấu trúc:",
+    "options": [
+      "Chỉ có code",
+      "Chỉ có biểu đồ",
+      "Càng dài càng tốt",
+      "Đặt vấn đề, Phương pháp xử lý, Kết quả phân tích và Đề xuất hành động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Báo cáo chuyên nghiệp: đặt vấn đề → phương pháp → kết quả → đề xuất hành động."
+  },
+  {
+    "id": 94,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Khi trình bày kết quả (Presentation), bạn nên:",
+    "options": [
+      "Không cho khán giả đặt câu hỏi",
+      "Chỉ nói về các lỗi gặp phải",
+      "Đọc tất cả các dòng code cho khán giả",
+      "Tập trung vào các Insight (tri thức) rút ra và tác động kinh doanh của chúng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Khi trình bày, tập trung vào insight và tác động kinh doanh, không đọc code."
+  },
+  {
+    "id": 95,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "\"Linear Regression\" giả định mối quan hệ giữa các biến là:",
+    "options": [
+      "Hình tròn",
+      "Đường cong",
+      "Đường thẳng",
+      "Không có mối quan hệ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Linear Regression giả định quan hệ tuyến tính (đường thẳng) giữa biến độc lập và biến phụ thuộc."
+  },
+  {
+    "id": 96,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Để đánh giá mô hình hồi quy, ta dùng chỉ số nào?",
+    "options": [
+      "Recall",
+      "Precision",
+      "RMSE (Root Mean Squared Error)",
+      "Accuracy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hồi quy đánh giá bằng RMSE, MAE, R²; Accuracy, Precision, Recall là chỉ số cho classification."
+  },
+  {
+    "id": 97,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Việc sử dụng \"Markdown\" trong Notebook nhằm mục đích gì?",
+    "options": [
+      "Vẽ biểu đồ",
+      "Viết mã Python",
+      "Chèn ghi chú, giải thích và định dạng văn bản cho báo cáo",
+      "Tính toán thống kê"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Markdown cell dùng để viết tiêu đề, ghi chú, giải thích và định dạng văn bản, giúp notebook dễ đọc như báo cáo."
+  },
+  {
+    "id": 98,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Trước khi đưa vào mô hình hồi quy, dữ liệu cần được:",
+    "options": [
+      "Xuất ra tệp PDF",
+      "Làm sạch, xử lý giá trị thiếu và mã hóa biến phân loại thành số",
+      "Giữ nguyên trạng thái thô",
+      "Đổi tên thành tiếng Việt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trước khi hồi quy cần làm sạch, xử lý giá trị thiếu và mã hóa biến phân loại thành số vì mô hình chỉ nhận đầu vào số."
+  },
+  {
+    "id": 99,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Trong học máy, \"Feature\" (Đặc trưng) nghĩa là:",
+    "options": [
+      "Các biến độc lập (dùng để dự báo)",
+      "Tên của mô hình",
+      "Lỗi của máy tính",
+      "Biến phụ thuộc (cái cần dự báo)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Feature là các biến độc lập (đầu vào) dùng để dự báo; biến cần dự báo là target (biến phụ thuộc)."
+  },
+  {
+    "id": 100,
+    "topic": "Modeling & Reproducibility",
+    "difficulty": "Easy",
+    "question": "Kỹ năng nào quan trọng nhất để trở thành một Data Analyst giỏi?",
+    "options": [
+      "Chỉ cần giỏi toán",
+      "Kết hợp giữa kỹ năng kỹ thuật (Python, Power BI), tư duy thống kê và khả năng giao tiếp/giải quyết vấn đề",
+      "Chỉ cần biết lập trình",
+      "Chỉ cần biết dùng Excel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Data Analyst giỏi cần kết hợp kỹ năng kỹ thuật (Python, SQL, Power BI), tư duy thống kê và khả năng giao tiếp, giải quyết vấn đề."
+  }
+]
